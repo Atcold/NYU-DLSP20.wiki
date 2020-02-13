@@ -1,0 +1,1 @@
+Editable document to keep track of terminology and make the whole process consistent.
