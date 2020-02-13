@@ -1,0 +1,1 @@
+Here we can coordinate the effort in cleaning up a little the notebooks.
