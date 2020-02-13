@@ -20,7 +20,7 @@ visual cortex | 视觉皮层
 
 Term| Targeted Chinese
 --- | ---
-Fukushima | 福岛邦彦
+Kunihiko Fukishima | 福岛邦彦
 
 ## Do not translate
 
