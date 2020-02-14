@@ -8,12 +8,22 @@
 
 Term| Targeted Chinese
 --- | ---
+activation function | 激活函数
+(artificial) neural network | （人工）神经网络
 autonomous vehicles | 自动驾驶（技术）
 backpropagation | 反向传播（算法）
+contrast normalization |
+convolution | 卷积
+cybernetic | 控制论
 deep-learning | 深度学习
 image segmentation | 图像分割
 gradient descent| 梯度下降（算法）
 pattern recognition | 模式识别
+regularization|正则化
+self-supervised learning | 自监督学习
+stochastic gradient descent | 随机梯度下降法
+supervised learning|监督学习
+unsupervised learning|无监督学习
 visual cortex | 视觉皮层
 
 ## Names of people
