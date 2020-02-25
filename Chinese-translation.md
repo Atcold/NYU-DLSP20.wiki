@@ -6,13 +6,20 @@
 
 | File name | Translator | Editor |
 |:----------|:-----------|:-------|
-|`README.md`|[jiqihumanR](https://github.com/jiqihumanR)||
-|`index.md` |||
-|`01.md`    |[a-oz](https://github.com/a-oz)|[jiqihumanR](https://github.com/jiqihumanR)|
+|`README.md`|[jiqihumanR]||
+|`index.md` |[a-oz]||
+|`01.md`    |[a-oz]|[jiqihumanR]|
 |`01-1.md`  |||
-|`01-2.md`  |[jiqihumanR](https://github.com/jiqihumanR)||
-|`01-3.md`  |[titusjgr](https://github.com/titusjgr)||
+|`01-2.md`  |[jiqihumanR]||
+|`01-3.md`  |[titusjgr]||
 
+<!--
+Translator links: use [username]: link format to keep the readability of the table above.
+-->
+
+[a-oz]: https://github.com/a-oz
+[jiqihumanR]: https://github.com/jiqihumanR
+[titusjgr]: https://github.com/titusjgr
 
 # Terminology conventions
 
