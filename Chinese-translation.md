@@ -37,6 +37,7 @@ contrast normalization | 对比度归一化
 convolution | 卷积
 cybernetic | 控制论
 deep-learning | 深度学习
+image classification | 图像分类
 image segmentation | 图像分割
 gradient descent| 梯度下降（算法）
 pattern recognition | 模式识别
