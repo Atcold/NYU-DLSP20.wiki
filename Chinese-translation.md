@@ -1,16 +1,18 @@
+<!--
+2020-02-13 @ao-z: Created, suggestion: keep forms in alphabetical order.
+-->
+
 # Workload distribution
 
 | File name | Translator | Editor |
 |:----------|:-----------|:-------|
 |`README.md`|[jiqihumanR](https://github.com/jiqihumanR)||
 |`index.md` |||
-|`01.md`    |[a-oz](https://github.com/a-oz)||
+|`01.md`    |[a-oz](https://github.com/a-oz)|[jiqihumanR](https://github.com/jiqihumanR)|
 |`01-1.md`  |||
-|`01-2.md`  |||
+|`01-2.md`  |[jiqihumanR](https://github.com/jiqihumanR)||
 |`01-3.md`  |[titusjgr](https://github.com/titusjgr)||
-<!--
-2020-02-13 @ao-z: Created, suggest forms kept in alphabetical order.
--->
+
 
 # Terminology conventions
 
@@ -22,7 +24,8 @@ activation function | 激活函数
 (artificial) neural network | （人工）神经网络
 autonomous vehicles | 自动驾驶（技术）
 backpropagation | 反向传播（算法）
-contrast normalization |
+batch normalization | 批量归一化
+contrast normalization | 对比度归一化
 convolution | 卷积
 cybernetic | 控制论
 deep-learning | 深度学习
