@@ -1,5 +1,5 @@
 <!--
-2020-02-13 @ao-z: Created, suggestion: keep forms in alphabetical order.
+1. Please keep forms in alphabetical order.
 -->
 
 # Workload distribution
@@ -7,8 +7,8 @@
 | File name | Translator | Editor |
 |:----------|:-----------|:-------|
 |`README.md`|[jiqihumanR]||
-|`index.md` |[a-oz]||
-|`01.md`    |[a-oz]|[jiqihumanR]|
+|`index.md` |[Mingyang Zhao]||
+|`01.md`    |[Mingyang Zhao]|[jiqihumanR]|
 |`01-1.md`  |||
 |`01-2.md`  |[jiqihumanR]||
 |`01-3.md`  |[titusjgr]||
@@ -17,9 +17,10 @@
 Translator links: use [username]: link format to keep the readability of the table above.
 -->
 
-[a-oz]: https://github.com/a-oz
+[Mingyang Zhao]: https://github.com/a-oz
 [jiqihumanR]: https://github.com/jiqihumanR
 [titusjgr]: https://github.com/titusjgr
+
 
 # Terminology conventions
 
