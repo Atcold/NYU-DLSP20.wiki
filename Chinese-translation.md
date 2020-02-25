@@ -29,6 +29,7 @@ Translator links: use [username]: link format to keep the readability of the tab
 Term| Targeted Chinese
 --- | ---
 activation function | 激活函数
+affine transformation | 仿射变换
 (artificial) neural network | （人工）神经网络
 autonomous vehicles | 自动驾驶（技术）
 backpropagation | 反向传播（算法）
@@ -42,10 +43,15 @@ image segmentation | 图像分割
 gradient descent| 梯度下降（算法）
 pattern recognition | 模式识别
 pooling | 汇合
+reflection | 反射
 regularization|正则化
+rotation | 旋转
+scaling | 缩放
 self-supervised learning | 自监督学习
+shearing | 错切
 stochastic gradient descent | 随机梯度下降法
 supervised learning|监督学习
+translation | 平移
 unsupervised learning|无监督学习
 visual cortex | 视觉皮层
 
