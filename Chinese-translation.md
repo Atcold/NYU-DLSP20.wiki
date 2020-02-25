@@ -41,6 +41,7 @@ image classification | 图像分类
 image segmentation | 图像分割
 gradient descent| 梯度下降（算法）
 pattern recognition | 模式识别
+pooling | 汇合
 regularization|正则化
 self-supervised learning | 自监督学习
 stochastic gradient descent | 随机梯度下降法
