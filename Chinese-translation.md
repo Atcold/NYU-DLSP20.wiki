@@ -1,3 +1,10 @@
+# Workload distribution
+
+| File name | Translator | Editor |
+|:----------|:-----------|:-------|
+|`README.md`|[jiqihumanR](https://github.com/jiqihumanR)||
+|`01.md`    |[a-oz](https://github.com/a-oz)]||
+
 <!--
 2020-02-13 @ao-z: Created, suggest forms kept in alphabetical order.
 -->
