@@ -3,7 +3,11 @@
 | File name | Translator | Editor |
 |:----------|:-----------|:-------|
 |`README.md`|[jiqihumanR](https://github.com/jiqihumanR)||
+|`index.md` |||
 |`01.md`    |[a-oz](https://github.com/a-oz)||
+|`01-1.md`  |||
+|`01-2.md`  |||
+|`01-3.md`  |||
 
 <!--
 2020-02-13 @ao-z: Created, suggest forms kept in alphabetical order.
