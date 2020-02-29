@@ -9,12 +9,12 @@
 |`README.md`|[jiqihumanR]||
 |`index.md` |[Mingyang Zhao]||
 |`01.md`    |[Mingyang Zhao]|[jiqihumanR]|
-|`01-1.md`  |||
+|`01-1.md`  |[Mingyang Zhao]||
 |`01-2.md`  |[jiqihumanR]||
 |`01-3.md`  |[titusjgr]||
 
 <!--
-Translator links: use [username]: link format to keep the readability of the table above.
+Translator links: use "[username]: link" format to keep the readability of the table above.
 -->
 
 [Mingyang Zhao]: https://github.com/a-oz
