@@ -8,7 +8,7 @@
 |:----------|:-----------|:-------|
 |`README.md`|[jiqihumanR]||
 |`index.md` |[Mingyang Zhao]||
-|`01.md`    |[Mingyang Zhao]|[jiqihumanR]|
+|`01.md`    |[lejinghu][Mingyang Zhao]|[jiqihumanR]|
 |`01-1.md`  |[Mingyang Zhao]||
 |`01-2.md`  |[jiqihumanR]||
 |`01-3.md`  |[titusjgr]||
