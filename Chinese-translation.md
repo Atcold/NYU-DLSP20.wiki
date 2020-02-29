@@ -56,6 +56,9 @@ supervised learning|监督学习
 translation | 平移
 unsupervised learning|无监督学习
 visual cortex | 视觉皮层
+semantic segmentation | 语义分割
+object detection | 目标检测
+lane tracking | 车道跟踪
 
 ## Names of people
 
