@@ -12,6 +12,7 @@
 |`01-1.md`  |[lejinghu] [Mingyang Zhao]||
 |`01-2.md`  |[jiqihumanR]||
 |`01-3.md`  |[titusjgr]||
+|`02.md`    |[Matt]||
 
 <!--
 Translator links: use "[username]: link" format to keep the readability of the table above.
@@ -21,7 +22,7 @@ Translator links: use "[username]: link" format to keep the readability of the t
 [jiqihumanR]: https://github.com/jiqihumanR
 [titusjgr]: https://github.com/titusjgr
 [lejinghu]: https://github.com/lejinghu
-
+[Matt]: https://github.com/cyjj
 
 # Terminology conventions
 
