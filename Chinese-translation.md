@@ -84,7 +84,7 @@ Kunihiko Fukishima | 福岛邦彦
 
 Term| Explanation
 --- | ---
-CNN | Convolutional Neural Network 卷及网络
+CNN | Convolutional Neural Network 卷积网络
 GAN | generative adversarial networks 生成对抗网络
 Jupyter Notebook | An open-source live document.
 ReLU | Rectified linear unit
