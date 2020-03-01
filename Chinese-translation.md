@@ -33,6 +33,7 @@ Translator links: use "[username]: link" format to keep the readability of the t
 Term| Targeted Chinese
 --- | ---
 activation function | 激活函数
+actor critic | 演员-评判家
 affine transformation | 仿射变换
 (artificial) neural network | （人工）神经网络
 autonomous vehicles | 自动驾驶（技术）
@@ -40,12 +41,20 @@ backpropagation | 反向传播（算法）
 batch normalization | 批量归一化
 contrast normalization | 对比度归一化
 convolution | 卷积
+cost function | 代价函数
 cybernetic | 控制论
 deep-learning | 深度学习
 embedding | 嵌入
+explicit | 显性的
+gradient descent| 梯度下降（算法）
 image classification | 图像分类
 image segmentation | 图像分割
-gradient descent| 梯度下降（算法）
+implicit | 隐性的
+lane tracking | 车道跟踪
+loss function | 损失函数
+Nash equilibrium | 纳什均衡
+nearest neighbor | 近邻算法
+object detection | 目标检测
 pattern recognition | 模式识别
 pooling | 汇合
 reflection | 反射
@@ -53,15 +62,17 @@ regularization|正则化
 rotation | 旋转
 scaling | 缩放
 self-supervised learning | 自监督学习
+scalar | 标量
+semantic segmentation | 语义分割
 shearing | 错切
 stochastic gradient descent | 随机梯度下降法
 supervised learning|监督学习
+tensor | 张量
 translation | 平移
 unsupervised learning|无监督学习
 visual cortex | 视觉皮层
-semantic segmentation | 语义分割
-object detection | 目标检测
-lane tracking | 车道跟踪
+weight | 权重
+weighted sum | 加权和
 
 ## Names of people
 
@@ -73,6 +84,7 @@ Kunihiko Fukishima | 福岛邦彦
 
 Term| Explanation
 --- | ---
-CNN | Convolutional Neural Network
+CNN | Convolutional Neural Network 卷及网络
+GAN | generative adversarial networks 生成对抗网络
 Jupyter Notebook | An open-source live document.
 ReLU | Rectified linear unit
