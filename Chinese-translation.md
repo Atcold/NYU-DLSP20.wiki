@@ -48,7 +48,7 @@ deep-learning | 深度学习
 embedding | 嵌入
 explicit | 显性的
 gradient descent| 梯度下降（算法）
-Hierarchical representation | 层次结构
+hierarchical representation | 层次结构
 image classification | 图像分类
 image segmentation | 图像分割
 implicit | 隐性的
