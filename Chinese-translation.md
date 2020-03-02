@@ -13,7 +13,9 @@
 |`01-2.md`  |[jiqihumanR]||
 |`01-3.md`  |[titusjgr]||
 |`02.md`    |[Matt]||
-|`02-1.md`    |[eric]||
+|`02-1.md`  |[eric]||
+|`02-2.md`  |||
+|`02-3.md`  |||
 
 <!--
 Translator links: use "[username]: link" format to keep the readability of the table above.
