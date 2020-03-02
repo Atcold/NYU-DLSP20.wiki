@@ -71,6 +71,7 @@ stochastic gradient descent | 随机梯度下降法
 supervised learning|监督学习
 tensor | 张量
 translation | 平移
+trajectory | 轨迹
 unsupervised learning|无监督学习
 visual cortex | 视觉皮层
 weight | 权重
@@ -88,5 +89,6 @@ Term| Explanation
 --- | ---
 CNN | Convolutional Neural Network 卷积网络
 GAN | generative adversarial networks 生成对抗网络
-Jupyter Notebook | An open-source live document.
+GPU | GPU
+Jupyter Notebook | An open-source live document
 ReLU | Rectified linear unit
