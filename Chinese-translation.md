@@ -11,7 +11,7 @@
 |`01.md`    |[Mingyang Zhao]|[jiqihumanR]|
 |`01-1.md`  |[lejinghu] [Mingyang Zhao]|[zhounan]
 |`01-2.md`  |[jiqihumanR]|[lejinghu]|
-|`01-3.md`  |[titusjgr]||
+|`01-3.md`  |[titusjgr]|[Lin]|
 |`02.md`    |[Matt]||
 |`02-1.md`  |[eric]||
 |`02-2.md`  |[lejinghu]||
@@ -28,6 +28,7 @@ Translator links: use "[username]: link" format to keep the readability of the t
 [Matt]: https://github.com/cyjj
 [eric]: https://github.com/xingdi-eric-yuan
 [zhounan]:https://github.com/zhou-nan 
+[Lin]:https://github.com/tassadaryl
 
 # Terminology conventions
 
