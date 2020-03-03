@@ -10,11 +10,11 @@
 |`index.md` |[Mingyang Zhao]||
 |`01.md`    |[Mingyang Zhao]|[jiqihumanR]|
 |`01-1.md`  |[lejinghu] [Mingyang Zhao]||
-|`01-2.md`  |[jiqihumanR]||
+|`01-2.md`  |[jiqihumanR]|[lejinghu]|
 |`01-3.md`  |[titusjgr]||
 |`02.md`    |[Matt]||
 |`02-1.md`  |[eric]||
-|`02-2.md`  |||
+|`02-2.md`  |[lejinghu]||
 |`02-3.md`  |||
 
 <!--
