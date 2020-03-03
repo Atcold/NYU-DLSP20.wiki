@@ -27,6 +27,7 @@ Translator links: use "[username]: link" format to keep the readability of the t
 [lejinghu]: https://github.com/lejinghu
 [Matt]: https://github.com/cyjj
 [eric]: https://github.com/xingdi-eric-yuan
+[zhounan]:https://github.com/zhou-nan 
 
 # Terminology conventions
 
