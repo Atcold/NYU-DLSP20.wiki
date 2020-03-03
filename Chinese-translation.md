@@ -43,6 +43,7 @@ affine transformation | 仿射变换
 autonomous vehicles | 自动驾驶（技术）
 backpropagation | 反向传播（算法）
 batch normalization | 批量归一化
+bias | 偏置
 chain rule | 链式法则
 contrast normalization | 对比度归一化
 convolution | 卷积
