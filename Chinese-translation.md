@@ -29,7 +29,7 @@ Translator links: use "[username]: link" format to keep the readability of the t
 [eric]: https://github.com/xingdi-eric-yuan
 [zhounan]:https://github.com/zhou-nan 
 [Lin]:https://github.com/tassadaryl
-
+[Yusu]:https://github/com/sueqian6
 # Terminology conventions
 
 ## Terms
