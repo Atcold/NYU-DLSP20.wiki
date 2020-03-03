@@ -9,7 +9,7 @@
 |`README.md`|[jiqihumanR]|[Mingyang Zhao]|
 |`index.md` |[Mingyang Zhao]||
 |`01.md`    |[Mingyang Zhao]|[jiqihumanR]|
-|`01-1.md`  |[lejinghu] [Mingyang Zhao]||[zhounan]
+|`01-1.md`  |[lejinghu] [Mingyang Zhao]|[zhounan]
 |`01-2.md`  |[jiqihumanR]|[lejinghu]|
 |`01-3.md`  |[titusjgr]||
 |`02.md`    |[Matt]||
