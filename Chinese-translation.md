@@ -6,7 +6,7 @@
 
 | File name | Translator | Editor |
 |:----------|:-----------|:-------|
-|`README.md`|[jiqihumanR]||
+|`README.md`|[jiqihumanR]|[Mingyang Zhao]|
 |`index.md` |[Mingyang Zhao]||
 |`01.md`    |[Mingyang Zhao]|[jiqihumanR]|
 |`01-1.md`  |[lejinghu] [Mingyang Zhao]||
