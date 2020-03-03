@@ -15,7 +15,7 @@
 |`02.md`    |[Matt]||
 |`02-1.md`  |[eric]||
 |`02-2.md`  |[lejinghu]||
-|`02-3.md`  |||
+|`02-3.md`  |[titusjgr]||
 
 <!--
 Translator links: use "[username]: link" format to keep the readability of the table above.
