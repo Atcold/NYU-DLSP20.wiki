@@ -13,7 +13,7 @@
 |`01-2.md`  |[jiqihumanR]|[lejinghu]|
 |`01-3.md`  |[titusjgr]|[Lin]|
 |`02.md`    |[Matt]|[Yusu]|
-|`02-1.md`  |[eric]||
+|`02-1.md`  |[eric]|[Mingyang Zhao]|
 |`02-2.md`  |[lejinghu]||
 |`02-3.md`  |[titusjgr]||
 
