@@ -21,7 +21,7 @@
 Translator links: use "[username]: link" format to keep the readability of the table above.
 -->
 
-[Mingyang Zhao]: https://github.com/a-oz
+[Mingyang]: https://github.com/a-oz
 [jiqihumanR]: https://github.com/jiqihumanR
 [titusjgr]: https://github.com/titusjgr
 [lejinghu]: https://github.com/lejinghu
