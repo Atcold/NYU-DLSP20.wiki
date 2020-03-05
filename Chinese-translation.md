@@ -4,18 +4,18 @@
 
 # Workload distribution
 
-| File name | Translator | Editor |
-|:----------|:-----------|:-------|
-|`README.md`|[jiqihumanR]|[Mingyang Zhao]|
-|`index.md` |[Mingyang Zhao]||
-|`01.md`    |[Mingyang Zhao]|[jiqihumanR]|
-|`01-1.md`  |[lejinghu] [Mingyang Zhao]|[zhounan]
-|`01-2.md`  |[jiqihumanR]|[lejinghu]|
-|`01-3.md`  |[titusjgr]|[Lin]|
-|`02.md`    |[Matt]|[Yusu]|
-|`02-1.md`  |[eric]|[Mingyang Zhao]|
-|`02-2.md`  |[lejinghu]||
-|`02-3.md`  |[titusjgr]||
+| File name | Translate           | Review     |
+|:----------|:-----------         |:-------    |
+|`README.md`|[jiqihumanR]         |[Mingyang]  |
+|`index.md` |[Mingyang]           |            |
+|`01.md`    |[Mingyang]           |[jiqihumanR]|
+|`01-1.md`  |[lejinghu] [Mingyang]|[zhounan]   |
+|`01-2.md`  |[jiqihumanR]         |[lejinghu]  |
+|`01-3.md`  |[titusjgr]           |[Lin]       |
+|`02.md`    |[Matt]               |[Yusu]      |
+|`02-1.md`  |[eric]               |[Mingyang]  |
+|`02-2.md`  |[lejinghu]           |            |
+|`02-3.md`  |[titusjgr]           |            |
 
 <!--
 Translator links: use "[username]: link" format to keep the readability of the table above.
@@ -30,6 +30,7 @@ Translator links: use "[username]: link" format to keep the readability of the t
 [zhounan]:https://github.com/zhou-nan 
 [Lin]:https://github.com/tassadaryl
 [Yusu]:https://github.com/sueqian6
+
 # Terminology conventions
 
 ## Terms
