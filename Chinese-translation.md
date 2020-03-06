@@ -60,6 +60,7 @@ image segmentation | 图像分割
 implicit | 隐性的
 Jacobian matrix | 雅可比矩阵
 lane tracking | 车道跟踪
+logistic regression | 逻辑回归
 loss function | 损失函数
 Nash equilibrium | 纳什均衡
 nearest neighbor | 近邻算法
