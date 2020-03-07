@@ -18,6 +18,7 @@
 |`02-3.md`  |[titusjgr]           |            |
 |`03.md`    |[jiqihumanR]         |            |
 |`03-1.md`  |[jiqihumanR]         |            |
+|`03-2.md`  |[Mingyang]           |            |
 
 <!--
 Translator links: use "[username]: link" format to keep the readability of the table above.
