@@ -40,6 +40,7 @@ Translator links: use "[username]: link" format to keep the readability of the t
 
 Term| Targeted Chinese
 --- | ---
+activation | 激活值
 activation function | 激活函数
 actor critic | 演员-评判家
 affine transformation | 仿射变换
