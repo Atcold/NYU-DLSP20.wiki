@@ -102,5 +102,6 @@ CNN | Convolutional Neural Network 卷积网络
 GAN | generative adversarial networks 生成对抗网络
 GPU | GPU
 Jupyter Notebook | An open-source live document
+one-hot | one-hot
 PyTorch | PyTorch
 ReLU | Rectified linear unit
