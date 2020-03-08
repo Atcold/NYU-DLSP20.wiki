@@ -63,6 +63,7 @@ hierarchical representation | 层次结构
 image classification | 图像分类
 image segmentation | 图像分割
 implicit | 隐性的
+inference | 推断
 Jacobian matrix | 雅可比矩阵
 lane tracking | 车道跟踪
 logistic regression | 逻辑回归
