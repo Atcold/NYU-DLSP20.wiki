@@ -56,6 +56,7 @@ cybernetic | 控制论
 deep-learning | 深度学习
 embedding | 嵌入
 explicit | 显性的
+fully connected layer | 全连接层
 gradient descent| 梯度下降（算法）
 hierarchical representation | 层次结构
 image classification | 图像分类
