@@ -56,6 +56,7 @@ cost function | 代价函数
 cybernetic | 控制论
 deep-learning | 深度学习
 embedding | 嵌入
+ensemble | 集成
 explicit | 显性的
 fully connected layer | 全连接层
 gradient descent| 梯度下降（算法）
