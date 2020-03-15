@@ -19,6 +19,8 @@
 |`03.md`    |[jiqihumanR]         |            |
 |`03-1.md`  |[jiqihumanR]         |            |
 |`03-2.md`  |[Mingyang]           |            |
+|`03-3.md`  |                     |            |
+|`04.md`  |                       |            |
 
 <!--
 Translator links: use "[username]: link" format to keep the readability of the table above.
