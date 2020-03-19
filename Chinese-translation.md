@@ -19,7 +19,7 @@
 |`03.md`    |[jiqihumanR]         |            |
 |`03-1.md`  |[jiqihumanR]         |            |
 |`03-2.md`  |[Mingyang]           |            |[titusjgr]
-|`03-3.md`  |                     |            |
+|`03-3.md`  |[Matt]                     |            |
 |`04.md`    |                     |            |
 |`04-1.md`  |                     |            |
 
