@@ -70,6 +70,7 @@ implicit | 隐性的
 inference | 推断
 Jacobian matrix | 雅可比矩阵
 lane tracking | 车道跟踪
+learning rate | 学习率
 logistic regression | 逻辑回归
 loss function | 损失函数
 Nash equilibrium | 纳什均衡
