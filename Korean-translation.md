@@ -6,7 +6,7 @@
 
 | File name | Translate           | Review     |
 |:----------|:-----------         |:-------    |
-|`README.md`|                     |            |
+|`README.md`|[Gio]                |            |
 |`index.md` |[Gio]                |            |
 |`01.md`    |[Gio]                |            |
 |`01-1.md`  |                     |            |
@@ -32,11 +32,15 @@ Translator links: use "[username]: link" format to keep the readability of the t
 # Terminology conventions
 
 ## Rules
-Keep Acronyms, Translate full terminology.
-
+ - 줄임말은 그대로 쓰고, 전체 용어는 번역
 ```
 CNN -> CNN
 Convolutional neural nets -> 합성곱 신경망
+```
+ - 한 단어지만 번역하기 애매한 단어는 음역
+```
+Dropout -> 드롭아웃
+encoder -> 인코더
 ```
 
 ## Terms
@@ -58,6 +62,7 @@ convolution | 합성곱
 cost function | 비용 함수
 cybernetic | 인공두뇌학 (검수 필요)
 deep-learning | 딥러닝
+dropout | 드롭아웃
 embedding | 임베딩
 ensemble | 앙상블
 explicit | 
@@ -78,6 +83,7 @@ natural language understanding | 자연어 이해
 natural language processing | 자연어 처리
 nearest neighbor | 최근접 이웃
 object detection | 객체 탐지
+one-hot | 원-핫
 pattern recognition | 패턴 인식
 pooling | 풀링
 reflection | 반사
@@ -114,7 +120,6 @@ Term| Explanation
 actor critic | Actor Ctiric 알고리즘
 CNN | Convolutional Neural Network 합성곱 신경망
 GAN | generative adversarial networks 생산적 적대 신경망
-GPU | GPU
-one-hot | one-hot
+GPU | Graphic Processing Unit 그래픽카드
 PyTorch | PyTorch
 ReLU | Rectified linear unit
