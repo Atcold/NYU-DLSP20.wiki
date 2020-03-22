@@ -94,6 +94,7 @@ trajectory | 轨迹
 unsupervised learning|无监督学习
 visual cortex | 视觉皮层
 weight | 权重
+weight decay | 权重衰减
 weighted sum | 加权和
 
 ## Names of people
