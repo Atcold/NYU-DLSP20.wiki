@@ -1,0 +1,106 @@
+<!--
+1. Please keep forms in alphabetical order.
+-->
+
+# Workload distribution
+
+| File name | Translate           | Review     |
+|:----------|:-----------         |:-------    |
+|`README.md`|                     |            |
+|`index.md` |                     |            |
+|`01.md`    |                     |            |
+|`01-1.md`  |                     |            |
+|`01-2.md`  |                     |            |
+|`01-3.md`  |                     |            |
+|`02.md`    |                     |            |
+|`02-1.md`  |                     |            |
+|`02-2.md`  |                     |            |
+|`02-3.md`  |                     |            |
+|`03.md`    |                     |            |
+|`03-1.md`  |                     |            |
+|`03-2.md`  |                     |            |
+|`03-3.md`  |                     |            |
+|`04.md`    |                     |            |
+|`04-1.md`  |                     |            |
+
+<!--
+Translator links: use "[username]: link" format to keep the readability of the table above.
+-->
+
+[Gio]: https://github.com/skyil7
+
+# Terminology conventions
+
+## Terms
+
+Term| Targeted Korean
+--- | ---
+activation | 활성화
+activation function | 활성화 함수
+affine transformation | 아핀 변환
+(artificial) neural network | (인공) 신경망
+autonomous vehicles | 자율주행 (차량)
+backpropagation | 역전파
+batch normalization | 배치 정규화
+bias | 편향
+chain rule | 연쇄법칙
+contrast normalization | 대비 평준화
+convolution | 합성곱
+cost function | 비용 함수
+cybernetic | 인공두뇌학 (검수 필요)
+deep-learning | 딥러닝
+embedding | 임베딩
+ensemble | 앙상블
+explicit | 
+fully connected layer | 완전 연결 계층
+gradient descent| 경사 하강법
+hierarchical representation | 계층적 표현
+image classification | 이미지 분류
+image segmentation | 영상 분할
+implicit | 
+inference | 추론
+Jacobian matrix | 야코비안 행렬
+lane tracking | 차선 추적
+logistic regression | 로지스틱 회귀
+loss function | 손실함수
+Nash equilibrium | 내시 균형
+nearest neighbor | 최근접 이웃
+object detection | 객체 탐지
+pattern recognition | 패턴 인식
+pooling | 풀링
+reflection | 반사
+regularization | 규제
+rotation | 로테이션
+scaling | 스케일링
+self-supervised learning | 자기지도학습
+scalar | 스칼라
+semantic segmentation | 시맨틱 분할
+shearing | 
+stochastic gradient descent | 확률적 경사 하강법
+supervised learning | 지도 학습
+tensor | 텐서
+translation | 번역
+trajectory | 사선
+unsupervised learning | 비지도 학습
+visual cortex | 시각 피질
+weight | 가중치
+weighted sum | 가중치 합
+
+## Names of people
+
+Term| Targeted Korean
+--- | ---
+Kunihiko Fukishima | 쿠니히코 후쿠시마
+
+## Do not translate
+
+Term| Explanation
+--- | ---
+actor critic | Actor Ctiric 알고리즘
+CNN | Convolutional Neural Network 합성곱 신경망
+GAN | generative adversarial networks 생산적 적대 신경망
+GPU | GPU
+Jupyter Notebook | 오픈소스 라이브러리 
+one-hot | one-hot
+PyTorch | PyTorch
+ReLU | Rectified linear unit
