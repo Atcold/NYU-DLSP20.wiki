@@ -108,6 +108,7 @@ Kunihiko Fukishima | 福岛邦彦
 Term| Explanation
 --- | ---
 CNN | Convolutional Neural Network 卷积网络
+dropout | dropout
 GAN | generative adversarial networks 生成对抗网络
 GPU | GPU
 Jupyter Notebook | An open-source live document
