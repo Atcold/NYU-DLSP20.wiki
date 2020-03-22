@@ -8,7 +8,7 @@
 |:----------|:-----------         |:-------    |
 |`README.md`|                     |            |
 |`index.md` |[Gio]                |            |
-|`01.md`    |                     |            |
+|`01.md`    |[Gio]                |            |
 |`01-1.md`  |                     |            |
 |`01-2.md`  |                     |            |
 |`01-3.md`  |                     |            |
@@ -31,6 +31,14 @@ Translator links: use "[username]: link" format to keep the readability of the t
 
 # Terminology conventions
 
+## Rules
+Keep Acronyms, Translate full terminology.
+
+```
+CNN -> CNN
+Convolutional neural nets -> 합성곱 신경망
+```
+
 ## Terms
 
 Term| Targeted Korean
@@ -39,6 +47,7 @@ activation | 활성화
 activation function | 활성화 함수
 affine transformation | 아핀 변환
 (artificial) neural network | (인공) 신경망
+autoencoder | 오토인코더
 autonomous vehicles | 자율주행 (차량)
 backpropagation | 역전파
 batch normalization | 배치 정규화
@@ -60,10 +69,13 @@ image segmentation | 영상 분할
 implicit | 
 inference | 추론
 Jacobian matrix | 야코비안 행렬
+Jupyter Notebook | 주피터 노트북
 lane tracking | 차선 추적
 logistic regression | 로지스틱 회귀
 loss function | 손실함수
 Nash equilibrium | 내시 균형
+natural language understanding | 자연어 이해
+natural language processing | 자연어 처리
 nearest neighbor | 최근접 이웃
 object detection | 객체 탐지
 pattern recognition | 패턴 인식
@@ -76,6 +88,7 @@ self-supervised learning | 자기지도학습
 scalar | 스칼라
 semantic segmentation | 시맨틱 분할
 shearing | 
+speech recognition | 음성 인식
 stochastic gradient descent | 확률적 경사 하강법
 supervised learning | 지도 학습
 tensor | 텐서
@@ -91,6 +104,8 @@ weighted sum | 가중치 합
 Term| Targeted Korean
 --- | ---
 Kunihiko Fukishima | 쿠니히코 후쿠시마
+Yann Lecun | 얀 르쿤
+Alfredo Canziani | 알프래도 캔지아니
 
 ## Do not translate
 
@@ -100,7 +115,6 @@ actor critic | Actor Ctiric 알고리즘
 CNN | Convolutional Neural Network 합성곱 신경망
 GAN | generative adversarial networks 생산적 적대 신경망
 GPU | GPU
-Jupyter Notebook | 오픈소스 라이브러리 
 one-hot | one-hot
 PyTorch | PyTorch
 ReLU | Rectified linear unit
