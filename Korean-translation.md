@@ -7,7 +7,7 @@
 | File name | Translate           | Review     |
 |:----------|:-----------         |:-------    |
 |`README.md`|                     |            |
-|`index.md` |                     |            |
+|`index.md` |[Gio]                |            |
 |`01.md`    |                     |            |
 |`01-1.md`  |                     |            |
 |`01-2.md`  |                     |            |
