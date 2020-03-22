@@ -113,6 +113,15 @@ Kunihiko Fukishima | 쿠니히코 후쿠시마
 Yann Lecun | 얀 르쿤
 Alfredo Canziani | 알프래도 캔지아니
 
+## Proper Noun
+
+Term| Targeted Korean
+--- | ---
+Anaconda | 아나콘다
+Miniconda | 미니콘다
+PyTorch | 파이토치
+Python | 파이썬
+
 ## Do not translate
 
 Term| Explanation
@@ -121,5 +130,4 @@ actor critic | Actor Ctiric 알고리즘
 CNN | Convolutional Neural Network 합성곱 신경망
 GAN | generative adversarial networks 생산적 적대 신경망
 GPU | Graphic Processing Unit 그래픽카드
-PyTorch | PyTorch
 ReLU | Rectified linear unit
