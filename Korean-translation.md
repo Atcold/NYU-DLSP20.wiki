@@ -93,6 +93,7 @@ natural language processing | 자연어 처리
 nearest neighbor | 최근접 이웃
 object detection | 객체 탐지
 one-hot | 원-핫
+parameter | 매개 변수
 pattern recognition | 패턴 인식
 pooling | 풀링
 reflection | 반사
