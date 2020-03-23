@@ -43,8 +43,12 @@ Dropout -> 드롭아웃
 encoder -> 인코더
 ```
  - 중요 단어는 처음에만 `<sup>`태그로 감싸서 영문으로도 표기
+> 역전파<sup>backpropagation</sup>는 중요하다. 역전파가 딥러닝의 핵심이다.
+
+ - 3회 이상 등장하는 인물의 경우 이름을 아래 Convention에 따라 한글로 표기
 ```
-역전파 <sup>backpropagation</sup>은 중요하다. 역전파가 딥러닝의 핵심이다.
+Frank Rosenblatt은 말했다.
+"왜 얀 르쿤 교수만 한글이야!!"
 ```
 ## Terms
 
