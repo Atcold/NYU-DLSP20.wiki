@@ -56,6 +56,7 @@ Term| Targeted Korean
 --- | ---
 activation | 활성화
 activation function | 활성화 함수
+adaline | 아달라인
 affine transformation | 아핀 변환
 (artificial) neural network | (인공) 신경망
 autoencoder | 오토인코더
