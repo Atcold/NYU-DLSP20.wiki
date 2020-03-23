@@ -20,8 +20,8 @@
 |`03-1.md`  |                     |            |
 |`03-2.md`  |                     |            |
 |`03-3.md`  |                     |            |
-|`04.md`    |                     |            |
-|`04-1.md`  |                     |            |
+|`04.md`    |[Choong Hee]         |            |
+|`04-1.md`  |[Choong Hee]         |            |
 
 <!--
 Translator links: use "[username]: link" format to keep the readability of the table above.
