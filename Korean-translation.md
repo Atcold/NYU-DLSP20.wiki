@@ -61,7 +61,7 @@ computer vision | 컴퓨터 비전
 contrast normalization | 대비 평준화
 convolution | 합성곱
 cost function | 비용 함수
-cybernetic | 인공두뇌학 (검수 필요)
+cybernetic | 인공두뇌학
 deep-learning | 딥러닝
 dropout | 드롭아웃
 embedding | 임베딩
@@ -112,6 +112,7 @@ weighted sum | 가중치 합
 Term| Targeted Korean
 --- | ---
 Alfredo Canziani | 알프래도 캔지아니
+Donald Hebb | 도날드 햅
 Kunihiko Fukishima | 쿠니히코 후쿠시마
 Yann Lecun | 얀 르쿤
 
