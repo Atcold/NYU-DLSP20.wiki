@@ -75,6 +75,7 @@ dropout | 드롭아웃
 embedding | 임베딩
 ensemble | 앙상블
 explicit | 
+feature | 특징
 fire (of neuron) | (뉴런의) 발화
 fully connected layer | 완전 연결 계층
 gradient | 경사
