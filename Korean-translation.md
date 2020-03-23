@@ -42,7 +42,10 @@ Convolutional neural nets -> 합성곱 신경망
 Dropout -> 드롭아웃
 encoder -> 인코더
 ```
-
+ - 중요 단어는 처음에만 `<sup>`태그로 감싸서 영문으로도 표기
+```
+역전파 <sup>backpropagation</sup>은 중요하다. 역전파가 딥러닝의 핵심이다.
+```
 ## Terms
 
 Term| Targeted Korean
