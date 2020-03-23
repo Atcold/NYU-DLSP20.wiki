@@ -117,7 +117,7 @@ trajectory | 사선
 unsupervised learning | 비지도 학습
 visual cortex | 시각 피질
 weight | 가중치
-weighted sum | 가중치 합
+weighted sum | 가중합
 
 ## Names of people
 
