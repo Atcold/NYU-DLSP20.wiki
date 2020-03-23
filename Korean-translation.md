@@ -109,9 +109,9 @@ weighted sum | 가중치 합
 
 Term| Targeted Korean
 --- | ---
+Alfredo Canziani | 알프래도 캔지아니
 Kunihiko Fukishima | 쿠니히코 후쿠시마
 Yann Lecun | 얀 르쿤
-Alfredo Canziani | 알프래도 캔지아니
 
 ## Proper Noun
 
