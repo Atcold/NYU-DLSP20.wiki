@@ -22,6 +22,18 @@
 |`03-3.md`  |                     |            |
 |`04.md`    |[Choong Hee]         |            |
 |`04-1.md`  |[Choong Hee]         |            |
+|`05.md`    |                     |            |
+|`05-1.md`  |                     |            |
+|`05-2.md`  |                     |            |
+|`05-3.md`  |                     |            |
+|`06.md`    |                     |            |
+|`06-1.md`  |                     |            |
+|`06-2.md`  |                     |            |
+|`06-3.md`  |                     |            |
+|`07.md`    |                     |            |
+|`07-1.md`  |                     |            |
+|`07-2.md`  |                     |            |
+|`07-3.md`  |                     |            |
 
 <!--
 Translator links: use "[username]: link" format to keep the readability of the table above.
