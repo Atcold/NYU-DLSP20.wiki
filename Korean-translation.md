@@ -57,6 +57,7 @@ backpropagation | 역전파
 batch normalization | 배치 정규화
 bias | 편향
 chain rule | 연쇄법칙
+computer vision | 컴퓨터 비전
 contrast normalization | 대비 평준화
 convolution | 합성곱
 cost function | 비용 함수
