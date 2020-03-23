@@ -76,6 +76,7 @@ ensemble | 앙상블
 explicit | 
 fire (of neuron) | (뉴런의) 발화
 fully connected layer | 완전 연결 계층
+gradient | 경사
 gradient descent| 경사 하강법
 hierarchical representation | 계층적 표현
 image classification | 이미지 분류
