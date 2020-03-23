@@ -96,6 +96,7 @@ object detection | 객체 탐지
 one-hot | 원-핫
 parameter | 매개 변수
 pattern recognition | 패턴 인식
+perceptron | 퍼셉트론
 pooling | 풀링
 reflection | 반사
 regularization | 규제
