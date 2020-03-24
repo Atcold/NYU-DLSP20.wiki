@@ -29,6 +29,7 @@ Translator links: use "[username]: link" format to keep the readability of the t
 
 [Francesco]: https://github.com/nbafrank
 [LEONOB2014]: https://github.com/LEONOB2014
+[LecJackS]: https://github.com/lecjacks
 
 # Terminology conventions
 
