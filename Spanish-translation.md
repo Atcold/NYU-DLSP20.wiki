@@ -18,8 +18,8 @@
 |`02-3.md`  |                     |            |
 |`03.md`    |                     |            |
 |`03-1.md`  |                     |            |
-|`03-2.md`  |[LEONOB2014]         |            |
-|`03-3.md`  |[LEONOB2014]         |            |
+|`03-2.md`  |[LEONOB2014](https://github.com/LEONOB2014)         |            |
+|`03-3.md`  |[LEONOB2014](https://github.com/LEONOB2014)         |            |
 |`04.md`    |                     |            |
 |`04-1.md`  |                     |            |
 
