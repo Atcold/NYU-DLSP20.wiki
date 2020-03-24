@@ -18,8 +18,8 @@
 |`02-3.md`  |                     |            |
 |`03.md`    |                     |            |
 |`03-1.md`  |                     |            |
-|`03-2.md`  |[LEONOB2014](https://github.com/LEONOB2014)         |            |
-|`03-3.md`  |[LEONOB2014](https://github.com/LEONOB2014)         |            |
+|`03-2.md`  |[LEONOB2014]         |            |
+|`03-3.md`  |[LEONOB2014]         |            |
 |`04.md`    |                     |            |
 |`04-1.md`  |                     |            |
 
@@ -28,6 +28,7 @@ Translator links: use "[username]: link" format to keep the readability of the t
 -->
 
 [Francesco]: https://github.com/nbafrank
+[LEONOB2014]: https://github.com/LEONOB2014
 
 # Terminology conventions
 
