@@ -6,8 +6,8 @@
 
 | File name | Translate           | Review     |
 |:----------|:-----------         |:-------    |
-|`README.md`| Jack                |            |
-|`index.md` | Jack                |            |
+|`README.md`| [LecJackS]          |            |
+|`index.md` | [LecJackS]          |            |
 |`01.md`    |                     |            |
 |`01-1.md`  |                     |            |
 |`01-2.md`  |                     |            |
