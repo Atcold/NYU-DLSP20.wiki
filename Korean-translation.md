@@ -10,7 +10,7 @@
 |`index.md` |[Gio]                |            |
 |`01.md`    |[Gio]                |            |
 |`01-1.md`  |[Gio]                |            |
-|`01-2.md`  |                     |            |
+|`01-2.md`  |[Gio]                |            |
 |`01-3.md`  |                     |            |
 |`02.md`    |[Chanseok]           |            |
 |`02-1.md`  |                     |            |
@@ -42,6 +42,8 @@ Translator links: use "[username]: link" format to keep the readability of the t
 [Gio]: https://github.com/skyil7
 [Choong Hee]: #
 [Chanseok]: https://github.com/goodboychan
+
+
 # Terminology conventions
 
 ## Rules
