@@ -1,0 +1,117 @@
+<!--
+1. Please keep forms in alphabetical order.
+-->
+
+# Workload distribution
+
+| File name | Translate           | Review     |
+|:----------|:-----------         |:-------    |
+|`README.md`|                     |            |
+|`index.md` |                     |            |
+|`01.md`    |                     |            |
+|`01-1.md`  |                     |            |
+|`01-2.md`  |                     |            |
+|`01-3.md`  |                     |            |
+|`02.md`    |                     |            |
+|`02-1.md`  |                     |            |
+|`02-2.md`  |                     |            |
+|`02-3.md`  |                     |            |
+|`03.md`    |                     |            |
+|`03-1.md`  |                     |            |
+|`03-2.md`  |                     |            |
+|`03-3.md`  |                     |            |
+|`04.md`    |                     |            |
+|`04-1.md`  |                     |            |
+
+<!--
+Translator links: use "[username]: link" format to keep the readability of the table above.
+-->
+
+[Francesco]: https://github.com/nbafrank
+
+# Terminology conventions
+
+## Rules
+ - 
+```
+CNN -> CNN
+Convolutional neural nets -> 
+```
+ -
+```
+Dropout ->
+encoder -> 
+```
+
+## Terms
+
+Term| Translation
+--- | ---
+activation |
+activation function | 
+affine transformation | 
+(artificial) neural network | 
+autoencoder |
+autonomous vehicles |
+backpropagation |
+batch normalization |
+bias |
+chain rule |
+computer vision |
+contrast normalization |
+convolution |
+cost function |
+cybernetic |
+deep-learning |
+dropout |
+embedding |
+ensemble |
+explicit | 
+fully connected layer |
+gradient descent|
+hierarchical representation |
+image classification |
+image segmentation |
+implicit | 
+inference |
+Jacobian matrix |
+Jupyter Notebook |
+lane tracking |
+logistic regression |
+loss function |
+Nash equilibrium |
+natural language understanding | 
+natural language processing | 
+nearest neighbor | 
+object detection | 
+one-hot | 
+pattern recognition | 
+pooling |
+reflection |
+regularization |
+rotation |
+scaling |
+self-supervised learning | 
+scalar |
+semantic segmentation | 
+shearing | 
+speech recognition | 
+stochastic gradient descent | 
+supervised learning | 
+tensor |
+translation |
+trajectory |
+unsupervised learning | 
+visual cortex | 
+weight |
+weighted sum |
+
+
+
+Term| Explanation
+--- | ---
+actor critic | Actor Critic
+CNN | Convolutional Neural Network 
+GAN | generative adversarial networks 
+GPU | Graphic Processing Unit
+ReLU | Rectified linear unit
