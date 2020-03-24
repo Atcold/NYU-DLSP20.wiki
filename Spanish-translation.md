@@ -22,6 +22,18 @@
 |`03-3.md`  |[LEONOB2014]         |            |
 |`04.md`    |                     |            |
 |`04-1.md`  |                     |            |
+|`05.md`    |                     |            |
+|`05-1.md`  |                     |            |
+|`05-2.md`  |                     |            |
+|`05-3.md`  |                     |            |
+|`06.md`    |[victorsergio]       |            |
+|`06-1.md`  |[victorsergio]       |            |
+|`06-2.md`  |[victorsergio]       |            |
+|`06-3.md`  |[victorsergio]       |            |
+|`07.md`    |                     |            |
+|`07-1.md`  |                     |            |
+|`07-2.md`  |                     |            |
+|`07-3.md`  |                     |            |
 
 <!--
 Translator links: use "[username]: link" format to keep the readability of the table above.
@@ -31,6 +43,7 @@ Translator links: use "[username]: link" format to keep the readability of the t
 [LEONOB2014]: https://github.com/LEONOB2014
 [LecJackS]: https://github.com/lecjacks
 [je-santos]: https://github.com/je-santos
+[victorsergio]: https://github.com/victorsergio
 
 # Terminology conventions
 
