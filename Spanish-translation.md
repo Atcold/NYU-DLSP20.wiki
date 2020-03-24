@@ -6,7 +6,7 @@
 
 | File name | Translate           | Review     |
 |:----------|:-----------         |:-------    |
-|`README.md`|                     |            |
+|`README.md`| Jack                |            |
 |`index.md` |                     |            |
 |`01.md`    |                     |            |
 |`01-1.md`  |                     |            |
