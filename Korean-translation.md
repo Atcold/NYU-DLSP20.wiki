@@ -103,6 +103,7 @@ inference | 추론
 Jacobian matrix | 야코비안 행렬
 Jupyter Notebook | 주피터 노트북
 lane tracking | 차선 추적
+lecture part A| 이론 part A
 logistic regression | 로지스틱 회귀
 loss function | 손실함수
 Nash equilibrium | 내시 균형
@@ -115,6 +116,7 @@ parameter | 매개 변수
 pattern recognition | 패턴 인식
 perceptron | 퍼셉트론
 pooling | 풀링
+practicum | 실습
 reflection | 반사
 regularization | 규제
 rotation | 로테이션
