@@ -9,7 +9,7 @@
 |`README.md`| [LecJackS]          |            |
 |`index.md` | [LecJackS]          |            |
 |`01.md`    | [LecJackS]          |            |
-|`01-1.md`  |                     |            |
+|`01-1.md`  | [LecJackS]          |            |
 |`01-2.md`  |                     |            |
 |`01-3.md`  |                     |            |
 |`02.md`    |                     |            |
