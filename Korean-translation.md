@@ -41,7 +41,7 @@ Translator links: use "[username]: link" format to keep the readability of the t
 
 [Gio]: https://github.com/skyil7
 [Choong Hee]: #
-
+[Chanseok]: https://github.com/goodboychan
 # Terminology conventions
 
 ## Rules
