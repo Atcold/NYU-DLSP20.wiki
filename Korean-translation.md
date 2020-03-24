@@ -40,7 +40,7 @@ Translator links: use "[username]: link" format to keep the readability of the t
 -->
 
 [Gio]: https://github.com/skyil7
-[Choong Hee]: #
+[Choong Hee]: https://github.com/choongheelee
 [Chanseok]: https://github.com/goodboychan
 
 
