@@ -47,6 +47,14 @@ encoder ->
 
 ## Terms
 
+### Non-technical
+Term| Translation
+--- | ---
+Class | Clase
+Lecture | Lección
+Practicum | Práctica
+
+### Technical
 Term| Translation
 --- | ---
 activation |
