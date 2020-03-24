@@ -30,6 +30,7 @@ Translator links: use "[username]: link" format to keep the readability of the t
 [Francesco]: https://github.com/nbafrank
 [LEONOB2014]: https://github.com/LEONOB2014
 [LecJackS]: https://github.com/lecjacks
+[je-santos]: https://github.com/je-santos
 
 # Terminology conventions
 
@@ -88,7 +89,7 @@ Jacobian matrix |
 Jupyter Notebook |
 lane tracking |
 logistic regression |
-loss function |
+loss function | función de costo
 Nash equilibrium |
 natural language understanding | 
 natural language processing | 
@@ -108,13 +109,13 @@ shearing |
 speech recognition | 
 stochastic gradient descent | 
 supervised learning | 
-tensor |
+tensor | tensor
 translation |
-trajectory |
+trajectory | trayectoria
 unsupervised learning | 
 visual cortex | 
-weight |
-weighted sum |
+weight | peso
+weighted sum | 
 
 
 
