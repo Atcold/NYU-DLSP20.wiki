@@ -20,8 +20,8 @@
 |`03-1.md`  |[jiqihumanR]         |            |
 |`03-2.md`  |[Mingyang]           |            |
 |`03-3.md`  |[Matt]                     |            |
-|`04.md`    |                     |            |
-|`04-1.md`  |                     |            |
+|`04.md`    |[jiqihumanR]         |            |
+|`04-1.md`  |[jiqihumanR]         |            |
 
 <!--
 Translator links: use "[username]: link" format to keep the readability of the table above.
@@ -96,6 +96,10 @@ visual cortex | 视觉皮层
 weight | 权重
 weight decay | 权重衰减
 weighted sum | 加权和
+activation-selective neuron | 选择性激活神经元
+receptive field | 感受野
+hypernetwork | 超网络
+
 
 ## Names of people
 
