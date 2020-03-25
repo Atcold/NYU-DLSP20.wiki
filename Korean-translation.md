@@ -22,10 +22,10 @@
 |`03-3.md`  |                     |            |
 |`04.md`    |[Choong Hee]         |            |
 |`04-1.md`  |[Choong Hee]         |            |
-|`05.md`    |                     |            |
-|`05-1.md`  |                     |            |
-|`05-2.md`  |                     |            |
-|`05-3.md`  |                     |            |
+|`05.md`    |[Ryan]               |            |
+|`05-1.md`  |[Ryan]               |            |
+|`05-2.md`  |[Ryan]               |            |
+|`05-3.md`  |[Ryan]               |            |
 |`06.md`    |                     |            |
 |`06-1.md`  |                     |            |
 |`06-2.md`  |                     |            |
@@ -43,6 +43,7 @@ Translator links: use "[username]: link" format to keep the readability of the t
 [Choong Hee]: https://github.com/choongheelee
 [Chanseok]: https://github.com/goodboychan
 [Jinwoo]: https://github.com/deeesp
+[Ryan]: https://github.com/seungjaeryanlee
 
 # Terminology conventions
 
