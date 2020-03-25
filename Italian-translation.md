@@ -47,18 +47,18 @@ Encoder -> Encoder
 
 Term| Translation
 --- | ---
-activation | 
-activation function | 
+activation | attivazione
+activation function | funzione di attivazione
 affine transformation | trasformazione affine
-(artificial) neural network | 
-autoencoder |
-autonomous vehicles |
-backpropagation |
-batch normalization |
+(artificial) neural network | rete neurale (artificiale)
+autoencoder | autocodificatore / autoencoder
+autonomous vehicles | auto autonome
+backpropagation | retropropagazione
+batch normalization | normalizzazione del batch
 bias | distorsione / bias
-chain rule |
-computer vision |
-contrast normalization |
+chain rule | regola della catena
+computer vision | visione artificiale 
+contrast normalization | normalizzazione del contrasto
 convolution | convoluzione
 cost function | funzione di costo / funzione di perdita
 cybernetic |
@@ -68,7 +68,7 @@ embedding |
 ensemble |
 explicit | 
 fully connected layer |
-gradient descent | 
+gradient descent | discesa del gradiente / gradient descent
 hierarchical representation |
 image classification |
 image segmentation |
