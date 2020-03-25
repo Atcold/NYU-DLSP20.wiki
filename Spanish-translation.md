@@ -6,10 +6,10 @@
 
 | File name | Translate           | Review     |
 |:----------|:-----------         |:-------    |
-|`README.md`| [LecJackS]          |            |
-|`index.md` | [LecJackS]          |            |
-|`01.md`    | [LecJackS]          |            |
-|`01-1.md`  | [LecJackS]          |            |
+|`README.md`| [LecJackS]          | Pending    |
+|`index.md` | [LecJackS]          | Pending    |
+|`01.md`    | [LecJackS]          | Pending    |
+|`01-1.md`  | [LecJackS]          | Pending    |
 |`01-2.md`  | [victorsergio]      |            |
 |`01-3.md`  | [JuanMartinez]      |            |
 |`02.md`    | [JuanMartinez]      |            |
