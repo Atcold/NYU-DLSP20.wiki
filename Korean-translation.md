@@ -10,10 +10,10 @@
 |`index.md` |[Gio]                |            |
 |`01.md`    |[Gio]                |[Chanseok]  |
 |`01-1.md`  |[Gio]                |[Chanseok]  |
-|`01-2.md`  |[Gio]                |            |
+|`01-2.md`  |[Gio]                |[Ryan]      |
 |`01-3.md`  |                     |            |
 |`02.md`    |[Chanseok]           |[Gio]       |
-|`02-1.md`  |[Chanseok]           |            |
+|`02-1.md`  |[Chanseok]           |[Ryan]      |
 |`02-2.md`  |                     |            |
 |`02-3.md`  |                     |            |
 |`03.md`    | [Jinwoo]            |            |
