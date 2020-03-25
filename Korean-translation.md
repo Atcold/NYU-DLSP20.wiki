@@ -14,8 +14,8 @@
 |`01-3.md`  |[Ryan]               |            |
 |`02.md`    |[Chanseok]           |[Gio]       |
 |`02-1.md`  |[Chanseok]           |[Ryan]      |
-|`02-2.md`  |                     |            |
-|`02-3.md`  |                     |            |
+|`02-2.md`  |[SeungHeon]          |            |
+|`02-3.md`  |[SeungHeon]          |            |
 |`03.md`    | [Jinwoo]            |            |
 |`03-1.md`  | [Jinwoo]            |            |
 |`03-2.md`  |                     |            |
@@ -44,7 +44,7 @@ Translator links: use "[username]: link" format to keep the readability of the t
 [Chanseok]: https://github.com/goodboychan
 [Jinwoo]: https://github.com/deeesp
 [Ryan]: https://github.com/seungjaeryanlee
-
+[SeungHeon] : https://github.com/dohppak
 # Terminology conventions
 
 ## Rules
