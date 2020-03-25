@@ -47,6 +47,7 @@ Translator links: use "[username]: link" format to keep the readability of the t
 [JuanMartinez]: https://github.com/juanmartinezitm
 [AndresCastro]: https://github.com/andrescastro-itm
 [Manuel Piñar-Molina]: https://github.com/manuelpinar
+[Mauricio Oliveto]: https://github.com/olivetom
 # Terminology conventions
 
 ## Rules
