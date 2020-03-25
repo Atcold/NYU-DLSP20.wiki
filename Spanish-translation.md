@@ -22,8 +22,8 @@
 |`03-3.md`  |[LEONOB2014]         |            |
 |`04.md`    |[Manuel Piñar-Molina]|            |
 |`04-1.md`  |[Manuel Piñar-Molina]|            |
-|`05.md`    |                     |            |
-|`05-1.md`  |                     |            |
+|`05.md`    | [LecJackS]          |            |
+|`05-1.md`  | [LecJackS]          |            |
 |`05-2.md`  |                     |            |
 |`05-3.md`  |                     |            |
 |`06.md`    | Stop here           |            |
