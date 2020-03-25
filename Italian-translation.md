@@ -47,20 +47,20 @@ Encoder -> Encoder
 
 Term| Translation
 --- | ---
-activation |
+activation | 
 activation function | 
-affine transformation | 
+affine transformation | trasformazione affine
 (artificial) neural network | 
 autoencoder |
 autonomous vehicles |
 backpropagation |
 batch normalization |
-bias |
+bias | distorsione / bias
 chain rule |
 computer vision |
 contrast normalization |
-convolution |
-cost function |
+convolution | convoluzione
+cost function | funzione di costo / funzione di perdita
 cybernetic |
 deep-learning |
 dropout |
@@ -68,16 +68,16 @@ embedding |
 ensemble |
 explicit | 
 fully connected layer |
-gradient descent|
+gradient descent | 
 hierarchical representation |
 image classification |
 image segmentation |
 implicit | 
-inference |
-Jacobian matrix |
+inference | inferenza
+Jacobian matrix | matrice jacobiana
 Jupyter Notebook |
 lane tracking |
-logistic regression |
+logistic regression | 
 loss function |
 Nash equilibrium |
 natural language understanding | 
@@ -98,8 +98,8 @@ shearing |
 speech recognition | 
 stochastic gradient descent | 
 supervised learning | 
-tensor |
-translation |
+tensor | tensore
+translation | traslazione
 trajectory |
 unsupervised learning | 
 visual cortex | 
