@@ -44,7 +44,7 @@ Translator links: use "[username]: link" format to keep the readability of the t
 [Chanseok]: https://github.com/goodboychan
 [Jinwoo]: https://github.com/deeesp
 [Ryan]: https://github.com/seungjaeryanlee
-[SeungHeon] : https://github.com/dohppak
+[SeungHeon]: https://github.com/dohppak
 # Terminology conventions
 
 ## Rules
