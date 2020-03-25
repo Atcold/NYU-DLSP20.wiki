@@ -14,8 +14,8 @@
 |`01-3.md`  | [JuanMartinez]      |            |
 |`02.md`    | [JuanMartinez]      |            |
 |`02-1.md`  | [JuanMartinez]      |            |
-|`02-2.md`  |                     |            |
-|`02-3.md`  |                     |            |
+|`02-2.md`  | [AndresCastro]      |            |
+|`02-3.md`  | [AndresCastro]      |            |
 |`03.md`    |[je-santos]          |            |
 |`03-1.md`  |[je-santos]          |            |
 |`03-2.md`  |[LEONOB2014]         |            |
@@ -45,7 +45,7 @@ Translator links: use "[username]: link" format to keep the readability of the t
 [je-santos]: https://github.com/je-santos
 [victorsergio]: https://github.com/victorsergio
 [JuanMartinez]: https://github.com/juanmartinezitm
-
+[AndresCastro]: https://github.com/andrescastro-itm
 # Terminology conventions
 
 ## Rules
