@@ -72,65 +72,64 @@ Practicum | Práctica
 ### Technical
 Term| Translation
 --- | ---
-activation |
-activation function | 
-affine transformation | 
-(artificial) neural network | 
-autoencoder |
-autonomous vehicles |
-backpropagation |
-batch normalization |
-bias |
-chain rule |
-computer vision |
-contrast normalization |
-convolution |
-cost function |
-cybernetic |
-deep-learning |
-dropout |
-embedding |
-ensemble |
-explicit | 
-fully connected layer |
-gradient descent|
-hierarchical representation |
-image classification |
-image segmentation |
-implicit | 
-inference |
-Jacobian matrix |
-Jupyter Notebook |
+activation | activación
+activation function | función de activación
+affine transformation | transformación afín
+(artificial) neural network | red neuronal artificial (NN) 
+autoencoder | autoencoder
+autonomous vehicles | vehículos autónomos
+backpropagation | retroprop / retropropagación / propagación hacia atrás
+batch normalization | normalización por *batch*
+bias | sesgo
+chain rule | regla de la cadena
+computer vision | visión por computadora
+contrast normalization | normalización de contraste
+convolution | convolución
+cost function | función de costo
+cybernetic | cibernética
+deep-learning | aprendizaje profundo
+dropout | *dropout*
+embedding | *embedding*
+ensemble | 
+explicit | explícito
+fully connected layer | capa *fully connected*?
+gradient descent| descenso de gradiente
+hierarchical representation | representación jerárquica
+image classification | clasificación de imágenes
+image segmentation | segmentación de imágenes
+implicit | implícito
+inference | inferencia
+Jacobian matrix | matriz Jacobiana / Jacobiano
+Jupyter Notebook | *Jupyter Notebook*
 lane tracking |
-logistic regression |
+logistic regression | regresión logística
 loss function | función de costo
-Nash equilibrium |
-natural language understanding | 
-natural language processing | 
-nearest neighbor | 
-object detection | 
-one-hot | 
-pattern recognition | 
-pooling |
-reflection |
-regularization |
-rotation |
-scaling |
-self-supervised learning | 
-scalar |
-semantic segmentation | 
+Nash equilibrium | equilibrio de Nash
+natural language understanding | comprensión del lenguaje natural
+natural language processing | procesamiento del lenguaje natural
+nearest neighbor | vecinos cercanos
+object detection | detección de objetos
+one-hot | *one-hot*
+pattern recognition | reconocimiento de patrones
+pooling | *pooling*
+reflection | 
+regularization | regularización
+rotation | rotación
+scaling | escalamiento
+self-supervised learning | aprendizaje auto-supervisado
+scalar | escalar
+semantic segmentation | segmentación semántica
 shearing | 
-speech recognition | 
-stochastic gradient descent | 
-supervised learning | 
+speech recognition | reconocimiento del habla
+stochastic gradient descent | descenso de gradiente estocástico (SGD)
+supervised learning | aprendizaje supervisado
 tensor | tensor
-translation |
+translation | traslación
 trajectory | trayectoria
-unsupervised learning | 
-visual cortex | 
+unsupervised learning | aprendizaje no supervisado
+visual cortex | corteza visual
 weight | peso
-weighted sum | 
-
+weighted sum | suma ponderada
 
 
 Term| Explanation
