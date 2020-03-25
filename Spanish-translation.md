@@ -24,8 +24,8 @@
 |`04-1.md`  |[Manuel Piñar-Molina]|            |
 |`05.md`    | [LecJackS]          |            |
 |`05-1.md`  | [LecJackS]          |            |
-|`05-2.md`  |                     |            |
-|`05-3.md`  |                     |            |
+|`05-2.md`  | [Mauricio Oliveto]  |            |
+|`05-3.md`  | [Mauricio Oliveto]  |            |
 |`06.md`    | Stop here           |            |
 |`06-1.md`  |                     |            |
 |`06-2.md`  |                     |            |
