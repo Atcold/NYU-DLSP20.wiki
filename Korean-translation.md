@@ -8,8 +8,8 @@
 |:----------|:-----------         |:-------    |
 |`README.md`|[Gio]                |            |
 |`index.md` |[Gio]                |            |
-|`01.md`    |[Gio]                |            |
-|`01-1.md`  |[Gio]                |            |
+|`01.md`    |[Gio]                |[Chanseok]  |
+|`01-1.md`  |[Gio]                |[Chanseok]  |
 |`01-2.md`  |[Gio]                |            |
 |`01-3.md`  |                     |            |
 |`02.md`    |[Chanseok]           |[Gio]       |
