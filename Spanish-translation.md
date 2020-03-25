@@ -10,7 +10,7 @@
 |`index.md` | [LecJackS]          |            |
 |`01.md`    | [LecJackS]          |            |
 |`01-1.md`  | [LecJackS]          |            |
-|`01-2.md`  |                     |            |
+|`01-2.md`  | [victorsergio]      |            |
 |`01-3.md`  | [JuanMartinez]      |            |
 |`02.md`    | [JuanMartinez]      |            |
 |`02-1.md`  | [JuanMartinez]      |            |
@@ -20,8 +20,8 @@
 |`03-1.md`  |[je-santos]          |            |
 |`03-2.md`  |[LEONOB2014]         |            |
 |`03-3.md`  |[LEONOB2014]         |            |
-|`04.md`    |[victorsergio]       |            |
-|`04-1.md`  |[victorsergio]       |            |
+|`04.md`    |                     |            |
+|`04-1.md`  |                     |            |
 |`05.md`    |                     |            |
 |`05-1.md`  |                     |            |
 |`05-2.md`  |                     |            |
