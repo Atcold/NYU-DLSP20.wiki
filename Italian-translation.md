@@ -35,12 +35,12 @@ Translator links: use "[username]: link" format to keep the readability of the t
  - 
 ```
 CNN -> CNN
-Convolutional neural nets -> 
+Convolutional neural nets -> rete neurale convoluzionale
 ```
  -
 ```
-Dropout ->
-encoder -> 
+Dropout -> Dropout
+Encoder -> Encoder
 ```
 
 ## Terms
