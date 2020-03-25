@@ -11,9 +11,9 @@
 |`01.md`    | [LecJackS]          |            |
 |`01-1.md`  | [LecJackS]          |            |
 |`01-2.md`  |                     |            |
-|`01-3.md`  |                     |            |
-|`02.md`    |                     |            |
-|`02-1.md`  |                     |            |
+|`01-3.md`  | [JuanMartinez]      |            |
+|`02.md`    | [JuanMartinez]      |            |
+|`02-1.md`  | [JuanMartinez]      |            |
 |`02-2.md`  |                     |            |
 |`02-3.md`  |                     |            |
 |`03.md`    |[je-santos]          |            |
@@ -44,6 +44,7 @@ Translator links: use "[username]: link" format to keep the readability of the t
 [LecJackS]: https://github.com/lecjacks
 [je-santos]: https://github.com/je-santos
 [victorsergio]: https://github.com/victorsergio
+[JuanMartinez]: https://github.com/juanmartinezitm
 
 # Terminology conventions
 
