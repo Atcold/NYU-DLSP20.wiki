@@ -46,7 +46,7 @@ Convolutional neural nets -> rete neurale convoluzionale (CNN, Convolutional Neu
 Dropout -> Dropout
 
 # Concetto del codificatore è presente in vari campi ingegneristici, quindi usiamo la parola italiana.
-# Aggiungere la parentesi la prima volta che usi il termine nel testo.
+# Aggiungere la parentesi la prima volta che usa il termine nel testo.
 Encoder -> Codificatore (Encoder)
 ```
 
