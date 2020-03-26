@@ -30,18 +30,24 @@ Translator links: use "[username]: link" format to keep the readability of the t
 [Nantas]: https://github.com/edran
 [Francesco]: https://github.com/nbafrank
 
+
 # Terminology conventions
 
 ## Rules
  - 
 ```
+# Acronimi non si cambiano
 CNN -> CNN
-Convolutional neural nets -> rete neurale convoluzionale
-```
- -
-```
+
+# Aggiungere la parentesi la prima volta che usa il termine nel testo.
+Convolutional neural nets -> rete neurale convoluzionale (CNN, Convolutional Neural Network)
+
+# Dropout non ha traduzione, poiché non usato al di fuori di gergo AI/ML
 Dropout -> Dropout
-Encoder -> Encoder
+
+# Concetto del codificatore è presente in vari campi ingegneristici, quindi usiamo la parola italiana.
+# Aggiungere la parentesi la prima volta che usi il termine nel testo.
+Encoder -> Codificatore (Encoder)
 ```
 
 ## Terms
