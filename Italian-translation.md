@@ -8,10 +8,10 @@
 |:----------|:-----------         |:-------    |
 |`README.md`|                     |            |
 |`index.md` |                     |            |
-|`01.md`    | @edran              |            |
-|`01-1.md`  | @edran              |            |
+|`01.md`    | Nantas (@edran)     |            |
+|`01-1.md`  | Nantas (@edran)     |            |
 |`01-2.md`  |                     |            |
-|`01-3.md`  |Edoardo Gomba        |            |
+|`01-3.md`  | Edoardo Gomba       |            |
 |`02.md`    | Edoardo Gomba       |            |
 |`02-1.md`  |                     |            |
 |`02-2.md`  |                     |            |
