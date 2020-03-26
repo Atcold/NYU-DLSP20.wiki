@@ -34,9 +34,9 @@ Translator links: use "[username]: link" format to keep the readability of the t
 # Terminology conventions
 
 ## Rules
- - 
+
 ```
-# Acronimi non si cambiano
+# Acronimi non si cambiano.
 CNN -> CNN
 
 # Aggiungere la parentesi la prima volta che usa il termine nel testo.
