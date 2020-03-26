@@ -12,7 +12,7 @@
 |`01-1.md`  | @edran              |            |
 |`01-2.md`  |                     |            |
 |`01-3.md`  |Edoardo Gomba        |            |
-|`02.md`    |                     |            |
+|`02.md`    | Edoardo Gomba       |            |
 |`02-1.md`  |                     |            |
 |`02-2.md`  |                     |            |
 |`02-3.md`  |                     |            |
