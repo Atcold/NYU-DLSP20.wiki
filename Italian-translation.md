@@ -58,8 +58,8 @@ activation | attivazione
 activation function | funzione di attivazione
 affine transformation | trasformazione affine
 (artificial) neural network | rete neurale (artificiale)
-autoencoder | autocodificatore / autoencoder
-autonomous vehicles | auto autonome
+autoencoder | auto-codificatore / autoencoder
+autonomous vehicles | veicoli autonomi
 backpropagation | retropropagazione
 batch normalization | normalizzazione del batch
 bias | distorsione / bias
@@ -68,27 +68,28 @@ computer vision | visione artificiale
 contrast normalization | normalizzazione del contrasto
 convolution | convoluzione
 cost function | funzione di costo / funzione di perdita
-cybernetic |
-deep-learning |
-dropout |
-embedding |
-ensemble |
-explicit | 
+cybernetic | cibernetico
+deep-learning | apprendimento profondo
+dropout | dropout
+embedding | embedding
+ensemble | ensemble
+explicit | esplicito 
 fully connected layer |
 gradient descent | discesa del gradiente / gradient descent
-hierarchical representation |
+hierarchical representation | rappresentazione gerarchica
 image classification |
 image segmentation |
 implicit | 
 inference | inferenza
 Jacobian matrix | matrice jacobiana
-Jupyter Notebook |
+Jupyter Notebook | Jupyter notebook
 lane tracking |
 logistic regression | 
 loss function |
+machine learning | apprendimento automatico
 Nash equilibrium |
-natural language understanding | 
-natural language processing | 
+natural language understanding | comprensione del linguaggio naturale
+natural language processing | elaborazione del linguaggio naturale
 nearest neighbor | 
 object detection | 
 one-hot | 
@@ -98,18 +99,18 @@ reflection |
 regularization |
 rotation |
 scaling |
-self-supervised learning | 
+self-supervised learning | apprendimento auto-supervisionato
 scalar |
 semantic segmentation | 
 shearing | 
 speech recognition | 
 stochastic gradient descent | 
-supervised learning | 
+supervised learning | apprendimento supervisionato
 tensor | tensore
 translation | traslazione
 trajectory |
-unsupervised learning | 
-visual cortex | 
+unsupervised learning | apprendimento non-supervisionato
+visual cortex | corteccia visiva
 weight |
 weighted sum |
 
