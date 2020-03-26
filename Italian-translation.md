@@ -103,7 +103,7 @@ self-supervised learning | apprendimento auto-supervisionato
 scalar |
 semantic segmentation | 
 shearing | 
-speech recognition | 
+speech recognition | riconoscimento vocale
 stochastic gradient descent | 
 supervised learning | apprendimento supervisionato
 tensor | tensore
