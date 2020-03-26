@@ -13,7 +13,7 @@
 |`01-2.md`  |                     |            |
 |`01-3.md`  | Edoardo Gomba       |            |
 |`02.md`    | Edoardo Gomba       |            |
-|`02-1.md`  |                     |            |
+|`02-1.md`  | Edoardo Gomba       |            |
 |`02-2.md`  |                     |            |
 |`02-3.md`  |                     |            |
 |`03.md`    |                     |            |
