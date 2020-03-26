@@ -6,10 +6,10 @@
 
 | File name | Translate           | Review     |
 |:----------|:-----------         |:-------    |
-|`README.md`|                     |            |
-|`index.md` |                     |            |
-|`01.md`    | Nantas (@edran)     |            |
-|`01-1.md`  | Nantas (@edran)     |            |
+|`README.md`| Nantas              |            |
+|`index.md` | Nantas              |            |
+|`01.md`    | Nantas              |            |
+|`01-1.md`  | Nantas              |            |
 |`01-2.md`  |                     |            |
 |`01-3.md`  | Edoardo Gomba       |            |
 |`02.md`    | Edoardo Gomba       |            |
@@ -27,6 +27,7 @@
 Translator links: use "[username]: link" format to keep the readability of the table above.
 -->
 
+[Nantas]: https://github.com/edran
 [Francesco]: https://github.com/nbafrank
 
 # Terminology conventions
