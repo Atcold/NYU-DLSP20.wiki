@@ -6,10 +6,10 @@
 
 | File name | Translate           | Review     |
 |:----------|:-----------         |:-------    |
-|`README.md`| Nantas              |            |
-|`index.md` | Nantas              |            |
-|`01.md`    | Nantas              |            |
-|`01-1.md`  | Nantas              |            |
+|`README.md`| [Nantas]            |            |
+|`index.md` | [Nantas]            |            |
+|`01.md`    | [Nantas]            |            |
+|`01-1.md`  | [Nantas]            |            |
 |`01-2.md`  |                     |            |
 |`01-3.md`  | Edoardo Gomba       |            |
 |`02.md`    | Edoardo Gomba       |            |
