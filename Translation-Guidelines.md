@@ -2,6 +2,10 @@ Thank you for your interest about contributing translation.
 
 Here is your guideline & tips for contribution.
 
+1. [Preserve original content](#preserve-original-content)
+2. [Language Code](#language-code)
+
+
 # Preserve original content
 
 While translating, keep the original content in English being translated as commented text:
