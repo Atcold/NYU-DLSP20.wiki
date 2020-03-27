@@ -26,8 +26,8 @@
 |`05-1.md`  | [LecJackS]          | Pending    |
 |`05-2.md`  | [Mauricio Oliveto]  |            |
 |`05-3.md`  | [Mauricio Oliveto]  |            |
-|`06.md`    | [marylicious]       |            |
-|`06-1.md`  | [marylicious]       |            |
+|`06.md`    | **Stop here!**      |            |
+|`06-1.md`  |                     |            |
 |`06-2.md`  |                     |            |
 |`06-3.md`  |                     |            |
 |`07.md`    |                     |            |
