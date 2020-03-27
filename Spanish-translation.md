@@ -14,7 +14,7 @@
 |`01-3.md`  | [JuanMartinez]      |            |
 |`02.md`    | [JuanMartinez]      |            |
 |`02-1.md`  | [JuanMartinez]      |            |
-|`02-2.md`  | [AndresCastro]      |            |
+|`02-2.md`  | [AndresCastro]      | Pending    |
 |`02-3.md`  | [AndresCastro]      |            |
 |`03.md`    |[je-santos]          |            |
 |`03-1.md`  |[je-santos]          |            |
