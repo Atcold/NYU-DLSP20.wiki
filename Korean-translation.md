@@ -23,8 +23,8 @@
 |`04.md`    |[Choong Hee]         |            |
 |`04-1.md`  |[Choong Hee]         |            |
 |`05.md`    |[Ryan]               |            |
-|`05-1.md`  |                     |            |
-|`05-2.md`  |                     |            |
+|`05-1.md`  |[Jieun]              |            |
+|`05-2.md`  |[Jieun]              |            |
 |`05-3.md`  |                     |            |
 |`06.md`    | Stop here           |            |
 |`06-1.md`  |                     |            |
@@ -46,6 +46,7 @@ Translator links: use "[username]: link" format to keep the readability of the t
 [Ryan]: https://github.com/seungjaeryanlee
 [SeungHeon]: https://github.com/dohppak
 [Woosuk]: #
+[Jieun]: https://github.com/eugene-renoir
 
 # Terminology conventions
 
