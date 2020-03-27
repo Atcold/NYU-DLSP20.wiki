@@ -10,7 +10,7 @@
 |`index.md` | [Nantas]            |            |
 |`01.md`    | [Nantas]            |            |
 |`01-1.md`  | [Nantas]            |            |
-|`01-2.md`  |                     |            |
+|`01-2.md`  | [Stefano]           |            |
 |`01-3.md`  | Edoardo Gomba       |            |
 |`02.md`    | Edoardo Gomba       |            |
 |`02-1.md`  | Edoardo Gomba       |            |
@@ -29,6 +29,7 @@ Translator links: use "[username]: link" format to keep the readability of the t
 
 [Nantas]: https://github.com/edran
 [Francesco]: https://github.com/nbafrank
+[Stefano]: https://github.com/pste
 
 
 # Terminology conventions
