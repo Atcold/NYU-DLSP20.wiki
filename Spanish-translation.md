@@ -28,7 +28,7 @@
 |`05-3.md`  | [Mauricio Oliveto]  |            |
 |`06.md`    | [marylicious]       |            |
 |`06-1.md`  | [marylicious]       |            |
-|`06-2.md`  |                     |            |
+|`06-2.md`  | [marylicious]       |            |
 |`06-3.md`  |                     |            |
 |`07.md`    |                     |            |
 |`07-1.md`  |                     |            |
