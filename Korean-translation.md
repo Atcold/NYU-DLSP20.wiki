@@ -19,7 +19,7 @@
 |`03.md`    | [Jinwoo]            |            |
 |`03-1.md`  | [Jinwoo]            |            |
 |`03-2.md`  | [Wonseon]           |            |
-|`03-3.md`  |                     |            |
+|`03-3.md`  | [Seok Hoan]         |            |
 |`04.md`    |[Choong Hee]         |            |
 |`04-1.md`  |[Choong Hee]         |            |
 |`05.md`    |[Ryan]               |            |
@@ -48,6 +48,7 @@ Translator links: use "[username]: link" format to keep the readability of the t
 [Woosuk]: #
 [Jieun]: https://github.com/eugene-renoir
 [Wonseon]: https://github.com/milez770
+[Seok Hoan]: https://github.com/shc443
 
 # Terminology conventions
 
