@@ -16,3 +16,11 @@ Use
 before each block of text, titles, and captions below images.
 
 This helps to keep track of which version has been translated, and makes much easier the reviewing process.
+
+# Language Code
+
+Please add `[your language code]` before your title of PR. Like below.
+
+`[KR]Translation of 02`
+
+Also we should classify our PR like _translation_, _fix_ , etc.
