@@ -23,8 +23,8 @@
 |`04.md`    |[Choong Hee]         |            |
 |`04-1.md`  |[Choong Hee]         |            |
 |`05.md`    |[Ryan]               |            |
-|`05-1.md`  |                     |            |
-|`05-2.md`  |                     |            |
+|`05-1.md`  |[Jieun]              |            |
+|`05-2.md`  |[Jieun]              |            |
 |`05-3.md`  |                     |            |
 |`06.md`    | Stop here           |            |
 |`06-1.md`  |                     |            |
