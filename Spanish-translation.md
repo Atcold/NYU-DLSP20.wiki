@@ -22,8 +22,8 @@
 |`03-3.md`  |[LEONOB2014]         |            |
 |`04.md`    |[Manuel Piñar-Molina]|            |
 |`04-1.md`  |[Manuel Piñar-Molina]|            |
-|`05.md`    | [LecJackS]          |            |
-|`05-1.md`  | [LecJackS]          |            |
+|`05.md`    | [LecJackS]          | Pending    |
+|`05-1.md`  | [LecJackS]          | Pending    |
 |`05-2.md`  | [Mauricio Oliveto]  |            |
 |`05-3.md`  | [Mauricio Oliveto]  |            |
 |`06.md`    | [marylicious]       |            |
