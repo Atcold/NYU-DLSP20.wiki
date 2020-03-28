@@ -11,9 +11,9 @@
 |`01.md`    | [Nantas]            |            |
 |`01-1.md`  | [Nantas]            |            |
 |`01-2.md`  | [Stefano]           |            |
-|`01-3.md`  | Edoardo Gomba       |            |
-|`02.md`    | Edoardo Gomba       |            |
-|`02-1.md`  | Edoardo Gomba       |            |
+|`01-3.md`  | [Edoardo]           |            |
+|`02.md`    | [Edoardo]           |            |
+|`02-1.md`  | [Edoardo]           |            |
 |`02-2.md`  | [Yuri]              |            |
 |`02-3.md`  | [Yuri]              |            |
 |`03.md`    |                     |            |
@@ -31,6 +31,7 @@ Translator links: use "[username]: link" format to keep the readability of the t
 [Francesco]: https://github.com/nbafrank
 [Stefano]: https://github.com/pste
 [Yuri]:https://github.com/YuriGardinazzi
+[Edoardo]:https://github.com/egm3387
 
 # Terminology conventions
 
