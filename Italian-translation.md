@@ -14,8 +14,8 @@
 |`01-3.md`  | Edoardo Gomba       |            |
 |`02.md`    | Edoardo Gomba       |            |
 |`02-1.md`  | Edoardo Gomba       |            |
-|`02-2.md`  | [Yuri Gardinazzi]   |            |
-|`02-3.md`  | [Yuri Gardinazzi]   |            |
+|`02-2.md`  | [Yuri]              |            |
+|`02-3.md`  | [Yuri]              |            |
 |`03.md`    |                     |            |
 |`03-1.md`  |                     |            |
 |`03-2.md`  |                     |            |
