@@ -10,7 +10,7 @@
 |`index.md` | [LecJackS]          | Pending    |
 |`01.md`    | [LecJackS]          | Pending    |
 |`01-1.md`  | [LecJackS]          | Pending    |
-|`01-2.md`  | [victorsergio]      |            |
+|`01-2.md`  | [victorsergio]      | Pending    |
 |`01-3.md`  | [JuanMartinez]      |            |
 |`02.md`    | [JuanMartinez]      |            |
 |`02-1.md`  | [JuanMartinez]      |            |
