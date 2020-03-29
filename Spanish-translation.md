@@ -4,36 +4,36 @@
 
 # Workload distribution
 
-| File name | Translate           | Review     |
-|:----------|:-----------         |:-------    |
-|`README.md`| [LecJackS]          | [victorsergio]    |
-|`index.md` | [LecJackS]          | Pending    |
-|`01.md`    | [LecJackS]          |[victorsergio]    |
-|`01-1.md`  | [LecJackS]          |[victorsergio]    |
-|`01-2.md`  | [victorsergio]      | Pending    |
-|`01-3.md`  | [JuanMartinez]      |            |
-|`02.md`    | [JuanMartinez]      |            |
-|`02-1.md`  | [JuanMartinez]      |            |
-|`02-2.md`  | [AndresCastro]      | Pending    |
-|`02-3.md`  | [AndresCastro]      |            |
-|`03.md`    |[je-santos]          |            |
-|`03-1.md`  |[je-santos]          |            |
-|`03-2.md`  |[LEONOB2014]         |            |
-|`03-3.md`  |[LEONOB2014]         |            |
-|`04.md`    |[Manuel Piñar-Molina]|            |
-|`04-1.md`  |[Manuel Piñar-Molina]|            |
-|`05.md`    | [LecJackS]          | Pending    |
-|`05-1.md`  | [LecJackS]          | Pending    |
-|`05-2.md`  | [Mauricio Oliveto]  |            |
-|`05-3.md`  | [Mauricio Oliveto]  |            |
-|`06.md`    | **Stop here!**      |            |
-|`06-1.md`  |                     |            |
-|`06-2.md`  |                     |            |
-|`06-3.md`  |                     |            |
-|`07.md`    |                     |            |
-|`07-1.md`  |                     |            |
-|`07-2.md`  |                     |            |
-|`07-3.md`  |                     |            |
+| File name   | Translator            | Start date | Publish date | Reviewers      |
+| :---------- | :-------------------- | :--------- | :----------- | :------------- |
+| `README.md` | [LecJackS]            |            |              | [victorsergio] |
+| `index.md`  | [LecJackS]            |            |              | Pending        |
+| `01.md`     | [LecJackS]            |            |              | [victorsergio] |
+| `01-1.md`   | [LecJackS]            |            |              | [victorsergio] |
+| `01-2.md`   | [victorsergio]        |            |              | Pending        |
+| `01-3.md`   | [JuanMartinez]        |            |              |                |
+| `02.md`     | [JuanMartinez]        |            |              |                |
+| `02-1.md`   | [JuanMartinez]        |            |              |                |
+| `02-2.md`   | [AndresCastro]        |            |              | Pending        |
+| `02-3.md`   | [AndresCastro]        |            |              |                |
+| `03.md`     | [je-santos]           |            |              |                |
+| `03-1.md`   | [je-santos]           |            |              |                |
+| `03-2.md`   | [LEONOB2014]          |            |              |                |
+| `03-3.md`   | [LEONOB2014]          |            |              |                |
+| `04.md`     | [Manuel Piñar-Molina] |            |              |                |
+| `04-1.md`   | [Manuel Piñar-Molina] |            |              |                |
+| `05.md`     | [LecJackS]            |            |              | Pending        |
+| `05-1.md`   | [LecJackS]            |            |              | Pending        |
+| `05-2.md`   | [Mauricio Oliveto]    |            |              |                |
+| `05-3.md`   | [Mauricio Oliveto]    |            |              |                |
+| `06.md`     | **> Stop here!**      |            |              |                |
+| `06-1.md`   |                       |            |              |                |
+| `06-2.md`   |                       |            |              |                |
+| `06-3.md`   |                       |            |              |                |
+| `07.md`     |                       |            |              |                |
+| `07-1.md`   |                       |            |              |                |
+| `07-2.md`   |                       |            |              |                |
+| `07-3.md`   |                       |            |              |                |
 
 <!--
 Translator links: use "[username]: link" format to keep the readability of the table above.
