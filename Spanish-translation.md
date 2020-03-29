@@ -6,26 +6,26 @@
 
 | File name   | Translator            | Start date | Publish date | Reviewers      |
 | :---------- | :-------------------- | :--------- | :----------- | :------------- |
-| `README.md` | [LecJackS]            |            |              | [victorsergio] |
-| `index.md`  | [LecJackS]            |            |              | Pending        |
-| `01.md`     | [LecJackS]            |            |              | [victorsergio] |
-| `01-1.md`   | [LecJackS]            |            |              | [victorsergio] |
-| `01-2.md`   | [victorsergio]        |            |              | [LecJackS]     |
-| `01-3.md`   | [JuanMartinez]        |            |              |                |
-| `02.md`     | [JuanMartinez]        |            |              |                |
-| `02-1.md`   | [JuanMartinez]        |            |              |                |
-| `02-2.md`   | [AndresCastro]        |            |              | Pending        |
-| `02-3.md`   | [AndresCastro]        |            |              |                |
-| `03.md`     | [je-santos]           |            |              |                |
-| `03-1.md`   | [je-santos]           |            |              |                |
-| `03-2.md`   | [LEONOB2014]          |            |              |                |
-| `03-3.md`   | [LEONOB2014]          |            |              |                |
-| `04.md`     | [Manuel Piñar-Molina] |            |              |                |
-| `04-1.md`   | [Manuel Piñar-Molina] |            |              |                |
-| `05.md`     | [LecJackS]            |            |              | Pending        |
-| `05-1.md`   | [LecJackS]            |            |              | Pending        |
-| `05-2.md`   | [Mauricio Oliveto]    |            |              |                |
-| `05-3.md`   | [Mauricio Oliveto]    |            |              |                |
+| `README.md` | [LecJackS]            | March 23   | March 23     | [victorsergio] |
+| `index.md`  | [LecJackS]            | March 23   | March 23     | Pending        |
+| `01.md`     | [LecJackS]            | March 24   | March 24     | [victorsergio] |
+| `01-1.md`   | [LecJackS]            | March 24   | March 24     | [victorsergio] |
+| `01-2.md`   | [victorsergio]        | March 24   | March 27     | [LecJackS]     |
+| `01-3.md`   | [JuanMartinez]        | March 24   |              |                |
+| `02.md`     | [JuanMartinez]        | March 24   |              |                |
+| `02-1.md`   | [JuanMartinez]        | March 24   |              |                |
+| `02-2.md`   | [AndresCastro]        | March 24   | March 27     | Pending        |
+| `02-3.md`   | [AndresCastro]        | March 24   |              |                |
+| `03.md`     | [je-santos]           | March 24   |              |                |
+| `03-1.md`   | [je-santos]           | March 24   |              |                |
+| `03-2.md`   | [LEONOB2014]          | March 23   |              |                |
+| `03-3.md`   | [LEONOB2014]          | March 23   |              |                |
+| `04.md`     | [Manuel Piñar-Molina] | March 25   |              |                |
+| `04-1.md`   | [Manuel Piñar-Molina] | March 25   |              |                |
+| `05.md`     | [LecJackS]            | March 25   | March 25     | Pending        |
+| `05-1.md`   | [LecJackS]            | March 25   | March 25     | Pending        |
+| `05-2.md`   | [Mauricio Oliveto]    | March 25   |              |                |
+| `05-3.md`   | [Mauricio Oliveto]    | March 25   |              |                |
 | `06.md`     | **> Stop here!**      |            |              |                |
 | `06-1.md`   |                       |            |              |                |
 | `06-2.md`   |                       |            |              |                |
