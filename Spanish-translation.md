@@ -6,7 +6,7 @@
 
 | File name | Translate           | Review     |
 |:----------|:-----------         |:-------    |
-|`README.md`| [LecJackS]          | Pending    |
+|`README.md`| [LecJackS]          | [victorsergio]    |
 |`index.md` | [LecJackS]          | Pending    |
 |`01.md`    | [LecJackS]          |[victorsergio]    |
 |`01-1.md`  | [LecJackS]          |[victorsergio]    |
