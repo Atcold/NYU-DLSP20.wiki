@@ -139,6 +139,6 @@ Term| Explanation
 --- | ---
 actor critic | Actor Critic
 CNN | Convolutional Neural Network 
-GAN | generative adversarial networks 
+GAN | Generative Adversarial Network 
 GPU | Graphic Processing Unit
 ReLU | Rectified linear unit
