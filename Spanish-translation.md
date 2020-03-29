@@ -95,7 +95,7 @@ dropout | *dropout*
 embedding | *embedding*
 ensemble | 
 explicit | explícito
-fully connected layer | capa *fully connected*?
+fully connected layer | capa totalmente conectada
 gradient descent| descenso de gradiente
 hierarchical representation | representación jerárquica
 image classification | clasificación de imágenes
