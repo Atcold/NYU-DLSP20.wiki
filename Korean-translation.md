@@ -18,7 +18,7 @@
 |`02-3.md`  |[SeungHeon]          |            |
 |`03.md`    | [Jinwoo]            |[Gio]       |
 |`03-1.md`  | [Jinwoo]            |[Gio]       |
-|`03-2.md`  | [Wonseon]           |            |
+|`03-2.md`  | [Wonseon]           |[Gio]       |
 |`03-3.md`  | [Seok Hoan]         |[Gio]       |
 |`04.md`    |[Choong Hee]         |            |
 |`04-1.md`  |[Choong Hee]         |            |
