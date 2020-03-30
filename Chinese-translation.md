@@ -22,7 +22,7 @@
 |`03-3.md`  |[Matt]               |            |
 |`04.md`    |[jiqihumanR]         |            |
 |`04-1.md`  |[jiqihumanR]         |            |
-|`05.md`    |                     |            |
+|`05.md`    |[Shengkun Tang]      |            |
 |`05-1.md`  |                     |            |
 |`05-2.md`  |                     |            |
 |`05-3.md`  |                     |            |
@@ -40,6 +40,7 @@ Translator links: use "[username]: link" format to keep the readability of the t
 [zhounan]:https://github.com/zhou-nan 
 [Lin]:https://github.com/tassadaryl
 [Yusu]:https://github.com/sueqian6
+[Shengkun Tang]:https://github.com/Tangshengku
 
 # Terminology conventions
 
