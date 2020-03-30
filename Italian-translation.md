@@ -18,8 +18,8 @@
 |`02-3.md`  | [Yuri]              |            |
 |`03.md`    | [Marco]             |            |
 |`03-1.md`  | [Marco]             |            |
-|`03-2.md`  |                     |            |
-|`03-3.md`  |                     |            |
+|`03-2.md`  | [Francesca]         |            |
+|`03-3.md`  | [Francesca]         |            |
 |`04.md`    |                     |            |
 |`04-1.md`  |                     |            |
 
@@ -33,6 +33,7 @@ Translator links: use "[username]: link" format to keep the readability of the t
 [Yuri]:https://github.com/YuriGardinazzi
 [Edoardo]:https://github.com/egm3387
 [Marco]:https://github.com/marcozullich
+[Francesca]: https://github.com/fg746
 
 # Terminology conventions
 
