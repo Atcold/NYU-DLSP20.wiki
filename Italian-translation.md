@@ -4,24 +4,24 @@
 
 # Workload distribution
 
-| File name | Translate           | Review     |
-|:----------|:-----------         |:-------    |
-|`README.md`| [Nantas]            |            |
-|`index.md` | [Nantas]            |            |
-|`01.md`    | [Nantas]            |            |
-|`01-1.md`  | [Nantas]            |            |
-|`01-2.md`  | [Stefano]           |            |
-|`01-3.md`  | [Edoardo]           |            |
-|`02.md`    | [Edoardo]           |            |
-|`02-1.md`  | [Edoardo]           |            |
-|`02-2.md`  | [Yuri]              |            |
-|`02-3.md`  | [Yuri]              |            |
-|`03.md`    | [Marco]             |            |
-|`03-1.md`  | [Marco]             |            |
-|`03-2.md`  | [Francesca]         |            |
-|`03-3.md`  | [Francesca]         |            |
-|`04.md`    |                     |            |
-|`04-1.md`  |                     |            |
+| File name | Translate           | Start Date | Publish Date | Reviewers  |
+|:----------|:-----------         |:-----------|:-----------  |:-------    |
+|`README.md`| [Nantas]            |            |              |            |
+|`index.md` | [Nantas]            |            |              |            |
+|`01.md`    | [Nantas]            |            |              |            |
+|`01-1.md`  | [Nantas]            |            |              |            |
+|`01-2.md`  | [Stefano]           |            |              |            |
+|`01-3.md`  | [Edoardo]           |            |              |            |
+|`02.md`    | [Edoardo]           |            |              |            |
+|`02-1.md`  | [Edoardo]           |            |              |            |
+|`02-2.md`  | [Yuri]              |            |              |            |
+|`02-3.md`  | [Yuri]              |            |              |            |
+|`03.md`    | [Marco]             |            |              |            |
+|`03-1.md`  | [Marco]             |            |              |            |
+|`03-2.md`  | [Francesca]         |            |              |            |
+|`03-3.md`  | [Francesca]         |            |              |            |
+|`04.md`    |                     |            |              |            |
+|`04-1.md`  |                     |            |              |            |
 
 <!--
 Translator links: use "[username]: link" format to keep the readability of the table above.
