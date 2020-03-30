@@ -88,8 +88,8 @@ Jacobian matrix | matrice jacobiana
 Jupyter Notebook | Jupyter notebook
 kernel | nucleo
 lane tracking |
-logistic regression | 
-loss function |
+logistic regression | regressione logistica
+loss function | funzione di perdita
 machine learning | apprendimento automatico
 Nash equilibrium |
 natural language understanding | comprensione del linguaggio naturale
@@ -97,26 +97,27 @@ natural language processing | elaborazione del linguaggio naturale
 nearest neighbor | 
 object detection | 
 one-hot | 
-pattern recognition | 
-pooling |
+padding | 
+pattern recognition | [riconoscimento di pattern](https://it.wikipedia.org/wiki/Riconoscimento_di_pattern)
+pooling | [pooling](https://it.wikipedia.org/wiki/Rete_neurale_convoluzionale#Costruzione_dei_blocchi)
 reflection |
-regularization |
-rotation |
-scaling |
+regularization | regolarizzazione
+rotation | rotazione
+scaling | scalatura
 self-supervised learning | apprendimento auto-supervisionato
-scalar |
+scalar | scalare
 semantic segmentation | 
 shearing | 
 speech recognition | riconoscimento vocale
-stochastic gradient descent | 
+stochastic gradient descent | [discesa stocastica del gradiente](https://it.wikipedia.org/wiki/Discesa_stocastica_del_gradiente)
 supervised learning | apprendimento supervisionato
 tensor | tensore
 translation | traslazione
 trajectory |
 unsupervised learning | apprendimento non-supervisionato
 visual cortex | corteccia visiva
-weight |
-weighted sum |
+weight | peso/parametro
+weighted sum | somma pesata
 
 
 
