@@ -120,7 +120,7 @@ unsupervised learning | apprendimento non-supervisionato
 visual cortex | corteccia visiva
 weight | peso/parametro
 weighted sum | somma pesata
-cross-entropy loss |
+cross-entropy loss | perdità di [entropia incrociata](https://it.wikipedia.org/wiki/Entropia_incrociata)
 
 
 
