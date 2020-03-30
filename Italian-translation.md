@@ -86,6 +86,7 @@ implicit |
 inference | inferenza
 Jacobian matrix | matrice jacobiana
 Jupyter Notebook | Jupyter notebook
+kernel | nucleo
 lane tracking |
 logistic regression | 
 loss function |
