@@ -92,6 +92,7 @@ lane tracking |
 logistic regression | regressione logistica
 loss function | funzione di perdita
 machine learning | apprendimento automatico
+manifold | varietà (manifold)
 Nash equilibrium |
 natural language understanding | comprensione del linguaggio naturale
 natural language processing | elaborazione del linguaggio naturale
