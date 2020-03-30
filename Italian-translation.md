@@ -32,6 +32,7 @@ Translator links: use "[username]: link" format to keep the readability of the t
 [Stefano]: https://github.com/pste
 [Yuri]:https://github.com/YuriGardinazzi
 [Edoardo]:https://github.com/egm3387
+[Marco]:https://github.com/marcozullich
 
 # Terminology conventions
 
