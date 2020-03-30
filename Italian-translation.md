@@ -120,6 +120,7 @@ unsupervised learning | apprendimento non-supervisionato
 visual cortex | corteccia visiva
 weight | peso/parametro
 weighted sum | somma pesata
+cross-entropy loss |
 
 
 
