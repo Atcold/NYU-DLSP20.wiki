@@ -10,7 +10,7 @@
 |`index.md` | [Nantas]            |            |              |            |
 |`01.md`    | [Nantas]            |            |              |            |
 |`01-1.md`  | [Nantas]            |            |              |            |
-|`01-2.md`  | [Stefano]           |            |              |            |
+|`01-2.md`  | [Stefano]           | March 27   |              |            |
 |`01-3.md`  | [Edoardo]           |            |              |            |
 |`02.md`    | [Edoardo]           |            |              |            |
 |`02-1.md`  | [Edoardo]           |            |              |            |
