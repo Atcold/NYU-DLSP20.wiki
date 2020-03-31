@@ -1,5 +1,3 @@
-# Video Captions
-
 Page to organize video captions and subtitles contributions
 
 <!--
