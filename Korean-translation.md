@@ -20,12 +20,12 @@
 |`03-1.md`  | [Jinwoo]            |[Gio]       |
 |`03-2.md`  | [Wonseon]           |[Gio]       |
 |`03-3.md`  | [Seok Hoan]         |[Gio]       |
-|`04.md`    |[ChoongHee]          |            |
-|`04-1.md`  |[ChoongHee]          |            |
+|`04.md`    |[Choong Hee]         |            |
+|`04-1.md`  |[Choong Hee]         |            |
 |`05.md`    |[Ryan]               |            |
 |`05-1.md`  |[Jieun]              |            |
 |`05-2.md`  |[Jieun]              |            |
-|`05-3.md`  |[ChoongHee]          |            |
+|`05-3.md`  |[Choong Hee]         |            |
 |`06.md`    | Stop here           |            |
 |`06-1.md`  |                     |            |
 |`06-2.md`  |                     |            |
