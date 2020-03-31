@@ -27,7 +27,7 @@ Page to organize video captions and subtitles contributions
 
 
 <!--
-Translator links: use "[username]: link" format to keep the readability of the table above.
+Editor links: please use "[username]: link" format to keep the readability of the table above.
 -->
 
 [LecJackS]: https://github.com/lecjacks
