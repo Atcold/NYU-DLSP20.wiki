@@ -4,36 +4,36 @@
 
 # Workload distribution
 
-| File name | Translate           | Review     |
-|:----------|:-----------         |:-------    |
-|`README.md`|[Gio]                |            |
-|`index.md` |[Gio]                |            |
-|`01.md`    |[Gio]                |[Chanseok]  |
-|`01-1.md`  |[Gio]                |[Chanseok]  |
-|`01-2.md`  |[Gio]                |[Ryan]      |
-|`01-3.md`  |[Ryan]               |[Gio]       |
-|`02.md`    |[Chanseok]           |[Gio]       |
-|`02-1.md`  |[Chanseok]           |[Gio]       |
-|`02-2.md`  |[SeungHeon]          |            |
-|`02-3.md`  |[SeungHeon]          |            |
-|`03.md`    | [Jinwoo]            |[Gio]       |
-|`03-1.md`  | [Jinwoo]            |[Gio]       |
-|`03-2.md`  | [Wonseon]           |[Gio]       |
-|`03-3.md`  | [Seok Hoan]         |[Gio]       |
-|`04.md`    |[Choong Hee]         |            |
-|`04-1.md`  |[Choong Hee]         |            |
-|`05.md`    |[Ryan]               |            |
-|`05-1.md`  |[Jieun]              |            |
-|`05-2.md`  |[Jieun]              |            |
-|`05-3.md`  |[Choong Hee]         |            |
-|`06.md`    | Stop here           |            |
-|`06-1.md`  |                     |            |
-|`06-2.md`  |                     |            |
-|`06-3.md`  |                     |            |
-|`07.md`    |                     |            |
-|`07-1.md`  |                     |            |
-|`07-2.md`  |                     |            |
-|`07-3.md`  |                     |            |
+| File name | Translator          | Start date | Publish date | Reviewers  |
+|:----------|:-----------         | :--------- | :----------- |:-------    |
+|`README.md`|[Gio]                |            |              |            |
+|`index.md` |[Gio]                |            |              |            |
+|`01.md`    |[Gio]                |            |              |[Chanseok]  |
+|`01-1.md`  |[Gio]                |            |              |[Chanseok]  |
+|`01-2.md`  |[Gio]                |            |              |[Ryan]      |
+|`01-3.md`  |[Ryan]               |            |              |[Gio]       |
+|`02.md`    |[Chanseok]           |            |              |[Gio]       |
+|`02-1.md`  |[Chanseok]           |            |              |[Gio]       |
+|`02-2.md`  |[SeungHeon]          |            |              |            |
+|`02-3.md`  |[SeungHeon]          |            |              |            |
+|`03.md`    | [Jinwoo]            |            |              |[Gio]       |
+|`03-1.md`  | [Jinwoo]            |            |              |[Gio]       |
+|`03-2.md`  | [Wonseon]           |            |              |[Gio]       |
+|`03-3.md`  | [Seok Hoan]         |            |              |[Gio]       |
+|`04.md`    |[Choong Hee]         |            |              |            |
+|`04-1.md`  |[Choong Hee]         |            |              |            |
+|`05.md`    |[Ryan]               |            |              |            |
+|`05-1.md`  |[Jieun]              |            |              |            |
+|`05-2.md`  |[Jieun]              |            |              |            |
+|`05-3.md`  |[Choong Hee]         |            |              |            |
+|`06.md`    | Stop here           |            |              |            |
+|`06-1.md`  |                     |            |              |            |
+|`06-2.md`  |                     |            |              |            |
+|`06-3.md`  |                     |            |              |            |
+|`07.md`    |                     |            |              |            |
+|`07-1.md`  |                     |            |              |            |
+|`07-2.md`  |                     |            |              |            |
+|`07-3.md`  |                     |            |              |            |
 
 <!--
 Translator links: use "[username]: link" format to keep the readability of the table above.
