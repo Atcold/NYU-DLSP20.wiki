@@ -16,8 +16,8 @@
 | `02-1.md`   | [JuanMartinez]        | March 24   |              |                |
 | `02-2.md`   | [AndresCastro]        | March 24   | March 27     | Pending        |
 | `02-3.md`   | [AndresCastro]        | March 24   |              |                |
-| `03.md`     | [je-santos]           | March 24   |              |                |
-| `03-1.md`   | [je-santos]           | March 24   |              |                |
+| `03.md`     | [je-santos]           | March 24   |              | Pending        |
+| `03-1.md`   | [je-santos]           | March 24   |              | Pending        |
 | `03-2.md`   | [LEONOB2014]          | March 23   |              |                |
 | `03-3.md`   | [LEONOB2014]          | March 23   |              |                |
 | `04.md`     | [Manuel Piñar-Molina] | March 25   |              |                |
