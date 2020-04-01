@@ -82,6 +82,7 @@ explicit | esplicito
 fully connected layer |
 gradient descent | discesa del gradiente / gradient descent
 hierarchical representation | rappresentazione gerarchica
+[neural] hyper learning | iper-apprendimento
 image classification |
 image segmentation |
 implicit | 
