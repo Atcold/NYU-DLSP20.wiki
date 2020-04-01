@@ -72,6 +72,7 @@ computer vision | visione artificiale
 contrast normalization | normalizzazione del contrasto
 convolution | convoluzione
 cost function | funzione di costo / funzione di perdita
+cross-correlation | correlazione incrociata
 cybernetic | cibernetico
 deep-learning | apprendimento profondo
 dropout | dropout
