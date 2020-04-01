@@ -15,7 +15,7 @@
 |`02.md`    |[Chanseok]           | March 24   | March 25     |[Gio]       |
 |`02-1.md`  |[Chanseok]           | March 30   | April 1      |[Gio]       |
 |`02-2.md`  |[SeungHeon]          | March 27   | March 30     |[Gio]       |
-|`02-3.md`  |[SeungHeon]          |            |              |Pending     |
+|`02-3.md`  |[SeungHeon]          |            |              |            |
 |`03.md`    | [Jinwoo]            |            |              |[Gio]       |
 |`03-1.md`  | [Jinwoo]            |            |              |[Gio]       |
 |`03-2.md`  | [Wonseon]           | March 27   |              |[Gio]       |
