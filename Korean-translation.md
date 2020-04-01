@@ -6,22 +6,22 @@
 
 | File name | Translator          | Start date | Publish date | Reviewers  |
 |:----------|:-----------         | :--------- | :----------- |:-------    |
-|`README.md`|[Gio]                | March 22   | March 23     |            |
-|`index.md` |[Gio]                | March 22   | March 23     |            |
-|`01.md`    |[Gio]                | March 22   | March 23     |            |
-|`01-1.md`  |[Gio]                | March 23   | March 25     |            |
-|`01-2.md`  |[Gio]                | March 25   | March 27     |            |
-|`01-3.md`  |[Ryan]               |            |              |[Gio]       |
-|`02.md`    |[Chanseok]           |            |              |[Gio]       |
-|`02-1.md`  |[Chanseok]           |            |              |[Gio]       |
-|`02-2.md`  |[SeungHeon]          |            |              |            |
-|`02-3.md`  |[SeungHeon]          |            |              |            |
+|`README.md`|[Gio]                | March 22   | March 23     |[atcold]    |
+|`index.md` |[Gio]                | March 22   | March 23     |[atcold]    |
+|`01.md`    |[Gio]                | March 22   | March 23     |[atcold]    |
+|`01-1.md`  |[Gio]                | March 23   | March 25     |[atcold]    |
+|`01-2.md`  |[Gio]                | March 25   | March 27     |[atcold]    |
+|`01-3.md`  |[Ryan]               | March 27   |              |[Gio]       |
+|`02.md`    |[Chanseok]           | March 24   | March 25     |[Gio]       |
+|`02-1.md`  |[Chanseok]           | March 30   | April 1      |[Gio]       |
+|`02-2.md`  |[SeungHeon]          | March 27   | March 30     |[Gio]       |
+|`02-3.md`  |[SeungHeon]          |            |              |Pending     |
 |`03.md`    | [Jinwoo]            |            |              |[Gio]       |
 |`03-1.md`  | [Jinwoo]            |            |              |[Gio]       |
-|`03-2.md`  | [Wonseon]           |            |              |[Gio]       |
-|`03-3.md`  | [Seok Hoan]         |            |              |[Gio]       |
-|`04.md`    |[Choong Hee]         |            |              |            |
-|`04-1.md`  |[Choong Hee]         |            |              |            |
+|`03-2.md`  | [Wonseon]           | March 27   |              |[Gio]       |
+|`03-3.md`  | [Seok Hoan]         |            |              |            |
+|`04.md`    |[Choong Hee]         | March 25   | March 30     |[atcold]    |
+|`04-1.md`  |[Choong Hee]         | March 27   | March 30     |[atcold]    |
 |`05.md`    |[Ryan]               |            |              |            |
 |`05-1.md`  |[Jieun]              |            |              |            |
 |`05-2.md`  |[Jieun]              |            |              |            |
@@ -39,6 +39,7 @@
 Translator links: use "[username]: link" format to keep the readability of the table above.
 -->
 
+[atcold]: https://github.com/atcold
 [Gio]: https://github.com/skyil7
 [Choong Hee]: https://github.com/choongheelee
 [Chanseok]: https://github.com/goodboychan
