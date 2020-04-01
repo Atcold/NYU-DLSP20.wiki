@@ -10,7 +10,7 @@
 |`index.md` | [Nantas]            |            |              |            |
 |`01.md`    | [Nantas]            |            |              |            |
 |`01-1.md`  | [Nantas]            |            |              |            |
-|`01-2.md`  | [Stefano]           | March 27   |              |            |
+|`01-2.md`  | [Stefano]           | March 27   | March 29     |            |
 |`01-3.md`  | [Edoardo]           |            |              |            |
 |`02.md`    | [Edoardo]           |            |              |            |
 |`02-1.md`  | [Edoardo]           |            |              |            |
@@ -93,7 +93,7 @@ lane tracking |
 logistic regression | regressione logistica
 loss function | funzione di perdita
 machine learning | apprendimento automatico
-manifold | varietà (manifold)
+manifold | varietà (_manifold_)
 Nash equilibrium |
 natural language understanding | comprensione del linguaggio naturale
 natural language processing | elaborazione del linguaggio naturale
