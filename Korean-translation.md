@@ -6,11 +6,11 @@
 
 | File name | Translator          | Start date | Publish date | Reviewers  |
 |:----------|:-----------         | :--------- | :----------- |:-------    |
-|`README.md`|[Gio]                |            |              |            |
-|`index.md` |[Gio]                |            |              |            |
-|`01.md`    |[Gio]                |            |              |[Chanseok]  |
-|`01-1.md`  |[Gio]                |            |              |[Chanseok]  |
-|`01-2.md`  |[Gio]                |            |              |[Ryan]      |
+|`README.md`|[Gio]                | March 22   | March 23     |            |
+|`index.md` |[Gio]                | March 22   | March 23     |            |
+|`01.md`    |[Gio]                | March 22   | March 23     |            |
+|`01-1.md`  |[Gio]                | March 23   | March 25     |            |
+|`01-2.md`  |[Gio]                | March 25   | March 27     |            |
 |`01-3.md`  |[Ryan]               |            |              |[Gio]       |
 |`02.md`    |[Chanseok]           |            |              |[Gio]       |
 |`02-1.md`  |[Chanseok]           |            |              |[Gio]       |
