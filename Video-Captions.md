@@ -8,7 +8,7 @@ Page to organize video captions and subtitles contributions
 
 | File name     | Editor       | Start Date | Publish Date | Reviewers |
 | :------------ | :----------- | :--------- | :----------- | :-------- |
-| [Lecture 1]   |              |            |              |           |
+| [Lecture 1]   |    Joe L.    |   3/25     |              |           |
 | [Practicum 1] |              |            |              |           |
 | [Lecture 2]   |              |            |              |           |
 | [Practicum 2] |              |            |              |           |
