@@ -23,8 +23,8 @@
 |`04.md`    |[Choong Hee]         | March 25   | March 30     |[atcold]    |
 |`04-1.md`  |[Choong Hee]         | March 27   | March 30     |[atcold]    |
 |`05.md`    |[Ryan]               |            |              |            |
-|`05-1.md`  |[Jieun]              |            |              |            |
-|`05-2.md`  |[Jieun]              |            |              |            |
+|`05-1.md`  |[Jieun]              | March 31   |              |            |
+|`05-2.md`  |[Jieun]              | April 1    |              |            |
 |`05-3.md`  |[Choong Hee]         |            |              |            |
 |`06.md`    | Stop here           |            |              |            |
 |`06-1.md`  |                     |            |              |            |
