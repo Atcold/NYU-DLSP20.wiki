@@ -14,7 +14,7 @@
 |`01-3.md`  |[Ryan]               | March 27   |              |[Gio]       |
 |`02.md`    |[Chanseok]           | March 24   | March 25     |[Gio]       |
 |`02-1.md`  |[Chanseok]           | March 30   | April 1      |[Gio]       |
-|`02-2.md`  |[SeungHeon]          | March 27   | March 30     |[Chanseok], [Gio]  |
+|`02-2.md`  |[SeungHeon]          | March 27   | April 1      |[Chanseok], [Gio]  |
 |`02-3.md`  |[SeungHeon]          |            |              |            |
 |`03.md`    | [Jinwoo]            |            |              |[Gio]       |
 |`03-1.md`  | [Jinwoo]            |            |              |[Gio]       |
