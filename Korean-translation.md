@@ -25,7 +25,7 @@
 |`05.md`    |[Ryan]               |            |              |            |
 |`05-1.md`  |[Jieun]              | March 31   |              |            |
 |`05-2.md`  |[Jieun]              | April 1    |              |            |
-|`05-3.md`  |[Choong Hee]         |            |              |            |
+|`05-3.md`  |[Choong Hee]         | March 30   |              |            |
 |`06.md`    | Stop here           |            |              |            |
 |`06-1.md`  |                     |            |              |            |
 |`06-2.md`  |                     |            |              |            |
