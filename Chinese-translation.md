@@ -24,7 +24,7 @@
 |`04-1.md`  |[jiqihumanR]         |            |
 |`05.md`    |[Shengkun Tang]      |            |
 |`05-1.md`  |[Shengkun Tang]      |            |
-|`05-2.md`  |                     |            |
+|`05-2.md`  |[Harry Yang]         |            |
 |`05-3.md`  |                     |            |
 
 <!--
@@ -41,6 +41,7 @@ Translator links: use "[username]: link" format to keep the readability of the t
 [Lin]:https://github.com/tassadaryl
 [Yusu]:https://github.com/sueqian6
 [Shengkun Tang]:https://github.com/Tangshengku
+[Harry Yang]:https://github.com/leehomyc
 
 # Terminology conventions
 
