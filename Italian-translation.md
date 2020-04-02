@@ -4,36 +4,36 @@
 
 # Workload distribution
 
-| File name | Translate           | Start Date | Publish Date | Reviewers  |
-|:----------|:-----------         |:-----------|:-----------  |:-------    |
-|`README.md`| [Nantas]            |            |              |            |
-|`index.md` | [Nantas]            |            |              |            |
-|`01.md`    | [Nantas]            |            |              |            |
-|`01-1.md`  | [Nantas]            |            |              |            |
-|`01-2.md`  | [Stefano]           | March 27   | March 29     |            |
-|`01-3.md`  | [Edoardo]           |            |              |            |
-|`02.md`    | [Edoardo]           |            |              |            |
-|`02-1.md`  | [Edoardo]           |            |              |            |
-|`02-2.md`  | [Yuri]              | March 30   |              |            |
-|`02-3.md`  | [Yuri]              |            |              |            |
-|`03.md`    | [Marco]             | March 30   |              |            |
-|`03-1.md`  | [Marco]             | March 31   |              |            |
-|`03-2.md`  | [Francesca]         |            |              |            |
-|`03-3.md`  | [Francesca]         |            |              |            |
-|`04.md`    |                     |            |              |            |
-|`04-1.md`  |                     |            |              |            |
-|`05.md`    |                     |            |              |            |
-|`05-1.md`  |                     |            |              |            |
-|`05-2.md`  |                     |            |              |            |
-|`05-3.md`  |                     |            |              |            |
-|`06.md`    |                     |            |              |            |
-|`06-1.md`  |                     |            |              |            |
-|`06-2.md`  |                     |            |              |            |
-|`06-3.md`  |                     |            |              |            |
-|`07.md`    | [Michela]           |            |              |            |
-|`07-1.md`  | [Michela]           |            |              |            |
-|`07-2.md`  |                     |            |              |            |
-|`07-3.md`  |                     |            |              |            |
+| File name | Translate           | Start Date | Publish Date | Reviewers  | PR   |
+|:----------|:-----------         |:-----------|:-----------  |:-------    |:---- |
+|`README.md`| [Nantas]            |            |              |            |      |
+|`index.md` | [Nantas]            |            |              |            |      |
+|`01.md`    | [Nantas]            |            |              |            |      |
+|`01-1.md`  | [Nantas]            | Apr 1      | Apr 1        |            | #203 |
+|`01-2.md`  | [Stefano]           | March 27   | March 29     |            |      |
+|`01-3.md`  | [Edoardo]           |            |              |            |      |
+|`02.md`    | [Edoardo]           |            |              |            |      |
+|`02-1.md`  | [Edoardo]           |            |              |            |      |
+|`02-2.md`  | [Yuri]              | March 30   |              |            |      |
+|`02-3.md`  | [Yuri]              |            |              |            |      |
+|`03.md`    | [Marco]             | March 30   |              |            |      |
+|`03-1.md`  | [Marco]             | March 31   |              |            |      |
+|`03-2.md`  | [Francesca]         |            |              |            |      |
+|`03-3.md`  | [Francesca]         |            |              |            |      |
+|`04.md`    |                     |            |              |            |      |
+|`04-1.md`  |                     |            |              |            |      |
+|`05.md`    |                     |            |              |            |      |
+|`05-1.md`  |                     |            |              |            |      |
+|`05-2.md`  |                     |            |              |            |      |
+|`05-3.md`  |                     |            |              |            |      |
+|`06.md`    |                     |            |              |            |      |
+|`06-1.md`  |                     |            |              |            |      |
+|`06-2.md`  |                     |            |              |            |      |
+|`06-3.md`  |                     |            |              |            |      |
+|`07.md`    | [Michela]           |            |              |            |      |
+|`07-1.md`  | [Michela]           |            |              |            |      |
+|`07-2.md`  |                     |            |              |            |      |
+|`07-3.md`  |                     |            |              |            |      |
 
 
 <!--
