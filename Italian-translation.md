@@ -22,6 +22,19 @@
 |`03-3.md`  | [Francesca]         |            |              |            |
 |`04.md`    |                     |            |              |            |
 |`04-1.md`  |                     |            |              |            |
+|`05.md`    |                     |            |              |            |
+|`05-1.md`  |                     |            |              |            |
+|`05-2.md`  |                     |            |              |            |
+|`05-3.md`  |                     |            |              |            |
+|`06.md`    |                     |            |              |            |
+|`06-1.md`  |                     |            |              |            |
+|`06-2.md`  |                     |            |              |            |
+|`06-3.md`  |                     |            |              |            |
+|`07.md`    | [Michela]           |            |              |            |
+|`07-1.md`  | [Michela]           |            |              |            |
+|`07-2.md`  |                     |            |              |            |
+|`07-3.md`  |                     |            |              |            |
+
 
 <!--
 Translator links: use "[username]: link" format to keep the readability of the table above.
@@ -34,6 +47,7 @@ Translator links: use "[username]: link" format to keep the readability of the t
 [Edoardo]:https://github.com/egm3387
 [Marco]:https://github.com/marcozullich
 [Francesca]: https://github.com/fg746
+[Michela]: https://github.com/mickypaganini
 
 # Terminology conventions
 
