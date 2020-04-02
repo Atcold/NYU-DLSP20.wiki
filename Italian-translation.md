@@ -6,9 +6,9 @@
 
 | File name | Translate           | Start Date | Publish Date | Reviewers  | PR   |
 |:----------|:-----------         |:-----------|:-----------  |:-------    |:---- |
-|`README.md`| [Nantas]            |            |              |            |      |
-|`index.md` | [Nantas]            |            |              |            |      |
-|`01.md`    | [Nantas]            |            |              |            |      |
+|`README.md`| [Nantas]            | March      | March        | [Alfredo]  |      |
+|`index.md` | [Nantas]            | March      | March        | [Alfredo]  |      |
+|`01.md`    | [Nantas]            | March      | March        | [Alfredo]  |      |
 |`01-1.md`  | [Nantas]            | Apr 1      | Apr 1        |            | #203 |
 |`01-2.md`  | [Stefano]           | March 27   | March 29     |            |      |
 |`01-3.md`  | [Edoardo]           |            |              |            |      |
@@ -40,6 +40,7 @@
 Translator links: use "[username]: link" format to keep the readability of the table above.
 -->
 
+[Alfredo]: https://github.com/atcold
 [Nantas]: https://github.com/edran
 [Francesco]: https://github.com/nbafrank
 [Stefano]: https://github.com/pste
