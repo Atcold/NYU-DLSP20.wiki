@@ -16,12 +16,12 @@
 |`02-1.md`  | [Edoardo]           |            |              |            |      |
 |`02-2.md`  | [Yuri]              | March 30   |              |            |      |
 |`02-3.md`  | [Yuri]              |            |              |            |      |
-|`03.md`    | [Marco]             | March 30   |              |            |      |
-|`03-1.md`  | [Marco]             | March 31   |              |            |      |
+|`03.md`    | [Marco]             | March 30   | April 2      |            | #205 |
+|`03-1.md`  | [Marco]             | March 31   | April 2      |            | #205 |
 |`03-2.md`  | [Francesca]         |            |              |            |      |
 |`03-3.md`  | [Francesca]         |            |              |            |      |
-|`04.md`    |                     |            |              |            |      |
-|`04-1.md`  |                     |            |              |            |      |
+|`04.md`    | [Marco]             | April 3    |              |            |      |
+|`04-1.md`  | [Marco]             |            |              |            |      |
 |`05.md`    |                     |            |              |            |      |
 |`05-1.md`  |                     |            |              |            |      |
 |`05-2.md`  |                     |            |              |            |      |
