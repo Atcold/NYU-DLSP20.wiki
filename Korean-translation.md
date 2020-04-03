@@ -15,15 +15,15 @@
 |`02.md`    |[Chanseok]           | March 24   | March 25     |[Gio]       |
 |`02-1.md`  |[Chanseok]           | March 30   | April 1      |[Gio]       |
 |`02-2.md`  |[SeungHeon]          | March 27   | April 1      |[Chanseok], [Gio]  |
-|`02-3.md`  |[SeungHeon]          |            |              |[Yujin]     |
+|`02-3.md`  |[SeungHeon]          |            |              |            |
 |`03.md`    | [Jinwoo]            | March 27   | April 3      |[Gio]       |
 |`03-1.md`  | [Jinwoo]            | March 27   | April 3      |[Gio]       |
 |`03-2.md`  | [Wonseon]           | March 27   | March 30     |[Gio]       |
-|`03-3.md`  | [Seok Hoan]         |            |              |[Yujin]     |
+|`03-3.md`  | [Seok Hoan]         |            |              |            |
 |`04.md`    |[Choong Hee]         | March 25   | March 30     |[atcold]    |
 |`04-1.md`  |[Choong Hee]         | March 27   | March 30     |[atcold]    |
-|`05.md`    |[Ryan]               |            |              |[Yujin]     |
-|`05-1.md`  |[Jieun]              | March 31   |              |[Yujin]     |
+|`05.md`    |[Ryan]               |            |              |            |
+|`05-1.md`  |[Jieun]              | March 31   |              |            |
 |`05-2.md`  |[Jieun]              | April 1    |              |            |
 |`05-3.md`  |[Choong Hee]         | March 30   |              |            |
 |`06.md`    | Stop here           |            |              |            |
