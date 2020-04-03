@@ -19,7 +19,7 @@
 |`03.md`    | [Jinwoo]            | March 27   | April 3      |[Gio]       |
 |`03-1.md`  | [Jinwoo]            | March 27   | April 3      |[Gio]       |
 |`03-2.md`  | [Wonseon]           | March 27   | March 30     |[Gio]       |
-|`03-3.md`  | [Seok Hoan]         |            |              |            |
+|`03-3.md`  | [Seok Hoan]         | March 27   |              |            |
 |`04.md`    |[Choong Hee]         | March 25   | March 30     |[atcold]    |
 |`04-1.md`  |[Choong Hee]         | March 27   | March 30     |[atcold]    |
 |`05.md`    |[Ryan]               |            |              |            |
