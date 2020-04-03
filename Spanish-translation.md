@@ -18,8 +18,8 @@
 | `02-3.md`   | [AndresCastro]        | March 24   | April 03     | Pending        |
 | `03.md`     | [je-santos]           | March 24   |              | Pending        |
 | `03-1.md`   | [je-santos]           | March 24   |              | Pending        |
-| `03-2.md`   | [LecJackS]            | April 02   |              |                |
-| `03-3.md`   | [LecJackS]            | April 02   |              |                |
+| `03-2.md`   | [LecJackS]            | April 02   | April 03     | Pending        |
+| `03-3.md`   | [LecJackS]            | April 02   | April 03     | Pending        |
 | `04.md`     | [Manuel Piñar-Molina] | March 25   |              |                |
 | `04-1.md`   | [Manuel Piñar-Molina] | March 25   |              |                |
 | `05.md`     | [LecJackS]            | March 25   | March 25     | Pending        |
