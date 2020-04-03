@@ -16,8 +16,8 @@
 |`02-1.md`  |[Chanseok]           | March 30   | April 1      |[Gio]       |
 |`02-2.md`  |[SeungHeon]          | March 27   | April 1      |[Chanseok], [Gio]  |
 |`02-3.md`  |[SeungHeon]          |            |              |[Yujin]     |
-|`03.md`    | [Jinwoo]            | March 27   |              |[Gio]       |
-|`03-1.md`  | [Jinwoo]            | March 27   |              |[Gio]       |
+|`03.md`    | [Jinwoo]            | March 27   | April 3      |[Gio]       |
+|`03-1.md`  | [Jinwoo]            | March 27   | April 3      |[Gio]       |
 |`03-2.md`  | [Wonseon]           | March 27   | March 30     |[Gio]       |
 |`03-3.md`  | [Seok Hoan]         |            |              |[Yujin]     |
 |`04.md`    |[Choong Hee]         | March 25   | March 30     |[atcold]    |
