@@ -22,7 +22,7 @@
 |`03-3.md`  | [Seok Hoan]         | March 27   |              |            |
 |`04.md`    |[Choong Hee]         | March 25   | March 30     |[atcold]    |
 |`04-1.md`  |[Choong Hee]         | March 27   | March 30     |[atcold]    |
-|`05.md`    |[Ryan]               | April 3    |              |[Yujin]     |
+|`05.md`    |[Ryan]               | April 3    | April 4      |[Yujin]     |
 |`05-1.md`  |[Jieun]              | March 31   |              |[Yujin]     |
 |`05-2.md`  |[Jieun]              | April 1    |              |[Yujin]     |
 |`05-3.md`  |[Choong Hee]         | March 30   |              |            |
