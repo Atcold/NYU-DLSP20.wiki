@@ -11,7 +11,7 @@
 |`01.md`    |[Gio]                | March 22   | March 23     |[atcold]    |
 |`01-1.md`  |[Gio]                | March 23   | March 25     |[atcold]    |
 |`01-2.md`  |[Gio]                | March 25   | March 27     |[atcold]    |
-|`01-3.md`  |[Ryan]               | March 27   |              |[Gio]       |
+|`01-3.md`  |[Ryan]               | March 27   | April 4      |[Gio]       |
 |`02.md`    |[Chanseok]           | March 24   | March 25     |[Gio]       |
 |`02-1.md`  |[Chanseok]           | March 30   | April 1      |[Gio]       |
 |`02-2.md`  |[SeungHeon]          | March 27   | April 1      |[Chanseok], [Gio]  |
