@@ -25,6 +25,6 @@ This helps to keep track of which version has been translated, and makes much ea
 
 Please add `[your language code]` before your title of PR. Like below.
 
-`[KR]Translation of 02`
+`[KR] Translation of 02`
 
 Also we should classify our PR like _translation_, _fix_ , etc.
