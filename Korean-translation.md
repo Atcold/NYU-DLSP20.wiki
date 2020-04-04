@@ -118,6 +118,7 @@ Nash equilibrium | 내시 균형
 natural language understanding | 자연어 이해
 natural language processing | 자연어 처리
 nearest neighbor | 최근접 이웃
+norm | 놈
 object detection | 객체 탐지
 one-hot | 원-핫
 parameter | 매개 변수
