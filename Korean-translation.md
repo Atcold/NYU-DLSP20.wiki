@@ -111,6 +111,7 @@ implicit |
 inference | 추론
 Jacobian matrix | 야코비안 행렬
 Jupyter Notebook | 주피터 노트북
+label | 레이블
 lane tracking | 차선 추적
 lecture part A| 이론 part A
 logistic regression | 로지스틱 회귀
