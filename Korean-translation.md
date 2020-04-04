@@ -99,7 +99,8 @@ ensemble | 앙상블
 explicit | 
 feature | 특징
 fire (of neuron) | (뉴런의) 발화
-fully connected layer | 완전 연결 계층, 완전 연결 신경망
+fully connected layer | 완전 연결 계층
+fully connected network | 완전 연결 신경망
 gradient | 경사
 gradient descent| 경사 하강법
 hidden layer | 은닉층
