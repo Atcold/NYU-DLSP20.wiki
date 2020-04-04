@@ -138,6 +138,7 @@ self-supervised learning | 자기지도학습
 scalar | 스칼라
 semantic segmentation | 시맨틱 분할
 shearing | 
+softmax, soft (arg)max | 소프트맥스
 speech recognition | 음성 인식
 stochastic gradient descent | 확률적 경사 하강법
 supervised learning | 지도 학습
