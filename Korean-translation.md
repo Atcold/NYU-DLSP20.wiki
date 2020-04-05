@@ -137,7 +137,7 @@ scaling | 스케일링
 self-supervised learning | 자기지도학습
 scalar | 스칼라
 semantic segmentation | 시맨틱 분할
-shearing | 
+shearing | 절단, 전단
 softmax, soft (arg)max | 소프트맥스
 speech recognition | 음성 인식
 stochastic gradient descent | 확률적 경사 하강법
