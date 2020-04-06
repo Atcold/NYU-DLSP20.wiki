@@ -15,7 +15,7 @@
 |`02.md`    | [Edoardo]           |            |              |            |      |
 |`02-1.md`  | [Edoardo]           |            |              |            |      |
 |`02-2.md`  | [Yuri]              | March 30   |              |            |      |
-|`02-3.md`  | [Yuri]              |            |              |            |      |
+|`02-3.md`  | [Yuri]              | April 06   |              |            |      |
 |`03.md`    | [Marco]             | March 30   | April 2      |            | #205 |
 |`03-1.md`  | [Marco]             | March 31   | April 2      |            | #205 |
 |`03-2.md`  | [Francesca]         |            |              |            |      |
