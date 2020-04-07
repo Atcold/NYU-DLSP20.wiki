@@ -10,7 +10,7 @@ Page to organize video captions and subtitles contributions
 | :------------ | :----------- | :--------- | :----------- | :-------- |
 | [Lecture 1]   |    Joe L.    |   3/25     |              |           |
 | [Practicum 1] |              |            |              |           |
-| [Lecture 2]   |              |            |              |           |
+| [Lecture 2]   |Jake Browning |            |              |           |
 | [Practicum 2] |              |            |              |           |
 | [Lecture 3]   |              |            |              |           |
 | [Practicum 3] |              |            |              |           |
