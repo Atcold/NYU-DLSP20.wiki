@@ -80,6 +80,7 @@ affine transformation | trasformazione affine
 autoencoder | auto-codificatore / autoencoder
 autonomous vehicles | veicoli autonomi
 backpropagation | retropropagazione
+batch | batch
 batch normalization | normalizzazione del batch
 bias | distorsione / bias
 chain rule | regola della catena
