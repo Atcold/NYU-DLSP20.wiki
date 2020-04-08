@@ -77,7 +77,7 @@ activation | attivazione
 activation function | funzione di attivazione
 affine transformation | trasformazione affine
 (artificial) neural network | rete neurale (artificiale)
-annealing | 
+annealing | [annealing / ricottura](https://it.wikipedia.org/wiki/Simulated_annealing)
 autoencoder | auto-codificatore / autoencoder
 autonomous vehicles | veicoli autonomi
 backpropagation | retropropagazione
