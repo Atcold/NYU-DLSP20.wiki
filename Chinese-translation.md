@@ -6,7 +6,6 @@
 
 | File name | Translator          | Start date | Publish date | Reviewers  |
 |:----------|:-----------         | :--------- | :----------- |:-------    |
-|:----------|:-----------         |:-------    |||
 |`README.md`|[jiqihumanR]         |||[Mingyang]  |
 |`index.md` |[Mingyang]           |||           |||
 |`01.md`    |[Mingyang]           |||[jiqihumanR]|
