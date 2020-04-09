@@ -4,28 +4,29 @@
 
 # Workload distribution
 
-| File name | Translate           | Review     |
-|:----------|:-----------         |:-------    |
-|`README.md`|[jiqihumanR]         |[Mingyang]  |
-|`index.md` |[Mingyang]           |            |
-|`01.md`    |[Mingyang]           |[jiqihumanR]|
-|`01-1.md`  |[lejinghu] [Mingyang]|[zhounan]   |
-|`01-2.md`  |[jiqihumanR]         |[lejinghu]  |
-|`01-3.md`  |[titusjgr]           |[Lin]       |
-|`02.md`    |[Matt]               |[Yusu]      |
-|`02-1.md`  |[eric]               |[Mingyang]  |
-|`02-2.md`  |[titusjgr]|          |
-|`02-3.md`  |[titusjgr]           |            |
-|`03.md`    |[jiqihumanR]         |            |
-|`03-1.md`  |[jiqihumanR]         |            |
-|`03-2.md`  |[Mingyang]           |            |
-|`03-3.md`  |[Matt]               |            |
-|`04.md`    |[jiqihumanR]         |            |
-|`04-1.md`  |[jiqihumanR]         |            |
-|`05.md`    |[Shengkun Tang]      |            |
-|`05-1.md`  |[Shengkun Tang]      |            |
-|`05-2.md`  |[Harry Yang]         |            |
-|`05-3.md`  |[titusjgr]           |            |
+| File name | Translator          | Start date | Publish date | Reviewers  |
+|:----------|:-----------         | :--------- | :----------- |:-------    |
+|:----------|:-----------         |:-------    |||
+|`README.md`|[jiqihumanR]         |[Mingyang]  |||
+|`index.md` |[Mingyang]           |            |||
+|`01.md`    |[Mingyang]           |[jiqihumanR]|||
+|`01-1.md`  |[lejinghu] [Mingyang]|[zhounan]   |||
+|`01-2.md`  |[jiqihumanR]         |[lejinghu]  |||
+|`01-3.md`  |[titusjgr]           |[Lin]       |||
+|`02.md`    |[Matt]               |[Yusu]      |||
+|`02-1.md`  |[eric]               |[Mingyang]  |||
+|`02-2.md`  |[titusjgr]           |            |||
+|`02-3.md`  |[titusjgr]           |            |||
+|`03.md`    |[jiqihumanR]         |            |||
+|`03-1.md`  |[jiqihumanR]         |            |||
+|`03-2.md`  |[Mingyang]           |            |||
+|`03-3.md`  |[Matt]               |            |||
+|`04.md`    |[jiqihumanR]         |            |||
+|`04-1.md`  |[jiqihumanR]         |            |||
+|`05.md`    |[Shengkun Tang]      |            |||
+|`05-1.md`  |[Shengkun Tang]      |            |||
+|`05-2.md`  |[Harry Yang]         |            |||
+|`05-3.md`  |[titusjgr]           |            |||
 
 <!--
 Translator links: use "[username]: link" format to keep the readability of the table above.
