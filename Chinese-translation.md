@@ -7,14 +7,14 @@
 | File name | Translator          | Start date | Publish date | Reviewers  |
 |:----------|:-----------         | :--------- | :----------- |:-------    |
 |:----------|:-----------         |:-------    |||
-|`README.md`|[jiqihumanR]         |[Mingyang]  |||
-|`index.md` |[Mingyang]           |            |||
-|`01.md`    |[Mingyang]           |[jiqihumanR]|||
-|`01-1.md`  |[lejinghu] [Mingyang]|[zhounan]   |||
-|`01-2.md`  |[jiqihumanR]         |[lejinghu]  |||
-|`01-3.md`  |[titusjgr]           |[Lin]       |||
-|`02.md`    |[Matt]               |[Yusu]      |||
-|`02-1.md`  |[eric]               |[Mingyang]  |||
+|`README.md`|[jiqihumanR]         |||[Mingyang]  |
+|`index.md` |[Mingyang]           |||           |||
+|`01.md`    |[Mingyang]           |||[jiqihumanR]|
+|`01-1.md`  |[lejinghu] [Mingyang]|||[zhounan]   |
+|`01-2.md`  |[jiqihumanR]         |||[lejinghu]  |
+|`01-3.md`  |[titusjgr]           |||[Lin]       |
+|`02.md`    |[Matt]               |||[Yusu]      |
+|`02-1.md`  |[eric]               |||[Mingyang]  |
 |`02-2.md`  |[titusjgr]           |            |||
 |`02-3.md`  |[titusjgr]           |            |||
 |`03.md`    |[jiqihumanR]         |            |||
