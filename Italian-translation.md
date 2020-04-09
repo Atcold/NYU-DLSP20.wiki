@@ -106,7 +106,8 @@ implicit |
 inference | inferenza
 Jacobian matrix | matrice jacobiana
 Jupyter Notebook | Jupyter notebook
-kernel | nucleo
+kernel (of a matrix) | nucleo
+kernel (of a convolution) | filtro
 lane tracking |
 logistic regression | regressione logistica
 loss function | funzione di perdita
