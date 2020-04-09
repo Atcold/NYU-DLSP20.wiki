@@ -6,9 +6,9 @@
 
 | File name | Translate           | Start Date | Publish Date | Reviewers  | PR   |
 |:----------|:-----------         |:-----------|:-----------  |:-------    |:---- |
-|`README.md`| [Nantas]            | March      | March        | [Alfredo]  |      |
-|`index.md` | [Nantas]            | March      | March        | [Alfredo]  |      |
-|`01.md`    | [Nantas]            | March      | March        | [Alfredo]  |      |
+|`README.md`| [Nantas]            | March      | March        |            |      |
+|`index.md` | [Nantas]            | March      | March        |            |      |
+|`01.md`    | [Nantas]            | March      | March        |            |      |
 |`01-1.md`  | [Nantas]            | Apr 1      | Apr 1        |            | #203 |
 |`01-2.md`  | [Stefano]           | March 27   | March 29     |            |      |
 |`01-3.md`  | [Edoardo]           |            |              |            |      |
