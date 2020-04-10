@@ -9,7 +9,7 @@
 |`README.md`| [Nantas]            | March      | March        |[Francesca] |      |
 |`index.md` | [Nantas]            | March      | March        |[Francesca] |      |
 |`01.md`    | [Nantas]            | March      | March        |[Francesca] |      |
-|`01-1.md`  | [Nantas]            | Apr 1      | Apr 1        |            | #203 |
+|`01-1.md`  | [Nantas]            | Apr 1      | Apr 1        | [Marco]    | #203 |
 |`01-2.md`  | [Stefano]           | March 27   | March 29     |            |      |
 |`01-3.md`  | [Edoardo]           |            |              |            |      |
 |`02.md`    | [Edoardo]           |            |              |            |      |
@@ -22,8 +22,8 @@
 |`03-3.md`  | [Francesca]         |            |              |            |      |
 |`04.md`    | [Marco]             | April 3    | April 6      |            | #223 |
 |`04-1.md`  | [Marco]             | April 3    | April 6      |            | #223 |
-|`05.md`    | [Marco]             | April 7    |              |            |      |
-|`05-1.md`  | [Marco]             |            |              |            |      |
+|`05.md`    | [Marco]             | April 7    |              |            | #230 |
+|`05-1.md`  | [Marco]             |            |              |            | #230 |
 |`05-2.md`  |                     |            |              |            |      |
 |`05-3.md`  |                     |            |              |            |      |
 |`06.md`    | **> Stop here!**    |            |              |            |      |
