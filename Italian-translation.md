@@ -24,8 +24,8 @@
 |`04-1.md`  | [Marco]             | April 3    | April 6      |            | #223 |
 |`05.md`    | [Marco]             | April 7    | April 10     |            | #230 |
 |`05-1.md`  | [Marco]             | April 8    | April 10     |            | #230 |
-|`05-2.md`  |                     |            |              |            |      |
-|`05-3.md`  |                     |            |              |            |      |
+|`05-2.md`  | [Marco]             | April 11   |              |            |      |
+|`05-3.md`  | [Marco]             | April 12   |              |            |      |
 |`06.md`    | **> Stop here!**    |            |              |            |      |
 |`06-1.md`  |                     |            |              |            |      |
 |`06-2.md`  |                     |            |              |            |      |
