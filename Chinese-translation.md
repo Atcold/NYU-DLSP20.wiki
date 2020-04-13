@@ -26,6 +26,8 @@
 |`05-1.md`  |[Shengkun Tang]      |            |||
 |`05-2.md`  |[Harry Yang]         |            |||
 |`05-3.md`  |[titusjgr]           |2020-04-04|2020-04-13||
+|`07.md`    |[Siqi Wang]          |            |||
+|`07-3.md`  |[Siqi Wang]          |            |||
 
 <!--
 Translator links: use "[username]: link" format to keep the readability of the table above.
@@ -42,6 +44,7 @@ Translator links: use "[username]: link" format to keep the readability of the t
 [Yusu]:https://github.com/sueqian6
 [Shengkun Tang]:https://github.com/Tangshengku
 [Harry Yang]:https://github.com/leehomyc
+[Siqi Wang]:https://github.com/rachael-wang
 
 # Terminology conventions
 
