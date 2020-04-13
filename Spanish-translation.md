@@ -26,9 +26,9 @@
 | `05-1.md`   | [LecJackS]            | March 25   | March 25     | Pending        |
 | `05-2.md`   | [Mauricio Oliveto]    | March 25   |              |                |
 | `05-3.md`   | [Mauricio Oliveto]    | March 25   |              |                |
-| `06.md`     | **> Stop here!**      |            |              |                |
+| `06.md`     | [victorsergio]        | April 12   |              |                |
 | `06-1.md`   |                       |            |              |                |
-| `06-2.md`   |                       |            |              |                |
+| `06-2.md`   | [victorsergio]        | April 12   |              |                |
 | `06-3.md`   |                       |            |              |                |
 | `07.md`     |                       |            |              |                |
 | `07-1.md`   |                       |            |              |                |
