@@ -25,7 +25,7 @@
 |`05.md`    |[Shengkun Tang]      |            |||
 |`05-1.md`  |[Shengkun Tang]      |            |||
 |`05-2.md`  |[Harry Yang]         |            |||
-|`05-3.md`  |[titusjgr]           |            |2020-04-04|2020-04-13|
+|`05-3.md`  |[titusjgr]           |2020-04-04|2020-04-13||
 
 <!--
 Translator links: use "[username]: link" format to keep the readability of the table above.
