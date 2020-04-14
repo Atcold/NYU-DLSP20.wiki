@@ -6,9 +6,9 @@
 
 | File name | Translate           | Start Date | Publish Date | Reviewers  | PR   |
 |:----------|:-----------         |:-----------|:-----------  |:-------    |:---- |
-|`README.md`| [Nantas]            | March      | March        |[Francesca] | #243 |
+|`README.md`| [Nantas]            | March      | March        |[Francesca] |      |
 |`index.md` | [Nantas]            | March      | March        |            |      |
-|`01.md`    | [Nantas]            | March      | March        |[Francesca] | #242 |
+|`01.md`    | [Nantas]            | March      | March        |[Francesca] |      |
 |`01-1.md`  | [Nantas]            | Apr 1      | Apr 1        |            | #203 |
 |`01-2.md`  | [Stefano]           | March 27   | March 29     |            | #193 |
 |`01-3.md`  | [Edoardo]           | March      | March 29     |            | #193 |
@@ -16,9 +16,9 @@
 |`02-1.md`  | [Edoardo]           | March      |              |            |      |
 |`02-2.md`  | [Yuri]              | March 30   | April 14     |            | #240 |
 |`02-3.md`  | [Yuri]              | April 06   | April 14     |            | #240 |
-|`03.md`    | [Marco]             | March 30   | April 2      |[Francesca] | #241 |
-|`03-1.md`  | [Marco]             | March 31   | April 2      |[Francesca] | #241 |
-|`03-2.md`  | [Francesca]         | April 6    |              |            | #227 |
+|`03.md`    | [Marco]             | March 30   | April 2      |[Francesca] |      |
+|`03-1.md`  | [Marco]             | March 31   | April 2      |[Francesca] |      |
+|`03-2.md`  | [Francesca]         | April 6    | April 14     |            |      |
 |`03-3.md`  | [Francesca]         |            |              |            |      |
 |`04.md`    | [Marco]             | April 3    | April 6      |            | #223 |
 |`04-1.md`  | [Marco]             | April 3    | April 6      |            | #223 |
