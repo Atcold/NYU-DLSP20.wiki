@@ -10,10 +10,10 @@
 |`index.md` | [Nantas]            | March      | March        |[Francesca] |      |
 |`01.md`    | [Nantas]            | March      | March        |[Francesca] |      |
 |`01-1.md`  | [Nantas]            | Apr 1      | Apr 1        |            | #203 |
-|`01-2.md`  | [Stefano]           | March 27   | March 29     |            |      |
-|`01-3.md`  | [Edoardo]           |            |              |            |      |
-|`02.md`    | [Edoardo]           |            |              |            |      |
-|`02-1.md`  | [Edoardo]           |            |              |            |      |
+|`01-2.md`  | [Stefano]           | March 27   | March 29     |            | #193 |
+|`01-3.md`  | [Edoardo]           | March      | March 29     |            | #193 |
+|`02.md`    | [Edoardo]           | March      | March 29     |            | #193 |
+|`02-1.md`  | [Edoardo]           | March      |              |            |      |
 |`02-2.md`  | [Yuri]              | March 30   |              |            |      |
 |`02-3.md`  | [Yuri]              | April 06   |              |            |      |
 |`03.md`    | [Marco]             | March 30   | April 2      |[Francesca] |      |
