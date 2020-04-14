@@ -8,7 +8,7 @@
 |:----------|:-----------         |:-----------|:-----------  |:-------    |:---- |
 |`README.md`| [Nantas]            | March      | March        |[Francesca] |      |
 |`index.md` | [Nantas]            | March      | March        |[Francesca] |      |
-|`01.md`    | [Nantas]            | March      | March        |[Francesca] |      |
+|`01.md`    | [Nantas]            | March      | March        |[Francesca] | #242 |
 |`01-1.md`  | [Nantas]            | Apr 1      | Apr 1        |            | #203 |
 |`01-2.md`  | [Stefano]           | March 27   | March 29     |            | #193 |
 |`01-3.md`  | [Edoardo]           | March      | March 29     |            | #193 |
