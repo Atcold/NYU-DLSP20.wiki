@@ -6,7 +6,7 @@
 
 | File name | Translate           | Start Date | Publish Date | Reviewers  | PR   |
 |:----------|:-----------         |:-----------|:-----------  |:-------    |:---- |
-|`README.md`| [Nantas]            | March      | March        |[Francesca] |      |
+|`README.md`| [Nantas]            | March      | March        |[Francesca] | #243 |
 |`index.md` | [Nantas]            | March      | March        |[Francesca] |      |
 |`01.md`    | [Nantas]            | March      | March        |[Francesca] | #242 |
 |`01-1.md`  | [Nantas]            | Apr 1      | Apr 1        |            | #203 |
