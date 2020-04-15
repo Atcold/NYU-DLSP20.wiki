@@ -26,11 +26,11 @@
 |`05-1.md`  |[Jieun]              | March 31   | April 6      |[Yujin]     |
 |`05-2.md`  |[Jieun]              | April 1    | April 6      |[Yujin]     |
 |`05-3.md`  |[Choong Hee]         | March 30   | April 6      |[Yujin]     |
-|`06.md`    | Stop here           |            |              |            |
+|`06.md`    |                     |            |              |            |
 |`06-1.md`  |                     |            |              |            |
 |`06-2.md`  |                     |            |              |            |
 |`06-3.md`  |                     |            |              |            |
-|`07.md`    |                     |            |              |            |
+|`07.md`    | Stop Here           |            |              |            |
 |`07-1.md`  |                     |            |              |            |
 |`07-2.md`  |                     |            |              |            |
 |`07-3.md`  |                     |            |              |            |
