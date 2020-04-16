@@ -26,10 +26,10 @@
 |`05-1.md`  |[Shengkun Tang]      |            |||
 |`05-2.md`  |[Harry Yang]         |            |||
 |`05-3.md`  |[titusjgr]           |2020-04-04|2020-04-13||
-|`06.md`    |[jiqihumanR]          |            |||
-|`06-1.md`  |[jiqihumanR]          |            |||
+|`06.md`    |[jiqihumanR]         |2020-04-17| ||
+|`06-1.md`  |[jiqihumanR]        |2020-04-17|  ||
 |`07.md`    |[Siqi Wang]          |            |||
-|`07-1.md`  |[jiqihumanR]          |            |||
+|`07-1.md`  |[jiqihumanR]         |2020-04-17|  ||
 |`07-3.md`  |[Siqi Wang]          |            |||
 
 <!--
