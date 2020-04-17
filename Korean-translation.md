@@ -52,6 +52,7 @@ Translator links: use "[username]: link" format to keep the readability of the t
 [Seok Hoan]: https://github.com/shc443
 [Yujin]: https://github.com/marofmar
 [Junha]: https://github.com/junhahyung
+
 # Terminology conventions
 
 ## Rules
