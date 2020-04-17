@@ -4,45 +4,45 @@
 
 # Workload distribution
 
-| File name | Translate           | Start Date | Publish Date | Reviewers  | PR   |
-|:----------|:-----------         |:-----------|:-----------  |:-------    |:---- |
-|`README.md`| [Nantas]            | March      | March        |[Francesca] |      |
-|`index.md` | [Nantas]            | March      | March        |            |      |
-|`01.md`    | [Nantas]            | March      | March        |[Francesca] |      |
-|`01-1.md`  | [Nantas]            | Apr 1      | Apr 1        |            | #203 |
-|`01-2.md`  | [Stefano]           | March 27   | March 29     |            | #193 |
-|`01-3.md`  | [Edoardo]           | March      | March 29     |            | #193 |
-|`02.md`    | [Edoardo]           | March      | March 29     |            | #193 |
-|`02-1.md`  | [Edoardo]           | March      |              |            |      |
-|`02-2.md`  | [Yuri]              | March 30   | April 14     |            | #240 |
-|`02-3.md`  | [Yuri]              | April 06   | April 14     |            | #240 |
-|`03.md`    | [Marco]             | March 30   | April 2      |[Francesca] |      |
-|`03-1.md`  | [Marco]             | March 31   | April 2      |[Francesca] |      |
-|`03-2.md`  | [Francesca]         | April 6    | April 14     |            |      |
-|`03-3.md`  | [Francesca]         | April 17   |              |            | #250 |
-|`04.md`    | [Marco]             | April 3    | April 6      |            | #223 |
-|`04-1.md`  | [Marco]             | April 3    | April 6      |            | #223 |
-|`05.md`    | [Marco]             | April 7    | April 10     |            | #230 |
-|`05-1.md`  | [Marco]             | April 8    | April 10     |            | #230 |
-|`05-2.md`  | [Marco]             | April 11   |              |            |      |
-|`05-3.md`  | [Marco]             | April 12   |              |            |      |
-|`06.md`    |                     |            |              |            |      |
-|`06-1.md`  |                     |            |              |            |      |
-|`06-2.md`  |                     |            |              |            |      |
-|`06-3.md`  |                     |            |              |            |      |
-|`07.md`    | [Michela]           |            |              |            |      |
-|`07-1.md`  | [Michela]           |            |              |            |      |
-|`07-2.md`  |                     |            |              |            |      |
-|`07-3.md`  |                     |            |              |            |      |
-|`08-1.md`  |                     |            |              |            |      |
-|`08-2.md`  |                     |            |              |            |      |
-|`08-3.md`  |                     |            |              |            |      |
-|`09-1.md`  |                     |            |              |            |      |
-|`09-2.md`  |                     |            |              |            |      |
-|`09-3.md`  |                     |            |              |            |      |
-|`10-1.md`  |                     |            |              |            |      |
-|`10-2.md`  |                     |            |              |            |      |
-|`10-3.md`  |                     |            |              |            |      |
+| File name | Translate           | Start Date | Publish Date | Reviewers  | PR   | Notes |
+|:----------|:-----------         |:-----------|:-----------  |:-------    |:---- |       |
+|`README.md`| [Nantas]            | March      | March        |[Francesca] |      |       |
+|`index.md` | [Nantas]            | March      | March        |            |      |       |
+|`01.md`    | [Nantas]            | March      | March        |[Francesca] |      |       |
+|`01-1.md`  | [Nantas]            | Apr 1      | Apr 1        |            | #203 |       |
+|`01-2.md`  | [Stefano]           | March 27   | March 29     |            | #193 |       |
+|`01-3.md`  | [Edoardo]           | March      | March 29     |            | #193 |       |
+|`02.md`    | [Edoardo]           | March      | March 29     |            | #193 |       |
+|`02-1.md`  | [Edoardo]           | March      |              |            |      |       |
+|`02-2.md`  | [Yuri]              | March 30   | April 14     |            | #240 |       |
+|`02-3.md`  | [Yuri]              | April 06   | April 14     |            | #240 |       |
+|`03.md`    | [Marco]             | March 30   | April 2      |[Francesca] |      |Review translation of 'kernel'|
+|`03-1.md`  | [Marco]             | March 31   | April 2      |[Francesca] |      |  "    |
+|`03-2.md`  | [Francesca]         | April 6    | April 14     |            |      |  "    |
+|`03-3.md`  | [Francesca]         | April 17   |              |            | #250 |  "    |
+|`04.md`    | [Marco]             | April 3    | April 6      |            | #223 |       |
+|`04-1.md`  | [Marco]             | April 3    | April 6      |            | #223 |       |
+|`05.md`    | [Marco]             | April 7    | April 10     |            | #230 |       |
+|`05-1.md`  | [Marco]             | April 8    | April 10     |            | #230 |       |
+|`05-2.md`  | [Marco]             | April 11   |              |            |      |       |
+|`05-3.md`  | [Marco]             | April 12   |              |            |      |       |
+|`06.md`    |                     |            |              |            |      |       |
+|`06-1.md`  |                     |            |              |            |      |       |
+|`06-2.md`  |                     |            |              |            |      |       |
+|`06-3.md`  |                     |            |              |            |      |       |
+|`07.md`    | [Michela]           |            |              |            |      |       |
+|`07-1.md`  | [Michela]           |            |              |            |      |       |
+|`07-2.md`  |                     |            |              |            |      |       |
+|`07-3.md`  |                     |            |              |            |      |       |
+|`08-1.md`  |                     |            |              |            |      |       |
+|`08-2.md`  |                     |            |              |            |      |       |
+|`08-3.md`  |                     |            |              |            |      |       |
+|`09-1.md`  |                     |            |              |            |      |       |
+|`09-2.md`  |                     |            |              |            |      |       |
+|`09-3.md`  |                     |            |              |            |      |       |
+|`10-1.md`  |                     |            |              |            |      |       |
+|`10-2.md`  |                     |            |              |            |      |       |
+|`10-3.md`  |                     |            |              |            |      |       |
 
 
 <!--
