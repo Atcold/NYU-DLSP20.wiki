@@ -93,6 +93,7 @@ backpropagation | retropropagazione
 batch | batch
 batch normalization | normalizzazione del batch
 bias | distorsione / bias
+channel | canale
 chain rule | regola della catena
 computer vision | visione artificiale 
 contrast normalization | normalizzazione del contrasto
@@ -116,7 +117,7 @@ inference | inferenza
 Jacobian matrix | matrice jacobiana
 Jupyter Notebook | Jupyter notebook
 kernel (of a matrix) | nucleo
-kernel (of a convolution) | filtro
+kernel (of a convolution) | _kernel_
 lane tracking |
 logistic regression | regressione logistica
 loss function | funzione di perdita
