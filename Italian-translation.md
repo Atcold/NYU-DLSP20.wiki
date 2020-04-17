@@ -6,9 +6,9 @@
 
 | File name | Translate           | Start Date | Publish Date | Reviewers  | PR   | Notes |
 |:----------|:-----------         |:-----------|:-----------  |:-------    |:---- |:----- |
-|`README.md`| [Nantas]            | March      | March        |[Francesca] |      |       |
+|`README.md`| [Nantas]            | March      | March        |[Francesca] |      | Reviewed |
 |`index.md` | [Nantas]            | March      | March        |            |      |       |
-|`01.md`    | [Nantas]            | March      | March        |[Francesca] |      |       |
+|`01.md`    | [Nantas]            | March      | March        |[Francesca] |      | Reviewed |
 |`01-1.md`  | [Nantas]            | Apr 1      | Apr 1        |            | #203 |       |
 |`01-2.md`  | [Stefano]           | March 27   | March 29     |            | #193 |       |
 |`01-3.md`  | [Edoardo]           | March      | March 29     |            | #193 |       |
@@ -16,10 +16,10 @@
 |`02-1.md`  | [Edoardo]           | March      |              |            |      |       |
 |`02-2.md`  | [Yuri]              | March 30   | April 14     |            | #240 |       |
 |`02-3.md`  | [Yuri]              | April 06   | April 14     |            | #240 |       |
-|`03.md`    | [Marco]             | March 30   | April 2      |[Francesca] |      |Review translation of "kernel"|
-|`03-1.md`  | [Marco]             | March 31   | April 2      |[Francesca] |      |   "   |
-|`03-2.md`  | [Francesca]         | April 6    | April 14     | [Marco]    | #250 |   "   |
-|`03-3.md`  | [Francesca]         | April 17   |              | [Marco]    | #250 |   "   |
+|`03.md`    | [Marco]             | March 30   | April 2      |[Francesca] |      | Reviewed |
+|`03-1.md`  | [Marco]             | March 31   | April 2      |[Francesca] |      | Reviewed |
+|`03-2.md`  | [Francesca]         | April 6    | April 14     | [Marco]    | #250 |       |
+|`03-3.md`  | [Francesca]         | April 17   |              | [Marco]    | #250 |       |
 |`04.md`    | [Marco]             | April 3    | April 6      |            | #223 |       |
 |`04-1.md`  | [Marco]             | April 3    | April 6      |            | #223 |       |
 |`05.md`    | [Marco]             | April 7    | April 10     |            | #230 |       |
