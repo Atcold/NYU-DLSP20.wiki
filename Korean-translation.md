@@ -28,8 +28,8 @@
 |`05-3.md`  |[Choong Hee]         | March 30   | April 6      |[Yujin]     |
 |`06.md`    |[Yujin]              | April 17   |              |            |
 |`06-1.md`  |[Yujin]              | April 17   |              |            |
-|`06-2.md`  |                     |            |              |            |
-|`06-3.md`  |                     |            |              |            |
+|`06-2.md`  |[Junha]              | April 18   |              |            |
+|`06-3.md`  |[Junha]              | April 18   |              |            |
 |`07.md`    | Stop Here           |            |              |            |
 |`07-1.md`  |                     |            |              |            |
 |`07-2.md`  |                     |            |              |            |
@@ -51,6 +51,7 @@ Translator links: use "[username]: link" format to keep the readability of the t
 [Wonseon]: https://github.com/milez770
 [Seok Hoan]: https://github.com/shc443
 [Yujin]: https://github.com/marofmar
+[Junha]: https://github.com/junhahyung
 # Terminology conventions
 
 ## Rules
