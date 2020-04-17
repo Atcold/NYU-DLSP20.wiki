@@ -5,7 +5,7 @@
 # Workload distribution
 
 | File name | Translate           | Start Date | Publish Date | Reviewers  | PR   | Notes |
-|:----------|:-----------         |:-----------|:-----------  |:-------    |:---- |       |
+|:----------|:-----------         |:-----------|:-----------  |:-------    |:---- |:----- |
 |`README.md`| [Nantas]            | March      | March        |[Francesca] |      |       |
 |`index.md` | [Nantas]            | March      | March        |            |      |       |
 |`01.md`    | [Nantas]            | March      | March        |[Francesca] |      |       |
