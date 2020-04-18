@@ -132,6 +132,7 @@ pattern recognition | 패턴 인식
 perceptron | 퍼셉트론
 pooling | 풀링
 practicum | 실습
+recurrent neural networks | 순환 신경망
 reflection | 반사
 regularization | 규제
 rotation | 로테이션
