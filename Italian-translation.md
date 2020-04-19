@@ -27,9 +27,9 @@
 |`05-2.md`  | [Marco]             | April 11   | April 19     |            | #258 |       |
 |`05-3.md`  | [Marco]             | April 12   | April 19     |            | #258 |       |
 |`06.md`    |                     |            |              |            |      |       |
-|`06-1.md`  |                     |            |              |            |      |       |
-|`06-2.md`  |                     |            |              |            |      |       |
-|`06-3.md`  |                     |            |              |            |      |       |
+|`06-1.md`  | [Alessio]           | April 19   |              |            |      |       |
+|`06-2.md`  | [Alessio]           | April 20   |              |            |      |       |
+|`06-3.md`  | [Alessio]           | April 22   |              |            |      |       |
 |`07.md`    | [Michela]           |            |              |            |      |       |
 |`07-1.md`  | [Michela]           |            |              |            |      |       |
 |`07-2.md`  |                     |            |              |            |      |       |
@@ -58,6 +58,7 @@ Translator links: use "[username]: link" format to keep the readability of the t
 [Marco]:https://github.com/marcozullich
 [Francesca]: https://github.com/fg746
 [Michela]: https://github.com/mickypaganini
+[Alessio]: https://github.com/synchro--
 
 # Terminology conventions
 
