@@ -11,21 +11,21 @@
 | `01.md`     | [LecJackS]            | March 24   | March 24     | [victorsergio] |
 | `01-1.md`   | [LecJackS]            | March 24   | March 24     | [victorsergio] |
 | `01-2.md`   | [victorsergio]        | March 24   | March 27     | [LecJackS]     |
-| `01-3.md`   | [JuanMartinez]        | March 24   |              |                |
-| `02.md`     | [JuanMartinez]        | March 24   |              |                |
-| `02-1.md`   | [JuanMartinez]        | March 24   |              |                |
+| `01-3.md`   | [JuanMartinez]        | March 24   |              | Pending        |
+| `02.md`     | [JuanMartinez]        | March 24   |              | Pending        |
+| `02-1.md`   | [JuanMartinez]        | March 24   |              | Pending        |
 | `02-2.md`   | [AndresCastro]        | March 24   | March 27     | Pending        |
 | `02-3.md`   | [AndresCastro]        | March 24   | April 03     | Pending        |
 | `03.md`     | [je-santos]           | March 24   |              | Pending        |
 | `03-1.md`   | [je-santos]           | March 24   |              | Pending        |
 | `03-2.md`   | [LecJackS]            | April 02   | April 03     | Pending        |
 | `03-3.md`   | [LecJackS]            | April 02   | April 03     | Pending        |
-| `04.md`     | [Manuel Piñar-Molina] | March 25   |              |                |
-| `04-1.md`   | [Manuel Piñar-Molina] | March 25   |              |                |
+| `04.md`     | [Manuel Piñar-Molina] | March 25   |              | Pending        |
+| `04-1.md`   | [Manuel Piñar-Molina] | March 25   |              | Pending        |
 | `05.md`     | [LecJackS]            | March 25   | March 25     | Pending        |
 | `05-1.md`   | [LecJackS]            | March 25   | March 25     | Pending        |
-| `05-2.md`   | [Mauricio Oliveto]    | March 25   |              |                |
-| `05-3.md`   | [Mauricio Oliveto]    | March 25   |              |                |
+| `05-2.md`   | [Mauricio Oliveto]    | March 25   |              | Pending        |
+| `05-3.md`   | [Mauricio Oliveto]    | March 25   |              | Pending        |
 | `06.md`     | [victorsergio]        | April 13   | April 14     | Pending        |
 | `06-1.md`   |                       |            |              |                |
 | `06-2.md`   | [victorsergio]        | April 13   |              |                |
