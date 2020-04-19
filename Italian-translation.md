@@ -129,6 +129,7 @@ natural language processing | elaborazione del linguaggio naturale
 nearest neighbor | 
 object detection | 
 one-hot | 
+overfitting | sovradattamento
 padding | 
 pattern recognition | [riconoscimento di pattern](https://it.wikipedia.org/wiki/Riconoscimento_di_pattern)
 pooling | [pooling](https://it.wikipedia.org/wiki/Rete_neurale_convoluzionale#Costruzione_dei_blocchi)
