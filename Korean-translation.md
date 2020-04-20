@@ -26,7 +26,7 @@
 |`05-1.md`  |[Jieun]              | March 31   | April 6      |[Yujin]     |
 |`05-2.md`  |[Jieun]              | April 1    | April 6      |[Yujin]     |
 |`05-3.md`  |[Choong Hee]         | March 30   | April 6      |[Yujin]     |
-|`06.md`    |[Yujin]              | April 17   |              |            |
+|`06.md`    |[Yujin]              | April 17   | April 20     |[Gio]       |
 |`06-1.md`  |[Yujin]              | April 17   |              |            |
 |`06-2.md`  |[Junha]              | April 18   |              |            |
 |`06-3.md`  |[Junha]              | April 18   |              |            |
