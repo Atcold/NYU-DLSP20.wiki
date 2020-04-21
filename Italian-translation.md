@@ -26,7 +26,7 @@
 |`05-1.md`  | [Marco]             | April 8    | April 10     |            | #230 |       |
 |`05-2.md`  | [Marco]             | April 11   | April 19     |            | #258 |       |
 |`05-3.md`  | [Marco]             | April 12   | April 19     |            | #258 |       |
-|`06.md`    |                     |            |              |            |      |       |
+|`06.md`    | [Francesca]         | April 21   |              |            |      |       |
 |`06-1.md`  | [Alessio]           | April 19   |              |            |      |       |
 |`06-2.md`  | [Alessio]           | April 20   |              |            |      |       |
 |`06-3.md`  | [Alessio]           | April 22   |              |            |      |       |
