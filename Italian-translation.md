@@ -20,10 +20,10 @@
 |`03-1.md`  | [Marco]             | March 31   | April 2      |[Francesca] |      | Reviewed |
 |`03-2.md`  | [Francesca]         | April 6    | April 14     | [Marco]    | #250 |       |
 |`03-3.md`  | [Francesca]         | April 17   |              | [Marco]    | #250 |       |
-|`04.md`    | [Marco]             | April 3    | April 6      |            | #223 |       |
-|`04-1.md`  | [Marco]             | April 3    | April 6      |            | #223 |       |
-|`05.md`    | [Marco]             | April 7    | April 10     |            | #230 |       |
-|`05-1.md`  | [Marco]             | April 8    | April 10     |            | #230 |       |
+|`04.md`    | [Marco]             | April 3    | April 6      |            | #223 |*reviewable*|
+|`04-1.md`  | [Marco]             | April 3    | April 6      |            | #223 |*reviewable*|
+|`05.md`    | [Marco]             | April 7    | April 10     |            | #230 |*reviewable*|
+|`05-1.md`  | [Marco]             | April 8    | April 10     |            | #230 |*reviewable*|
 |`05-2.md`  | [Marco]             | April 11   | April 19     |            | #258 |       |
 |`05-3.md`  | [Marco]             | April 12   | April 19     |            | #258 |       |
 |`06.md`    | [Francesca]         | April 21   | April 21     |            | #268 |       |
