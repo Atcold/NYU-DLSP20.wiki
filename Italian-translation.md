@@ -10,9 +10,9 @@
 |`index.md` | [Nantas]            | March      | March        |            |      |       |
 |`01.md`    | [Nantas]            | March      | March        |[Francesca] |      | Reviewed |
 |`01-1.md`  | [Nantas]            | Apr 1      | Apr 1        |            | #203 |**PR needs user intervention**|
-|`01-2.md`  | [Stefano]           | March 27   | March 29     |            | #193 |       |
-|`01-3.md`  | [Edoardo]           | March      | March 29     |            | #193 |       |
-|`02.md`    | [Edoardo]           | March      | March 29     |            | #193 |       |
+|`01-2.md`  | [Stefano]           | March 27   | March 29     |            | #193 |*reviewable*|
+|`01-3.md`  | [Edoardo]           | March      | March 29     |            | #193 |*reviewable*|
+|`02.md`    | [Edoardo]           | March      | March 29     |            | #193 |*reviewable*|
 |`02-1.md`  | [Edoardo]           | March      |              |            |      |       |
 |`02-2.md`  | [Yuri]              | March 30   | April 14     |            | #240 |       |
 |`02-3.md`  | [Yuri]              | April 06   | April 14     |            | #240 |       |
