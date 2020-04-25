@@ -28,8 +28,8 @@
 |`05-3.md`  |[Choong Hee]         | March 30   | April 6      |[Yujin]     |
 |`06.md`    |[Yujin]              | April 17   | April 20     |[Gio]       |
 |`06-1.md`  |[Yujin]              | April 17   |              |            |
-|`06-2.md`  |[Junha]              | April 18   |              |            |
-|`06-3.md`  |[Junha]              | April 18   |              |            |
+|`06-2.md`  |[Junha]              | April 19   |              |            |
+|`06-3.md`  |[Junha]              | April 19   |              |            |
 |`07.md`    | Stop Here           |            |              |            |
 |`07-1.md`  |                     |            |              |            |
 |`07-2.md`  |                     |            |              |            |
