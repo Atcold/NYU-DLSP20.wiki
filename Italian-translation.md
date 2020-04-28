@@ -18,8 +18,8 @@
 |`02-3.md`  | [Yuri]              | April 06   | April 14     |            | #240 |*reviewable*|
 |`03.md`    | [Marco]             | March 30   | April 2      |[Francesca] |      | Reviewed |
 |`03-1.md`  | [Marco]             | March 31   | April 2      |[Francesca] |      | Reviewed |
-|`03-2.md`  | [Francesca]         | April 6    | April 14     | [Marco]    | #250 |       |
-|`03-3.md`  | [Francesca]         | April 17   |              | [Marco]    | #250 |       |
+|`03-2.md`  | [Francesca]         | April 6    | April 27     | [Marco]    |      |       |
+|`03-3.md`  | [Francesca]         | April 17   | April 27     | [Marco]    |      |       |
 |`04.md`    | [Marco]             | April 3    | April 6      |            | #223 |*reviewable*|
 |`04-1.md`  | [Marco]             | April 3    | April 6      |            | #223 |*reviewable*|
 |`05.md`    | [Marco]             | April 7    | April 10     |            | #230 |*reviewable*|
