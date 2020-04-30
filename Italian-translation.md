@@ -103,6 +103,7 @@ cost function | funzione di costo / funzione di perdita
 cross-correlation | correlazione incrociata
 cybernetic | cibernetico
 deep-learning | apprendimento profondo
+detection | identificazione
 dropout | dropout
 embedding | embedding
 ensemble | ensemble
@@ -135,6 +136,7 @@ padding |
 pattern recognition | [riconoscimento di pattern](https://it.wikipedia.org/wiki/Riconoscimento_di_pattern)
 pooling | [pooling](https://it.wikipedia.org/wiki/Rete_neurale_convoluzionale#Costruzione_dei_blocchi)
 reflection |
+recognition | riconoscimento
 regularization | regolarizzazione
 rotation | rotazione
 scaling | scalatura
