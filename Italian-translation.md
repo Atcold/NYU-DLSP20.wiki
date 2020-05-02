@@ -94,7 +94,7 @@ backpropagation | retropropagazione
 batch | batch
 batch normalization | normalizzazione del batch
 bias | distorsione / bias
-channel | canale / filtro
+channel | canale
 chain rule | regola della catena
 computer vision | visione artificiale 
 contrast normalization | normalizzazione del contrasto
