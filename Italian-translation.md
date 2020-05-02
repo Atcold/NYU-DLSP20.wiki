@@ -2,6 +2,12 @@
 1. Please keep forms in alphabetical order.
 -->
 
+### Gudelines for reviews:
+
+- Try to pick up *all* of the files from the same week. Most of the times, EN files from the same week are homogeneous in writers, topics, and style. We wish to keep the structure consistent also in the IT files. Especially if the IT translations are authored by different people, try to keep the translation of terms, especially the techical and mathematical ones, consistent throughought the files.
+- Try to keep the translation of terms consistent with the #Terms table below. If you're unsure about a translation, ask on Slack, have no fear :)
+- After having completed the review, create another Pull Request. 
+
 # Workload distribution
 
 | File name | Translate           | Start Date | Publish Date | Reviewers  | PR   | Notes |
