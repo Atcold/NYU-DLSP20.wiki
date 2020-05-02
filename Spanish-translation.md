@@ -11,7 +11,7 @@
 | `01.md`     | [LecJackS]            | March 24   | March 24     | [victorsergio] |
 | `01-1.md`   | [LecJackS]            | March 24   | March 24     | [victorsergio] |
 | `01-2.md`   | [victorsergio]        | March 24   | March 27     | [LecJackS]     |
-| `01-3.md`   | [JuanMartinez]        | March 24   |              | Pending        |
+| `01-3.md`   | [JuanMartinez]        | March 24   |              | [LecJackS]     |
 | `02.md`     | [JuanMartinez]        | March 24   |              | Pending        |
 | `02-1.md`   | [JuanMartinez]        | March 24   |              | Pending        |
 | `02-2.md`   | [AndresCastro]        | March 24   | March 27     | Pending        |
@@ -29,7 +29,7 @@
 | `06.md`     | [victorsergio]        | April 13   | April 14     | Pending        |
 | `06-1.md`   |                       |            |              |                |
 | `06-2.md`   | [victorsergio]        | April 13   |              |                |
-| `06-3.md`   | [LecJackS]            | April 19   |              |                |
+| `06-3.md`   | [LecJackS]            | April 19   | May 2        | Pending        |
 | `07.md`     |                       |            |              |                |
 | `07-1.md`   |                       |            |              |                |
 | `07-2.md`   |                       |            |              |                |
