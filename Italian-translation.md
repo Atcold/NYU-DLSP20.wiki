@@ -135,6 +135,7 @@ Nash equilibrium |
 natural language understanding | comprensione del linguaggio naturale
 natural language processing | elaborazione del linguaggio naturale
 nearest neighbor | 
+non-maximum suppression | soppressione dei non-massimi
 object detection | 
 one-hot | 
 overfitting | sovradattamento
