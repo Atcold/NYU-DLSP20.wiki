@@ -105,6 +105,7 @@ chain rule | regola della catena
 computer vision | visione artificiale 
 contrast normalization | normalizzazione del contrasto
 convolution | convoluzione
+cosine similarity | coseno di similarità
 cost function | funzione di costo / funzione di perdita
 cross-correlation | correlazione incrociata
 cybernetic | cibernetico
