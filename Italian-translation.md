@@ -34,10 +34,10 @@
 |`05-3.md`  | [Marco]             | April 12   | April 19     |            | #283 |*reviewable*||
 |`06.md`    | [Francesca]         | April 21   | April 21     |            |      |*reviewable*|
 |`06-1.md`  | [Alessio]           | April  25  | May 8th      |            | #294 |*reviewable*|
-|`06-2.md`  | [Alessio]           | April    |              |            |      |       |
-|`06-3.md`  | [Alessio]           | April    |              |            |      |       |
-|`07.md`    | [Michela]           |            |              |            |      |       |
-|`07-1.md`  | [Michela]           |            |              |            |      |       |
+|`06-2.md`  | [Alessio]           | April      |              |            |      |       |
+|`06-3.md`  | [Alessio]           | April      |              |            |      |       |
+|`07.md`    | [Michela]           | April      | May 13       |            | #314 |*reviewable*|
+|`07-1.md`  | [Michela]           | April      |              |            |      |       |
 |`07-2.md`  | [Marco]             | April      | May 05       |            | #289 |       |
 |`07-3.md`  | [Marco]             | April      | May 05       |            | #289 |       |
 |`08-1.md`  |                     |            |              |            |      |       |
