@@ -26,12 +26,12 @@
 |`03-1.md`  | [Marco]             | March 31   | April 2      |[Francesca] |      | Review approved |
 |`03-2.md`  | [Francesca]         | April 6    | April 27     | [Marco]    | #288 | Review approved |
 |`03-3.md`  | [Francesca]         | April 17   | April 27     | [Marco]    | #288 | Review approved |
-|`04.md`    | [Marco]             | April 3    | April 6      |            | #223 |*reviewable*|
-|`04-1.md`  | [Marco]             | April 3    | April 6      |            | #223 |*reviewable*|
-|`05.md`    | [Marco]             | April 7    | April 10     |            | #230 |*reviewable*|
-|`05-1.md`  | [Marco]             | April 8    | April 10     |            | #230 |*reviewable*|
-|`05-2.md`  | [Marco]             | April 11   | April 19     |            | #283 |*reviewable*||
-|`05-3.md`  | [Marco]             | April 12   | April 19     |            | #283 |*reviewable*||
+|`04.md`    | [Marco]             | April 3    | April 6      | [Francesca]| #223 |*reviewable*|
+|`04-1.md`  | [Marco]             | April 3    | April 6      | [Francesca]| #223 |*reviewable*|
+|`05.md`    | [Marco]             | April 7    | April 10     | [Francesca]| #230 |*reviewable*|
+|`05-1.md`  | [Marco]             | April 8    | April 10     | [Francesca]| #230 |*reviewable*|
+|`05-2.md`  | [Marco]             | April 11   | April 19     | [Francesca]| #283 |*reviewable*||
+|`05-3.md`  | [Marco]             | April 12   | April 19     | [Francesca]| #283 |*reviewable*||
 |`06.md`    | [Francesca]         | April 21   | April 21     |            |      |*reviewable*|
 |`06-1.md`  | [Alessio]           | April  25  | May 8th      |            | #294 |*reviewable*|
 |`06-2.md`  | [Alessio]           | April      |              |            |      |       |
@@ -62,7 +62,7 @@ Translator links: use "[username]: link" format to keep the readability of the t
 [Yuri]:https://github.com/YuriGardinazzi
 [Edoardo]:https://github.com/egm3387
 [Marco]:https://github.com/marcozullich
-[Francesca]: https://github.com/fg746
+[Francesca]: https://github.com/fguiso
 [Michela]: https://github.com/mickypaganini
 [Alessio]: https://github.com/synchro--
 
