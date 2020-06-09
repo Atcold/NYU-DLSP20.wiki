@@ -43,13 +43,22 @@
 |`08-1.md`  | [Marco]             |            | May 17       |            | #330 |       |
 |`08-2.md`  | [Marco]             |            | May 17       |            | #330 |       |
 |`08-3.md`  | [Marco]             |            | May 17       |            | #330 |       |
+|`09.md`    |                     |            |              |            |      |       |
 |`09-1.md`  | [Marco]             | May 24     |              |            |      |       |
 |`09-2.md`  |                     |            |              |            |      |       |
 |`09-3.md`  |                     |            |              |            |      |       |
+|`10.md`    |                     |            |              |            |      |       |
 |`10-1.md`  |                     |            |              |            |      |       |
 |`10-2.md`  |                     |            |              |            |      |       |
 |`10-3.md`  |                     |            |              |            |      |       |
-
+|`11-1.md`  |                     |            |              |            |      |       |
+|`11.md`    |                     |            |              |            |      |       |
+|`11-2.md`  |                     |            |              |            |      |       |
+|`11-3.md`  |                     |            |              |            |      |       |
+|`12.md`    | [Francesca]         |            |              |            |      |       |
+|`12-1.md`  | [Francesca]         |            |              |            |      |       |
+|`12-2.md`  | [Francesca]         |            |              |            |      |       |
+|`12-3.md`  | [Francesca]         |            |              |            |      |       |
 
 <!--
 Translator links: use "[username]: link" format to keep the readability of the table above.
