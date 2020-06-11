@@ -14,8 +14,8 @@ En çok kullanılan kelimeler ve uygun Türkçe karşılıkları buraya eklenebi
 |`02-1.md`  | [Alperen]           |June        |              |            |      |       | 
 |`02-2.md`  |                     |            |              |            |      |       |
 |`02-3.md`  |                     |            |              |            |      |       |
-|`03.md`    |                     |            |              |            |      |       |
-|`03-1.md`  |                     |            |              |            |      |       |
+|`03.md`    |  [Meva]             |            |              |            |      |       |
+|`03-1.md`  |  [Meva]             |            |              |            |      |       |
 |`03-2.md`  |                     |            |              |            |      |       |
 |`03-3.md`  |                     |            |              |            |      |       |
 |`04.md`    |                     |            |              |            |      |       |
@@ -69,7 +69,7 @@ Translator links: use "[username]: link" format to keep the readability of the t
 [Cihan]: https://github.com/cihanongun
 [İrem]: https://github.com/indem
 [Emir]: https://github.com/emirceyani
-
+[Meva]: https://github.com/mevah
 # Terminology conventions
 
 ## Rules
