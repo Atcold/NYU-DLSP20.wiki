@@ -155,7 +155,7 @@ recognition |
 regularization | 
 rotation | 
 scaling | 
-self-supervised learning |
+self-supervised learning | özdenetimli öğrenme
 scalar | 
 self-attention |
 semantic segmentation | 
@@ -163,13 +163,13 @@ shearing |
 speech recognition | 
 stochastic gradient descent | 
 structured prediction |
-supervised learning | 
+supervised learning | denetimli öğrenme
 template matching |
 tensor | 
 translation | 
 transformer |
 trajectory |
-unsupervised learning | 
+unsupervised learning | denetimsiz öğrenme
 upsampling | 
 variational infenrece | 
 visual cortex | 
