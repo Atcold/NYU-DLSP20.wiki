@@ -7,7 +7,7 @@ En çok kullanılan kelimeler ve uygun Türkçe karşılıkları buraya eklenebi
 |`README.md`| [Bera]              |June        |              |            |      |       |
 |`index.md` | [Murat]             |June        |              |            |      |       |    
 |`01.md`    | [Murat]             |June        |              |            |      |       |
-|`01-1.md`  |                     |            |              |            |      |       |
+|`01-1.md`  | [yigit]             |June        |              |            |      |       |
 |`01-2.md`  |                     |            |              |            |      |       |
 |`01-3.md`  |                     |            |              |            |      |       |
 |`02.md`    | [Alperen]           |June        |              |            |      |       |
