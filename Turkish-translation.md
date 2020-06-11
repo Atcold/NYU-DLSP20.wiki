@@ -10,8 +10,8 @@ En çok kullanılan kelimeler ve uygun Türkçe karşılıkları buraya eklenebi
 |`01-1.md`  |                     |            |              |            |      |       |
 |`01-2.md`  |                     |            |              |            |      |       |
 |`01-3.md`  |                     |            |              |            |      |       |
-|`02.md`    |                     |            |              |            |      |       |
-|`02-1.md`  |                     |            |              |            |      |       | 
+|`02.md`    | [Alperen]           |June        |              |            |      |       |
+|`02-1.md`  | [Alperen]           |June        |              |            |      |       | 
 |`02-2.md`  |                     |            |              |            |      |       |
 |`02-3.md`  |                     |            |              |            |      |       |
 |`03.md`    |                     |            |              |            |      |       |
