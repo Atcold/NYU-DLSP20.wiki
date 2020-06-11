@@ -65,8 +65,91 @@ CNN, Convolutional Neural Networks -> Evrişimli Sinir Ağları (CNN, Convolutio
 
 ## Terms / Terimler 
 
-| Term | Targeted Turkish |
-|:-------|:--------|
-| adversarial training | çekişmeli eğitme |
-| bias | önyargı |
-| hyperparameters | hiperparametreler |
+
+Term| Translation
+--- | ---
+activation | 
+activation function | 
+affine transformation | 
+(artificial) neural network | 
+annealing | 
+autoencoder |
+autonomous vehicles |
+backpropagation |
+batch |
+batch normalization |
+bias |
+channel | 
+chain rule | 
+computer vision |  
+contrast normalization | 
+convolution | 
+cosine similarity | 
+cost function | 
+cross-correlation | 
+cybernetic | 
+deep-learning | 
+detection | 
+dropout | 
+embedding | 
+ensemble | 
+explicit | 
+fully connected layer |
+gradient descent | 
+hierarchical representation | 
+[neural] hyper learning | 
+image classification |
+image segmentation |
+implicit | 
+inference | 
+Jacobian matrix | 
+Jupyter Notebook | 
+kernel (of a matrix) | 
+kernel (of a convolution) | 
+lane tracking |
+logistic regression | 
+loss function | 
+machine learning | 
+manifold | 
+Nash equilibrium |
+natural language understanding | 
+natural language processing | 
+nearest neighbor | 
+non-maximum suppression | 
+object detection | 
+one-hot | 
+overfitting | 
+padding | 
+pattern recognition | 
+pooling | 
+reflection |
+recognition | 
+regularization | 
+rotation | 
+scaling | 
+self-supervised learning |
+scalar | 
+semantic segmentation | 
+shearing | 
+speech recognition | 
+stochastic gradient descent | 
+supervised learning | 
+tensor | 
+translation | 
+trajectory |
+unsupervised learning | 
+upsampling | 
+visual cortex | 
+weight | 
+weighted sum | 
+cross-entropy loss | 
+
+
+
+Term| Explanation
+--- | ---
+actor critic | Actor Critic
+CNN | Convolutional Neural Network 
+GAN | generative adversarial networks 
+GPU | Graphic Processing Unit
+ReLU | Rectified linear unit
