@@ -70,6 +70,7 @@ Translator links: use "[username]: link" format to keep the readability of the t
 [İrem]: https://github.com/indem
 [Emir]: https://github.com/emirceyani
 [Selim]: https://github.com/i-am-mel-dev
+[Berkay]: https://github.com/berkaysilsupur
 
 # Terminology conventions
 
