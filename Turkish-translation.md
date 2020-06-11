@@ -79,7 +79,7 @@ Translator links: use "[username]: link" format to keep the readability of the t
 CNN -> CNN
 
 #Terimler ve kısaltmalar ilk defa kullanıldığında parantez ekleyin.
-CNN, Convolutional Neural Networks -> Evrişimli Sinir Ağları (CNN, Convolutional Neural Network)
+CNN, Convolutional Neural Networks -> Evrişimsel Sinir Ağları (CNN, Convolutional Neural Network)
 
 #Kavramlar Yapay Zeka / Makine Öğrenmesi alanı dışında kullanılmıyorsa İngilizce bırakın.
 ```
