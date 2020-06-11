@@ -32,7 +32,16 @@
 |`06-3.md`  ||||
 |`07.md`    |[Siqi Wang]          |            |||
 |`07-1.md`  |[jiqihumanR]         |2020-04-17|  ||
+|`07-2.md`  |
 |`07-3.md`  |[Siqi Wang]          |            |||
+|`08.md`    |
+|`08-1.md`  |
+|`08-2.md`  |
+|`08-3.md`  |
+|`09.md`    |
+|`09-1.md`  |
+|`09-2.md`  |
+|`09-3.md`  |
 
 <!--
 Translator links: use "[username]: link" format to keep the readability of the table above.
