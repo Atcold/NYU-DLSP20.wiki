@@ -59,6 +59,7 @@ Translator links: use "[username]: link" format to keep the readability of the t
 [Shengkun Tang]:https://github.com/Tangshengku
 [Harry Yang]:https://github.com/leehomyc
 [Siqi Wang]:https://github.com/rachael-wang
+[Teresa Huang]: https://github.com/nhuang37
 
 # Terminology conventions
 
