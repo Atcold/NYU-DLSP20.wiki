@@ -72,9 +72,9 @@ Translator links: use "[username]: link" format to keep the readability of the t
 [Selim]: https://github.com/i-am-mel-dev
 [Berkay]: https://github.com/berkaysilsupur
 
-# Terminology conventions
+# Terminology conventions 
 
-## Rules
+## Rules / Kurallar 
 
 ```
 # Kısaltmalar değişmez.
@@ -124,13 +124,13 @@ fully connected layer |
 gradient descent | 
 graph convolutional network | 
 hierarchical representation | 
+hinge loss |
 [neural] hyper learning | 
 image classification |
 image segmentation |
 implicit | 
 inference | 
 Jacobian matrix | 
-Jupyter Notebook | 
 kernel (of a matrix) | 
 kernel (of a convolution) | 
 lane tracking |
@@ -138,6 +138,7 @@ logistic regression |
 loss function | 
 machine learning | 
 manifold | 
+marginal|
 Nash equilibrium |
 natural language understanding | 
 natural language processing | doğal dil işleme
@@ -170,6 +171,7 @@ transformer |
 trajectory |
 unsupervised learning | 
 upsampling | 
+variational infenrece | 
 visual cortex | 
 weight | 
 weighted sum | 
@@ -181,6 +183,13 @@ Term| Explanation
 --- | ---
 actor critic | Actor Critic
 CNN | Convolutional Neural Network 
-GAN | generative adversarial networks 
+RNN | Recurrent Neural Network
+LSTM | Long-Short Term Memory
+GRU | Recurrent Neural Network
+VAE | Variational Autoencoder
+GAN | Generative adversarial networks 
+GCN | Graph Convolutional Network
 GPU | Graphic Processing Unit
+ODE | Ordinary Differential Equations
+Neural ODE | Neural Ordinary Differential Equations
 ReLU | Rectified linear unit
