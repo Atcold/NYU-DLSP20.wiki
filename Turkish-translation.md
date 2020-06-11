@@ -5,7 +5,7 @@ En çok kullanılan kelimeler ve uygun Türkçe karşılıkları buraya eklenebi
 | File name | Translate           | Start Date | Publish Date | Reviewers  | PR   | Notes |
 |:----------|:-----------         |:-----------|:-----------  |:-------    |:---- |:----- |
 |`README.md`| [Bera]              |June        |              |            |      |       |
-|`index.md` |                     |            |              |            |      |       |    
+|`index.md` | [Murat]             |June        |              |            |      |       |    
 |`01.md`    |                     |            |              |            |      |       |
 |`01-1.md`  |                     |            |              |            |      |       |
 |`01-2.md`  |                     |            |              |            |      |       |
