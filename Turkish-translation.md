@@ -43,6 +43,12 @@ En çok kullanılan kelimeler ve uygun Türkçe karşılıkları buraya eklenebi
 |`12-2.md`  |                     |            |              |            |      |       |
 |`12-3.md`  |                     |            |              |            |      |       |
 
+<!--
+Translator links: use "[username]: link" format to keep the readability of the table above.
+-->
+
+[Bera]: https://github.com/berabulut
+
 # Terminology conventions
 
 ## Rules
@@ -55,7 +61,6 @@ CNN -> CNN
 CNN, Convolutional Neural Networks -> Evrişimli Sinir Ağları (CNN, Convolutional Neural Network)
 
 #Kavramlar Yapay Zeka / Makine Öğrenmesi alanı dışında kullanılmıyorsa İngilizce bırakın.
-Dropout -> Dropout
 ```
 
 ## Terms / Terimler 
