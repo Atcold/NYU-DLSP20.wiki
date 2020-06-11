@@ -34,7 +34,7 @@ En çok kullanılan kelimeler ve uygun Türkçe karşılıkları buraya eklenebi
 |`07-3.md`  |                     |            |              |            |      |       |
 |`08-1.md`  |                     |            |              |            |      |       |
 |`08-2.md`  |                     |            |              |            |      |       |
-|`08-3.md`  |                     |            |              |            |      |       |
+|`08-3.md`  | [Cihan]             |June        |              |            |      |       |
 |`09.md`    |                     |            |              |            |      |       |
 |`09-1.md`  |                     |            |              |            |      |       |
 |`09-2.md`  |                     |            |              |            |      |       |
@@ -49,6 +49,7 @@ Translator links: use "[username]: link" format to keep the readability of the t
 
 [Bera]: https://github.com/berabulut
 [yigit]: https://github.com/yigitsever
+[Cihan]: https://github.com/cihanongun
 
 # Terminology conventions
 
