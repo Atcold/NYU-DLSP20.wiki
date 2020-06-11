@@ -54,7 +54,7 @@ CNN -> CNN
 #Terimler ve kısaltmalar ilk defa kullanıldığında parantez ekleyin.
 CNN, Convolutional Neural Networks -> Evrişimli Sinir Ağları (CNN, Convolutional Neural Network)
 
-# Dropout Yapay Zeka / Makine Öğrenmesi alanı dışında kullanılmadığı için çevirisi yok.
+#Kavramlar Yapay Zeka / Makine Öğrenmesi alanı dışında kullanılmıyorsa İngilizce bırakın.
 Dropout -> Dropout
 ```
 
