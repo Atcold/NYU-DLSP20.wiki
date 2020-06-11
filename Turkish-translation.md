@@ -43,7 +43,22 @@ En çok kullanılan kelimeler ve uygun Türkçe karşılıkları buraya eklenebi
 |`12-2.md`  |                     |            |              |            |      |       |
 |`12-3.md`  |                     |            |              |            |      |       |
 
-# Terms / Terimler 
+# Terminology conventions
+
+## Rules
+
+```
+# Kısaltmalar değişmez.
+CNN -> CNN
+
+#Terimler ve kısaltmalar ilk defa kullanıldığında parantez ekleyin.
+CNN, Convolutional Neural Networks -> Evrişimli Sinir Ağları (CNN, Convolutional Neural Network)
+
+# Dropout Yapay Zeka / Makine Öğrenmesi alanı dışında kullanılmadığı için çevirisi yok.
+Dropout -> Dropout
+```
+
+## Terms / Terimler 
 
 | Term | Targeted Turkish |
 |:-------|:--------|
