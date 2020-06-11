@@ -48,6 +48,7 @@ Translator links: use "[username]: link" format to keep the readability of the t
 -->
 
 [Bera]: https://github.com/berabulut
+[yigit]: https://github.com/yigitsever
 
 # Terminology conventions
 
