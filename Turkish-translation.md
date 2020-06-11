@@ -34,14 +34,31 @@ En çok kullanılan kelimeler ve uygun Türkçe karşılıkları buraya eklenebi
 |`07-3.md`  |                     |            |              |            |      |       |
 |`08-1.md`  |                     |            |              |            |      |       |
 |`08-2.md`  |                     |            |              |            |      |       |
-|`08-3.md`  | [Cihan]             |June        |              |            |      |       |
+|`08-3.md`  | [Cihan]             |June        |              |[Emir]      |      |       |
 |`09.md`    |                     |            |              |            |      |       |
 |`09-1.md`  |                     |            |              |            |      |       |
 |`09-2.md`  |                     |            |              |            |      |       |
+|`09-3.md`  |                     |            |              |            |      |       |
+|`10.md`    |                     |            |              |            |      |       |
+|`10-1.md`  |                     |            |              |            |      |       |
+|`10-2.md`  |                     |            |              |            |      |       |
+|`10-3.md`  |                     |            |              |            |      |       |
+|`11.md`    |                     |            |              |            |      |       |
+|`11-1.md`  |                     |            |              |            |      |       |
+|`11-2.md`  |                     |            |              |            |      |       |
+|`11-3.md`  |                     |            |              |            |      |       |
 |`12.md`    |                     |            |              |            |      |       |
 |`12-1.md`  |                     |            |              |            |      |       |
 |`12-2.md`  |                     |            |              |            |      |       |
-|`12-3.md`  |                     |            |              |            |      |       |
+|`12-3.md`  |                     |            |              |[Emir]      |      |       |
+|`13.md`    |                     |            |              |            |      |       |
+|`13-1.md`  |[Emir]               |June 17     |              |            |      |       |
+|`13-2.md`  |[Emir]               |June 18     |              |            |      |       |
+|`13-3.md`  |[Emir]               |June 18     |              |            |      |       |
+|`14.md`    |                     |            |              |            |      |       |
+|`14-1.md`  |[Emir]               |June 20     |              |            |      |       |
+|`14-2.md`  |[Emir]               |June 20     |              |            |      |       |
+|`14-3.md`  |                     |            |              |            |      |       |
 
 <!--
 Translator links: use "[username]: link" format to keep the readability of the table above.
@@ -51,6 +68,7 @@ Translator links: use "[username]: link" format to keep the readability of the t
 [yigit]: https://github.com/yigitsever
 [Cihan]: https://github.com/cihanongun
 [İrem]: https://github.com/indem
+[Emir]: https://github.com/emirceyani
 
 # Terminology conventions
 
@@ -75,6 +93,7 @@ activation |
 activation function | 
 affine transformation | 
 (artificial) neural network | 
+attention |
 annealing | 
 autoencoder |
 autonomous vehicles |
@@ -95,10 +114,13 @@ deep-learning |
 detection | 
 dropout | 
 embedding | 
+energy-based |
 ensemble | 
 explicit | 
+factor graph |
 fully connected layer |
 gradient descent | 
+graph convolutional network | 
 hierarchical representation | 
 [neural] hyper learning | 
 image classification |
@@ -132,13 +154,17 @@ rotation |
 scaling | 
 self-supervised learning |
 scalar | 
+self-attention |
 semantic segmentation | 
 shearing | 
 speech recognition | 
 stochastic gradient descent | 
+structured prediction |
 supervised learning | 
+template matching |
 tensor | 
 translation | 
+transformer |
 trajectory |
 unsupervised learning | 
 upsampling | 
