@@ -1,0 +1,1 @@
+En çok kullanılan kelimeler ve uygun Türkçe karşılıkları buraya eklenebilir.
