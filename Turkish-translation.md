@@ -4,7 +4,7 @@ En çok kullanılan kelimeler ve uygun Türkçe karşılıkları buraya eklenebi
 
 | File name | Translate           | Start Date | Publish Date | Reviewers  | PR   | Notes |
 |:----------|:-----------         |:-----------|:-----------  |:-------    |:---- |:----- |
-|`README.md`| [Bera]              |June        |              |            |      |       |
+|`README.md`| [Bera]              |June 11     |              |            |      |       |
 |`index.md` | [Murat]             |June        |              |            |      |       |    
 |`01.md`    | [Murat]             |June        |              |            |      |       |
 |`01-1.md`  | [yigit]             |June        |              |            |      |       |
@@ -44,8 +44,8 @@ En çok kullanılan kelimeler ve uygun Türkçe karşılıkları buraya eklenebi
 |`10-2.md`  |                     |            |              |            |      |       |
 |`10-3.md`  |                     |            |              |            |      |       |
 |`11.md`    |                     |            |              |            |      |       |
-|`11-1.md`  |                     |            |              |            |      |       |
-|`11-2.md`  |                     |            |              |            |      |       |
+|`11-1.md`  |[Bera]               |June 12     |              |            |      |       |
+|`11-2.md`  |[Bera]               |June 12     |              |            |      |       |
 |`11-3.md`  |                     |            |              |            |      |       |
 |`12.md`    |                     |            |              |            |      |       |
 |`12-1.md`  |[Berkay]             |  June      |              |            |      |       |
