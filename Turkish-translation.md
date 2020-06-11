@@ -8,16 +8,16 @@ En çok kullanılan kelimeler ve uygun Türkçe karşılıkları buraya eklenebi
 |`index.md` | [Murat]             |June        |              |            |      |       |    
 |`01.md`    | [Murat]             |June        |              |            |      |       |
 |`01-1.md`  | [yigit]             |June        |              |            |      |       |
-|`01-2.md`  |                     |            |              |            |      |       |
-|`01-3.md`  |                     |            |              |            |      |       |
+|`01-2.md`  | [Selim]             |June 13     |              |            |      |       |
+|`01-3.md`  | [Selim]             |June 13     |              |            |      |       |
 |`02.md`    | [Alperen]           |June        |              |            |      |       |
 |`02-1.md`  | [Alperen]           |June        |              |            |      |       | 
-|`02-2.md`  |                     |            |              |            |      |       |
-|`02-3.md`  |                     |            |              |            |      |       |
-|`03.md`    |  [Meva]             |            |              |            |      |       |
-|`03-1.md`  |  [Meva]             |            |              |            |      |       |
-|`03-2.md`  |                     |            |              |            |      |       |
-|`03-3.md`  |                     |            |              |            |      |       |
+|`02-2.md`  | [Selim]             |June 13     |              |            |      |       |
+|`02-3.md`  | [Selim]             |June 14     |              |            |      |       |
+|`03.md`    | [Selim]             |June 15     |              |            |      |       |
+|`03-1.md`  | [Selim]             |June        |              |            |      |       |    
+|`03-2.md`  | [Selim]             |June        |              |            |      |       |                    
+|`03-3.md`  | [Selim]             |June        |              |            |       |      |       
 |`04.md`    |                     |            |              |            |      |       |
 |`04-1.md`  |                     |            |              |            |      |       |
 |`05.md`    |                     |            |              |            |      |       |
@@ -69,7 +69,7 @@ Translator links: use "[username]: link" format to keep the readability of the t
 [Cihan]: https://github.com/cihanongun
 [İrem]: https://github.com/indem
 [Emir]: https://github.com/emirceyani
-[Meva]: https://github.com/mevah
+
 # Terminology conventions
 
 ## Rules
@@ -79,7 +79,7 @@ Translator links: use "[username]: link" format to keep the readability of the t
 CNN -> CNN
 
 #Terimler ve kısaltmalar ilk defa kullanıldığında parantez ekleyin.
-CNN, Convolutional Neural Networks -> Evrişimsel Sinir Ağları (CNN, Convolutional Neural Network)
+CNN, Convolutional Neural Networks -> Evrişimli Sinir Ağları (CNN, Convolutional Neural Network)
 
 #Kavramlar Yapay Zeka / Makine Öğrenmesi alanı dışında kullanılmıyorsa İngilizce bırakın.
 ```
