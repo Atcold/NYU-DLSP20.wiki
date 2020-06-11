@@ -42,7 +42,8 @@ En çok kullanılan kelimeler ve uygun Türkçe karşılıkları buraya eklenebi
 |`12-1.md`  |                     |            |              |            |      |       |
 |`12-2.md`  |                     |            |              |            |      |       |
 |`12-3.md`  |                     |            |              |            |      |       |
-Terms / Terimler 
+
+# Terms / Terimler 
 
 | Term | Targeted Turkish |
 |:-------|:--------|
