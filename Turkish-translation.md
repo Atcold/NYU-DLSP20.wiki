@@ -4,20 +4,20 @@ En çok kullanılan kelimeler ve uygun Türkçe karşılıkları buraya eklenebi
 
 | File name | Translate           | Start Date | Publish Date | Reviewers  | PR   | Notes |
 |:----------|:-----------         |:-----------|:-----------  |:-------    |:---- |:----- |
-|`README.md`| [Bera]              |June        |              |            |      |       |
-|`index.md` | [Murat]             |June        |              |            |      |       |    
-|`01.md`    | [Murat]             |June        |              |            |      |       |
-|`01-1.md`  | [yigit]             |June        |              |            |      |       |
+|`README.md`| [Bera]              |June        |              | [Selim]    |      |       |
+|`index.md` | [Murat]             |June        |              | [Selim]    |      |       |    
+|`01.md`    | [Murat]             |June        |              | [Selim]    |      |       |
+|`01-1.md`  | [yigit]             |June        |              | [Selim]    |      |       |
 |`01-2.md`  | [Selim]             |June 13     |              |            |      |       |
 |`01-3.md`  | [Selim]             |June 13     |              |            |      |       |
-|`02.md`    | [Alperen]           |June        |              |            |      |       |
-|`02-1.md`  | [Alperen]           |June        |              |            |      |       | 
+|`02.md`    | [Alperen]           |June        |              | [Selim]    |      |       |
+|`02-1.md`  | [Alperen]           |June        |              | [Selim]    |      |       |             
 |`02-2.md`  | [Selim]             |June 13     |              |            |      |       |
 |`02-3.md`  | [Selim]             |June 14     |              |            |      |       |
 |`03.md`    | [Selim]             |June 15     |              |            |      |       |
 |`03-1.md`  | [Selim]             |June        |              |            |      |       |    
 |`03-2.md`  | [Selim]             |June        |              |            |      |       |                    
-|`03-3.md`  | [Selim]             |June        |              |            |       |      |       
+|`03-3.md`  | [Selim]             |June        |              |            |      |       |       
 |`04.md`    |                     |            |              |            |      |       |
 |`04-1.md`  |                     |            |              |            |      |       |
 |`05.md`    |                     |            |              |            |      |       |
