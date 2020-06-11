@@ -9,7 +9,7 @@
 |`README.md`|[jiqihumanR]         |||[Mingyang]  |
 |`index.md` |[Mingyang]           |||           |||
 |`01.md`    |[Mingyang]           |||[jiqihumanR]|
-|`01-1.md`  |[lejinghu] [Mingyang]|||[zhounan]   |
+|`01-1.md`  |[lejinghu], [Mingyang]|||[zhounan]   |
 |`01-2.md`  |[jiqihumanR]         |||[lejinghu]  |
 |`01-3.md`  |[titusjgr]           |||[Lin]       |
 |`02.md`    |[Matt]               |||[Yusu]      |
@@ -28,7 +28,7 @@
 |`05-3.md`  |[titusjgr]           |2020-04-04|2020-04-13||
 |`06.md`    |[jiqihumanR]         |2020-04-17| ||
 |`06-1.md`  |[jiqihumanR]        |2020-04-17|  ||
-|`06-2.md`  ||||
+|`06-2.md`  |[lejinghu]          |2020-06-12 (ETA: 2020-06-21)||
 |`06-3.md`  ||||
 |`07.md`    |[Siqi Wang]          |            |||
 |`07-1.md`  |[jiqihumanR]         |2020-04-17|  ||
