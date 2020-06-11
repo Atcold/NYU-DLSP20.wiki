@@ -4,7 +4,7 @@ En çok kullanılan kelimeler ve uygun Türkçe karşılıkları buraya eklenebi
 
 | File name | Translate           | Start Date | Publish Date | Reviewers  | PR   | Notes |
 |:----------|:-----------         |:-----------|:-----------  |:-------    |:---- |:----- |
-|`README.md`| [Bera]              |June 11     |              |            |      |       |
+|`README.md`| [Bera]              |June        |              |            |      |       |
 |`index.md` | [Murat]             |June        |              |            |      |       |    
 |`01.md`    | [Murat]             |June        |              |            |      |       |
 |`01-1.md`  | [yigit]             |June        |              |            |      |       |
@@ -44,8 +44,8 @@ En çok kullanılan kelimeler ve uygun Türkçe karşılıkları buraya eklenebi
 |`10-2.md`  |                     |            |              |            |      |       |
 |`10-3.md`  |                     |            |              |            |      |       |
 |`11.md`    |                     |            |              |            |      |       |
-|`11-1.md`  |[Bera]               |June 12     |              |            |      |       |
-|`11-2.md`  |[Bera]               |June 12     |              |            |      |       |
+|`11-1.md`  |                     |            |              |            |      |       |
+|`11-2.md`  |                     |            |              |            |      |       |
 |`11-3.md`  |                     |            |              |            |      |       |
 |`12.md`    |                     |            |              |            |      |       |
 |`12-1.md`  |[Berkay]             |  June      |              |            |      |       |
@@ -69,7 +69,7 @@ Translator links: use "[username]: link" format to keep the readability of the t
 [Cihan]: https://github.com/cihanongun
 [İrem]: https://github.com/indem
 [Emir]: https://github.com/emirceyani
-[selim]: https://github.com/i-am-mel-dev
+[Selim]: https://github.com/i-am-mel-dev
 
 # Terminology conventions
 
@@ -90,10 +90,10 @@ CNN, Convolutional Neural Networks -> Evrişimli Sinir Ağları (CNN, Convolutio
 
 Term| Translation
 --- | ---
-activation | 
-activation function | 
+activation | aktivasyon
+activation function | aktivasyon fonksiyonu
 affine transformation | 
-(artificial) neural network | 
+(artificial) neural network | yapay sinir ağı
 attention |
 annealing | 
 autoencoder |
@@ -111,7 +111,7 @@ cosine similarity |
 cost function | 
 cross-correlation | 
 cybernetic | 
-deep-learning | 
+deep-learning | derin öğrenme
 detection | 
 dropout | 
 embedding | 
@@ -139,7 +139,7 @@ machine learning |
 manifold | 
 Nash equilibrium |
 natural language understanding | 
-natural language processing | 
+natural language processing | doğal dil işleme
 nearest neighbor | 
 non-maximum suppression | 
 object detection | 
