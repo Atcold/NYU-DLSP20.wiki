@@ -4,7 +4,7 @@ En çok kullanılan kelimeler ve uygun Türkçe karşılıkları buraya eklenebi
 
 | File name | Translate           | Start Date | Publish Date | Reviewers  | PR   | Notes |
 |:----------|:-----------         |:-----------|:-----------  |:-------    |:---- |:----- |
-|`README.md`| [Bera]              |June 11     |              | [M.Selim]  | #344 |       |
+|`README.md`| [Bera]              |June 11     |  June 12     | [M.Selim]  | #344 |       |
 |`index.md` | [Murat]             |June        |              | [M.Selim]  |      |       |    
 |`01.md`    | [Murat]             |June        |              | [M.Selim]  |      |       |
 |`01-1.md`  | [yigit]             |June 12     |              | [M.Selim]  |      |       |
