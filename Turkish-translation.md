@@ -14,8 +14,8 @@ En çok kullanılan kelimeler ve uygun Türkçe karşılıkları buraya eklenebi
 |`02-1.md`  | [Alperen]           |June        |              | [Selim]    |      |       |             
 |`02-2.md`  | [Selim]             |June 13     |              |            |      |       |
 |`02-3.md`  | [Selim]             |June 14     |              |            |      |       |
-|`03.md`    | [Selim]             |June 15     |              |            |      |       |
-|`03-1.md`  |                     |            |              |            |      |       |    
+|`03.md`    | [Meva]              |            |              |            |      |       |
+|`03-1.md`  | [Meva]              |            |              |            |      |       |    
 |`03-2.md`  |                     |            |              |            |      |       |                    
 |`03-3.md`  |                     |            |              |            |      |       |       
 |`04.md`    |                     |            |              |            |      |       |
@@ -71,7 +71,7 @@ Translator links: use "[username]: link" format to keep the readability of the t
 [Emir]: https://github.com/emirceyani
 [Selim]: https://github.com/i-am-mel-dev
 [Berkay]: https://github.com/berkaysilsupur
-
+[Meva]: https://github.com/mevah
 # Terminology conventions 
 
 ## Rules / Kurallar 
