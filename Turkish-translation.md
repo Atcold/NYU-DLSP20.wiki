@@ -95,23 +95,23 @@ activation | aktivasyon
 activation function | aktivasyon fonksiyonu
 affine transformation | 
 (artificial) neural network | yapay sinir ağı
-attention |
-annealing | 
-autoencoder |
-autonomous vehicles |
-backpropagation |
-batch |
-batch normalization |
-bias |
-channel | 
-chain rule | 
-computer vision |  
+attention | dikkat
+annealing | tavlayıcı?
+autoencoder |otokodlayıcı
+autonomous vehicles | otonom araç
+backpropagation |geri yayılım
+batch |toptan/topluca
+batch normalization |toptan normalizasyon
+bias | yanlılık/taraflılık
+channel | kanal
+chain rule | zincir kuralı
+computer vision | bilgisayarlı görme/görü 
 contrast normalization | 
-convolution | 
-cosine similarity | 
-cost function | 
-cross-correlation | 
-cybernetic | 
+convolution | evrişim/konvolusyon
+cosine similarity | kosinüs benzerliği
+cost function | maliyet fonksiyonu
+cross-correlation | çapraz ilinti
+cybernetic | sibernetik
 deep-learning | derin öğrenme
 detection | 
 dropout | 
