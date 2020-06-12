@@ -5,8 +5,8 @@ En çok kullanılan kelimeler ve uygun Türkçe karşılıkları buraya eklenebi
 | File name | Translate           | Start Date | Publish Date | Reviewers  | PR   | Notes |
 |:----------|:-----------         |:-----------|:-----------  |:-------    |:---- |:----- |
 |`README.md`| [Bera]              |June 11     |  June 12     | [M.Selim]  | #344 |       |
-|`index.md` | [Murat]             |June        |              | [M.Selim]  |      |       |    
-|`01.md`    | [Murat]             |June        |              | [M.Selim]  |      |       |
+|`index.md` | [Murat]             |June 12     |  June 12     | [M.Selim]  |      |       |    
+|`01.md`    | [Murat]             |June 12     |  June 12     | [M.Selim]  |      |       |
 |`01-1.md`  | [yigit]             |June 12     |              | [M.Selim]  |      |       |
 |`01-2.md`  | [M.Selim]           |June 13     |              | [yigit]    |      |       |
 |`01-3.md`  | [M.Selim]           |June 13     |              | [yigit]    |      |       |
@@ -75,6 +75,7 @@ Translator links: use "[username]: link" format to keep the readability of the t
 [Meva]: https://github.com/mevah
 [Yavuz]: https://github.com/yavuzdrmzksr
 [Yeşim]: https://github.com/yesimcemek
+[Murat]: https://github.com/mekici
 # Terminology conventions 
 
 ## Rules / Kurallar 
