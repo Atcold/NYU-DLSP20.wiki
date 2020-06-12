@@ -100,7 +100,7 @@ affine transformation | afin transformasyon
 (artificial) neural network | yapay sinir ağı
 attention | dikkat
 annealing | tavlama
-autoencoder |otokodlayıcı
+autoencoder | otokodlayıcı
 autonomous vehicles | otonom araç
 backpropagation |geri yayılım
 batch |toptan/topluca
@@ -123,14 +123,14 @@ energy-based | enerji temelli
 ensemble | topluluk
 explicit | 
 factor graph |
-fully connected layer | 
+fully connected layer | tam bağlantılı katman
 gradient descent | 
 graph convolutional network | 
 hierarchical representation | 
 hinge loss |
 [neural] hyper learning | 
-image classification |
-image segmentation |
+image classification | görüntü sınıflandırma
+image segmentation | 
 implicit | 
 inference | 
 Jacobian matrix | 
@@ -139,11 +139,11 @@ kernel (of a convolution) | kernel/çekirdek
 lane tracking |
 logistic regression | 
 loss function | 
-machine learning | makina öğrenmesi
+machine learning | makine öğrenmesi
 manifold | 
-marginal|
-Nash equilibrium |
-natural language understanding | 
+marginal | marjinal  
+Nash equilibrium | 
+natural language understanding | doğal dil anlama
 natural language processing | doğal dil işleme
 nearest neighbor | en yakın komşu
 non-maximum suppression | 
@@ -189,7 +189,7 @@ actor critic | Actor Critic
 CNN | Convolutional Neural Network 
 RNN | Recurrent Neural Network
 LSTM | Long-Short Term Memory
-GRU | Recurrent Neural Network
+GRU | Gated Recurrent Units
 VAE | Variational Autoencoder
 GAN | Generative adversarial networks 
 GCN | Graph Convolutional Network
