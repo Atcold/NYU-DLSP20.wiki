@@ -12,8 +12,8 @@ En çok kullanılan kelimeler ve uygun Türkçe karşılıkları buraya eklenebi
 |`01-3.md`  | [Selim]             |June 13     |              | [yigit]    |      |       |
 |`02.md`    | [Alperen]           |June        |              | [Selim]    |      |       |
 |`02-1.md`  | [Alperen]           |June        |              | [Selim]    |      |       |             
-|`02-2.md`  | [Selim]             |June 13     |              |            |      |       |
-|`02-3.md`  | [Selim]             |June 14     |              |            |      |       |
+|`02-2.md`  | [Selim]             |June 13     |              | [Alperen]  |      |       |
+|`02-3.md`  | [Selim]             |June 14     |              | [Alperen]  |      |       |
 |`03.md`    | [Meva]              |June 12     |  June 12     |            |#345  |       |
 |`03-1.md`  | [Meva]              |June 12     |  June 12     |            |#345  |       |    
 |`03-2.md`  |                     |            |              |            |      |       |                    
