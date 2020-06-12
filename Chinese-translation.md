@@ -29,7 +29,7 @@
 |`06.md`    |[jiqihumanR]         |2020-04-17| ||
 |`06-1.md`  |[jiqihumanR]        |2020-04-17|  ||
 |`06-2.md`  |[lejinghu]          |2020-06-12||
-|`06-3.md`  ||||
+|`06-3.md`  |[Elizabeth Zhao]     |2020-6-11||
 |`07.md`    |[Siqi Wang]          |            |||
 |`07-1.md`  |[jiqihumanR]         |2020-04-17|  ||
 |`07-2.md`  |
@@ -60,6 +60,7 @@ Translator links: use "[username]: link" format to keep the readability of the t
 [Harry Yang]:https://github.com/leehomyc
 [Siqi Wang]:https://github.com/rachael-wang
 [Teresa Huang]: https://github.com/nhuang37
+[Elizabeth Zhao]: https://github.com/lizruonan
 
 # Terminology conventions
 
@@ -101,7 +102,7 @@ Nash equilibrium | 纳什均衡
 nearest neighbor | 近邻算法
 object detection | 目标检测
 pattern recognition | 模式识别
-pooling | 汇合
+pooling | 池化(下采样）
 reflection | 反射
 regularization|正则化
 rotation | 旋转
