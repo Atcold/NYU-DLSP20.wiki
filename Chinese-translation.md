@@ -77,7 +77,10 @@ autonomous vehicles | 自动驾驶（技术）
 backpropagation | 反向传播（算法）
 batch normalization | 批量归一化
 bias | 偏置
+digital electronics | 数字电路
+distortion | 畸变
 chain rule | 链式法则
+combinational logic | 组合电路
 contrast normalization | 对比度归一化
 convolution | 卷积
 cost function | 代价函数
@@ -87,6 +90,7 @@ embedding | 嵌入
 ensemble | 集成
 explicit | 显性的
 fully connected layer | 全连接层
+flip-flop | 触发器
 gradient descent| 梯度下降（算法）
 hierarchical representation | 层次结构
 image classification | 图像分类
@@ -106,10 +110,12 @@ pooling | 池化(下采样）
 reflection | 反射
 regularization|正则化
 rotation | 旋转
+scalar | 标量
 scaling | 缩放
 self-supervised learning | 自监督学习
-scalar | 标量
 semantic segmentation | 语义分割
+sequential data | 序列数据
+sequential logic | 时序逻辑电路
 shearing | 错切
 stochastic gradient descent | 随机梯度下降法
 supervised learning|监督学习
@@ -143,4 +149,5 @@ GPU | GPU
 Jupyter Notebook | An open-source live document
 one-hot | one-hot
 PyTorch | PyTorch
-ReLU | Rectified linear unit
+ReLU | Rectified linear unit 修正线性单元
+Vanilla NN | Vanilla Neural Network ("vanilla" means "plain")
