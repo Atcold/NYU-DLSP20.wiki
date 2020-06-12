@@ -155,7 +155,7 @@ pattern recognition |
 pooling | 
 reflection |
 recognition | 
-regularization | 
+regularization | düzenlileştirme
 rotation | 
 scaling | 
 self-supervised learning | özdenetimli öğrenme
