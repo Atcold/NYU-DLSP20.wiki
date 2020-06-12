@@ -163,6 +163,7 @@ scalar |
 self-attention |
 semantic segmentation | 
 shearing | 
+sparse | seyrek
 speech recognition | 
 stochastic gradient descent | 
 structured prediction |
