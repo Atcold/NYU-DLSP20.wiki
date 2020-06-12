@@ -32,13 +32,14 @@ En çok kullanılan kelimeler ve uygun Türkçe karşılıkları buraya eklenebi
 |`07-1.md`  |                     |            |              |            |      |       |
 |`07-2.md`  |                     |            |              |            |      |       |
 |`07-3.md`  |                     |            |              |            |      |       |
-|`08-1.md`  |                     |            |              |            |      |       |
-|`08-2.md`  |                     |            |              |            |      |       |
+|`08.md`    |[Emir]               |June 16     |              |            |      |       |
+|`08-1.md`  |[Emir]               |June 17     |              |            |      |       |
+|`08-2.md`  |[Emir]               |June 17     |              |            |      |       |
 |`08-3.md`  | [Cihan]             |June        |              |[Emir]      |      |       |
 |`09.md`    | [M.Selim]           |            |              |            |      |       |
 |`09-1.md`  | [Bera]              |June 12     |              |            |      |       |
-|`09-2.md`  |                     |            |              |            |      |       |
-|`09-3.md`  |                     |            |              |            |      |       |
+|`09-2.md`  |[Emir]               |June 18     |              |            |      |       |
+|`09-3.md`  |[Emir]               |June 18     |              |            |      |       |
 |`10.md`    |                     |            |              |            |      |       |
 |`10-1.md`  |                     |            |              |            |      |       |
 |`10-2.md`  |                     |            |              |            |      |       |
@@ -52,12 +53,12 @@ En çok kullanılan kelimeler ve uygun Türkçe karşılıkları buraya eklenebi
 |`12-2.md`  |[Berkay]             |  June      |              |            |      |       |
 |`12-3.md`  |                     |            |              |[Emir]      |      |       |
 |`13.md`    |                     |            |              |            |      |       |
-|`13-1.md`  |[Emir]               |June 17     |              |            |      |       |
-|`13-2.md`  |[Emir]               |June 18     |              |            |      |       |
-|`13-3.md`  |[Emir]               |June 18     |              |            |      |       |
+|`13-1.md`  |[Emir]               |            |              |            |      |       |
+|`13-2.md`  |[Emir]               |            |              |            |      |       |
+|`13-3.md`  |[Emir]               |            |              |            |      |       |
 |`14.md`    |                     |            |              |            |      |       |
-|`14-1.md`  |[Emir]               |June 20     |              |            |      |       |
-|`14-2.md`  |[Emir]               |June 20     |              |            |      |       |
+|`14-1.md`  |[Emir]               |            |              |            |      |       |
+|`14-2.md`  |[Emir]               |            |              |            |      |       |
 |`14-3.md`  |                     |            |              |            |      |       |
 
 <!--
