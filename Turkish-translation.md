@@ -18,8 +18,8 @@ En çok kullanılan kelimeler ve uygun Türkçe karşılıkları buraya eklenebi
 |`03-1.md`  | [Meva]              |June 12     |  June 12     |            |#345  |       |    
 |`03-2.md`  |                     |            |              |            |      |       |                    
 |`03-3.md`  |                     |            |              |            |      |       |       
-|`04.md`    |                     |            |              |            |      |       |
-|`04-1.md`  |                     |            |              |            |      |       |
+|`04.md`    | [Yavuz]             |June 15     |              |            |      |       |
+|`04-1.md`  | [Yavuz]             |June 15     |              |            |      |       |
 |`05.md`    |                     |            |              |            |      |       |
 |`05-1.md`  |                     |            |              |            |      |       |
 |`05-2.md`  |                     |            |              |            |      |       |
@@ -72,6 +72,7 @@ Translator links: use "[username]: link" format to keep the readability of the t
 [Selim]: https://github.com/i-am-mel-dev
 [Berkay]: https://github.com/berkaysilsupur
 [Meva]: https://github.com/mevah
+[Yavuz]: https://github.com/yavuzdrmzksr
 # Terminology conventions 
 
 ## Rules / Kurallar 
