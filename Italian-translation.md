@@ -38,11 +38,11 @@
 |`06-3.md`  | [Alessio]           | April      |              |            |      |       |
 |`07.md`    | [Michela]           | April      | May 13       |            | [#314](https://github.com/Atcold/pytorch-Deep-Learning/pull/314) |*reviewable*|
 |`07-1.md`  | [Michela]           | April      |              |            |      |       |
-|`07-2.md`  | [Marco]             | April      | May 05       |            | #289 |       |
-|`07-3.md`  | [Marco]             | April      | May 05       |            | #289 |       |
-|`08-1.md`  | [Marco]             |            | May 17       |            | #330 |       |
-|`08-2.md`  | [Marco]             |            | May 17       |            | #330 |       |
-|`08-3.md`  | [Marco]             |            | May 17       |            | #330 |       |
+|`07-2.md`  | [Marco]             | April      | May 05       |            | #289 |*reviewable*|
+|`07-3.md`  | [Marco]             | April      | May 05       |            | #289 |*reviewable*|
+|`08-1.md`  | [Marco]             |            | May 17       |            | #330 |*reviewable*|
+|`08-2.md`  | [Marco]             |            | May 17       |            | #330 |*reviewable*|
+|`08-3.md`  | [Marco]             |            | May 17       |            | #330 |*reviewable*|
 |`09.md`    | [Marco]             | May 24     | June 12      |            | #347 |       |
 |`09-1.md`  | [Marco]             | May 24     | June 12      |            | #347 |       |
 |`09-2.md`  |                     |            |              |            |      |       |
