@@ -74,7 +74,7 @@ Translator links: use "[username]: link" format to keep the readability of the t
 [Yavuz]: https://github.com/yavuzdrmzksr
 [Yeşim]: https://github.com/yesimcemek
 [Murat]: https://github.com/mekici
-[Melike]: (https://github.com/melikenurm)
+[Melike]: https://github.com/melikenurm
 # Terminology conventions 
 
 ## Rules / Kurallar 
