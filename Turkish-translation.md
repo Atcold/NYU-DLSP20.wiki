@@ -20,12 +20,10 @@ En çok kullanılan kelimeler ve uygun Türkçe karşılıkları buraya eklenebi
 |`03-3.md`  | [Yeşim]             |June 13     |              |            |      |       |       
 |`04.md`    | [Yavuz]             |June 15     |              |            |      |       |
 |`04-1.md`  | [Yavuz]             |June 15     |              |            |      |       |
-|`05.md`    |                     |            |              |            |      |       |
-|`05-1.md`  |                     |            |              |            |      |       |
-|`05-2.md`  |                     |            |              |            |      |       |
-|`05-3.md`  |                     |            |              |            |      |       |
-|`06.md`    | [Bera]              |            |              |            |      |       |
-|`06-1.md`  |                     |            |              |            |      |       |
+|`05.md`    | [Melike]            |June 15     |              |            |      |       |
+|`05-1.md`  | [Melike]            |June 15     |              |            |      |       |
+|`05-2.md`  | [Melike]            |June 16     |              |            |      |       |
+|`05-3.md`  | [Melike]            |June 16     |              |            |      |       |
 |`06-2.md`  | [İrem]              |            |              |            |      |       |
 |`06-3.md`  | [İrem]              |            |              |            |      |       |
 |`07.md`    |                     |            |              |            |      |       |
