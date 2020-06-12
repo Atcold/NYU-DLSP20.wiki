@@ -4,16 +4,16 @@ En çok kullanılan kelimeler ve uygun Türkçe karşılıkları buraya eklenebi
 
 | File name | Translate           | Start Date | Publish Date | Reviewers  | PR   | Notes |
 |:----------|:-----------         |:-----------|:-----------  |:-------    |:---- |:----- |
-|`README.md`| [Bera]              |June        |              | [Selim]    |      |       |
-|`index.md` | [Murat]             |June        |              | [Selim]    |      |       |    
-|`01.md`    | [Murat]             |June        |              | [Selim]    |      |       |
-|`01-1.md`  | [yigit]             |June        |              | [Selim]    |      |       |
+|`README.md`| [Bera]              |June        |              | [M.Selim]  |      |       |
+|`index.md` | [Murat]             |June        |              | [M.Selim]  |      |       |    
+|`01.md`    | [Murat]             |June        |              | [M.Selim]  |      |       |
+|`01-1.md`  | [yigit]             |June        |              | [M.Selim]  |      |       |
 |`01-2.md`  | [Selim]             |June 13     |              | [yigit]    |      |       |
 |`01-3.md`  | [Selim]             |June 13     |              | [yigit]    |      |       |
-|`02.md`    | [Alperen]           |June        |              | [Selim]    |      |       |
-|`02-1.md`  | [Alperen]           |June        |              | [Selim]    |      |       |             
-|`02-2.md`  | [Selim]             |June 13     |              | [Alperen]  |      |       |
-|`02-3.md`  | [Selim]             |June 14     |              | [Alperen]  |      |       |
+|`02.md`    | [Alperen]           |June        |              | [M.Selim]  |      |       |
+|`02-1.md`  | [Alperen]           |June        |              | [M.Selim]  |      |       |             
+|`02-2.md`  | [M.Selim]           |June 13     |              | [Alperen]  |      |       |
+|`02-3.md`  | [M.Selim]           |June 14     |              | [Alperen]  |      |       |
 |`03.md`    | [Meva]              |June 12     |  June 12     |            |#345  |       |
 |`03-1.md`  | [Meva]              |June 12     |  June 12     |            |#345  |       |    
 |`03-2.md`  | [Yeşim]             |June 12     |              |            |      |       |                    
@@ -35,7 +35,7 @@ En çok kullanılan kelimeler ve uygun Türkçe karşılıkları buraya eklenebi
 |`08-1.md`  |                     |            |              |            |      |       |
 |`08-2.md`  |                     |            |              |            |      |       |
 |`08-3.md`  | [Cihan]             |June        |              |[Emir]      |      |       |
-|`09.md`    | [Selim]             |            |              |            |      |       |
+|`09.md`    | [M.Selim]           |            |              |            |      |       |
 |`09-1.md`  | [Bera]              |June 12     |              |            |      |       |
 |`09-2.md`  |                     |            |              |            |      |       |
 |`09-3.md`  |                     |            |              |            |      |       |
@@ -69,7 +69,7 @@ Translator links: use "[username]: link" format to keep the readability of the t
 [Cihan]: https://github.com/cihanongun
 [İrem]: https://github.com/indem
 [Emir]: https://github.com/emirceyani
-[Selim]: https://github.com/i-am-mel-dev
+[M.Selim]: https://github.com/i-am-mel-dev
 [Berkay]: https://github.com/berkaysilsupur
 [Meva]: https://github.com/mevah
 [Yavuz]: https://github.com/yavuzdrmzksr
