@@ -29,7 +29,7 @@ En çok kullanılan kelimeler ve uygun Türkçe karşılıkları buraya eklenebi
 |`06-2.md`  | [İrem]              |            |              |            |      |       |
 |`06-3.md`  | [İrem]              |            |              |            |      |       |
 |`07.md`    |                     |            |              |            |      |       |
-|`07-1.md`  |                     |            |              |            |      |       |
+|`07-1.md`  | [Berkay]            | June       |              |            |      |       |
 |`07-2.md`  |                     |            |              |            |      |       |
 |`07-3.md`  |                     |            |              |            |      |       |
 |`08.md`    |[Emir]               |June 16     |              |            |      |       |
