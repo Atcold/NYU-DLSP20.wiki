@@ -73,6 +73,7 @@ Translator links: use "[username]: link" format to keep the readability of the t
 [Berkay]: https://github.com/berkaysilsupur
 [Meva]: https://github.com/mevah
 [Yavuz]: https://github.com/yavuzdrmzksr
+[Yeşim]: https://github.com/yesimcemek
 # Terminology conventions 
 
 ## Rules / Kurallar 
