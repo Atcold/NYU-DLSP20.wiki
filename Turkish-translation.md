@@ -106,14 +106,14 @@ bias | yanlılık/taraflılık
 channel | kanal
 chain rule | zincir kuralı
 computer vision | bilgisayarlı görme/görü 
-contrast normalization | 
+contrast normalization | zıtlık normalizasyonu
 convolution | evrişim/konvolusyon
 cosine similarity | kosinüs benzerliği
 cost function | maliyet fonksiyonu
 cross-correlation | çapraz ilinti
 cybernetic | sibernetik
 deep-learning | derin öğrenme
-detection | 
+detection | tanılama
 dropout | 
 embedding | 
 energy-based |
