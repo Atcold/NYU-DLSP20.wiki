@@ -189,7 +189,7 @@ actor critic | Actor Critic
 CNN | Convolutional Neural Network 
 RNN | Recurrent Neural Network
 LSTM | Long-Short Term Memory
-GRU | Gated Recurrent Units
+GRU | Gated Recurrent Unit
 VAE | Variational Autoencoder
 GAN | Generative adversarial networks 
 GCN | Graph Convolutional Network
