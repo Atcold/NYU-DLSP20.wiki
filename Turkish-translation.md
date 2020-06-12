@@ -96,34 +96,34 @@ Term| Translation
 --- | ---
 activation | aktivasyon
 activation function | aktivasyon fonksiyonu
-affine transformation | 
+affine transformation | afin transformasyon
 (artificial) neural network | yapay sinir ağı
 attention | dikkat
-annealing | tavlayıcı?
+annealing | tavlama
 autoencoder |otokodlayıcı
 autonomous vehicles | otonom araç
 backpropagation |geri yayılım
 batch |toptan/topluca
 batch normalization |toptan normalizasyon
-bias | yanlılık/taraflılık
+bias | yanlılık
 channel | kanal
 chain rule | zincir kuralı
 computer vision | bilgisayarlı görme/görü 
-contrast normalization | zıtlık normalizasyonu
+contrast normalization | kontrast normalizasyonu
 convolution | evrişim/konvolusyon
 cosine similarity | kosinüs benzerliği
 cost function | maliyet fonksiyonu
-cross-correlation | çapraz ilinti
+cross-correlation | çapraz korelasyon
 cybernetic | sibernetik
 deep-learning | derin öğrenme
-detection | tanılama
-dropout | 
-embedding | 
-energy-based |
-ensemble | 
+detection | tanıma
+dropout | dropout
+embedding | gömü
+energy-based | enerji temelli
+ensemble | topluluk
 explicit | 
 factor graph |
-fully connected layer |
+fully connected layer | 
 gradient descent | 
 graph convolutional network | 
 hierarchical representation | 
@@ -134,32 +134,32 @@ image segmentation |
 implicit | 
 inference | 
 Jacobian matrix | 
-kernel (of a matrix) | 
-kernel (of a convolution) | 
+kernel (of a matrix) | çekirdek
+kernel (of a convolution) | kernel/çekirdek
 lane tracking |
 logistic regression | 
 loss function | 
-machine learning | 
+machine learning | makina öğrenmesi
 manifold | 
 marginal|
 Nash equilibrium |
 natural language understanding | 
 natural language processing | doğal dil işleme
-nearest neighbor | 
+nearest neighbor | en yakın komşu
 non-maximum suppression | 
 object detection | 
-one-hot | 
+one-hot | one-hot
 overfitting | 
-padding | 
+padding | dolgulama
 pattern recognition | 
-pooling | 
+pooling | örnekleme
 reflection |
-recognition | 
+recognition | tanıma
 regularization | düzenlileştirme
 rotation | 
 scaling | 
 self-supervised learning | özdenetimli öğrenme
-scalar | 
+scalar | skaler
 self-attention |
 semantic segmentation | 
 shearing | 
@@ -168,10 +168,10 @@ speech recognition |
 stochastic gradient descent | 
 structured prediction |
 supervised learning | denetimli öğrenme
-template matching |
-tensor | 
-translation | 
-transformer |
+template matching | şablon eşleştirme
+tensor | tansör
+translation | öteleme
+transformer | dönüştürücü
 trajectory |
 unsupervised learning | denetimsiz öğrenme
 upsampling | 
