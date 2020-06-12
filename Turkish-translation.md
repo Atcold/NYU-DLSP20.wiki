@@ -35,7 +35,7 @@ En çok kullanılan kelimeler ve uygun Türkçe karşılıkları buraya eklenebi
 |`08-1.md`  |                     |            |              |            |      |       |
 |`08-2.md`  |                     |            |              |            |      |       |
 |`08-3.md`  | [Cihan]             |June        |              |[Emir]      |      |       |
-|`09.md`    |                     |            |              |            |      |       |
+|`09.md`    | [Selim]             |            |              |            |      |       |
 |`09-1.md`  |                     |            |              |            |      |       |
 |`09-2.md`  |                     |            |              |            |      |       |
 |`09-3.md`  |                     |            |              |            |      |       |
