@@ -174,9 +174,9 @@ transformer |
 trajectory |
 unsupervised learning | denetimsiz öğrenme
 upsampling | 
-variational infenrece | 
-visual cortex | 
-weight | 
+variational inference | 
+visual cortex | görme korteksi 
+weight | ağırlık
 weighted sum | 
 cross-entropy loss | 
 
