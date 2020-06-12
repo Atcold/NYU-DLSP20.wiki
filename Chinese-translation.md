@@ -40,7 +40,7 @@
 |`08-3.md`  |
 |`09.md`    |[Teresa Huang]
 |`09-1.md`  |[Teresa Huang]
-|`09-2.md`  |
+|`09-2.md`  |[Zeping Zhan]
 |`09-3.md`  |
 
 <!--
@@ -61,6 +61,7 @@ Translator links: use "[username]: link" format to keep the readability of the t
 [Siqi Wang]:https://github.com/rachael-wang
 [Teresa Huang]: https://github.com/nhuang37
 [Elizabeth Zhao]: https://github.com/lizruonan
+[Zeping Zhan]: https://github.com/zepingz
 
 # Terminology conventions
 
