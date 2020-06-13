@@ -43,9 +43,9 @@ En çok kullanılan kelimeler ve uygun Türkçe karşılıkları buraya eklenebi
 |`10-2.md`  |[Yunusemre]          |June 13     |              |            |      |       |
 |`10-3.md`  |[Yunusemre]          |June 13     |              |            |      |       |
 |`11.md`    |                     |            |              |            |      |       |
-|`11-1.md`  |                     |            |              |            |      |       |
-|`11-2.md`  |                     |            |              |            |      |       |
-|`11-3.md`  |                     |            |              |            |      |       |
+|`11-1.md`  |[Ahmet](https://github.com/aeytkn-tr)                     |            |              |            |      |       |
+|`11-2.md`  |     [Ahmet](https://github.com/aeytkn-tr)                |            |              |            |      |       |
+|`11-3.md`  |  [Ahmet](https://github.com/aeytkn-tr)                   |            |              |            |      |       |
 |`12.md`    |                     |            |              |            |      |       |
 |`12-1.md`  |[Berkay]             |  June      |              |            |      |       |
 |`12-2.md`  |[Berkay]             |  June      |              |            |      |       |
