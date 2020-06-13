@@ -38,10 +38,10 @@ En çok kullanılan kelimeler ve uygun Türkçe karşılıkları buraya eklenebi
 |`09-1.md`  | [Bera]              |June 12     |              |            |      |       |
 |`09-2.md`  |[Emir]               |June 18     |              |            |      |       |
 |`09-3.md`  |[Emir]               |June 18     |              |            |      |       |
-|`10.md`    |                     |            |              |            |      |       |
-|`10-1.md`  |                     |            |              |            |      |       |
-|`10-2.md`  |                     |            |              |            |      |       |
-|`10-3.md`  |                     |            |              |            |      |       |
+|`10.md`    |[Yunusemre]          |June 13     |              |            |      |       |
+|`10-1.md`  |[Yunusemre]          |June 13     |              |            |      |       |
+|`10-2.md`  |[Yunusemre]          |June 13     |              |            |      |       |
+|`10-3.md`  |[Yunusemre]          |June 13     |              |            |      |       |
 |`11.md`    |                     |            |              |            |      |       |
 |`11-1.md`  |                     |            |              |            |      |       |
 |`11-2.md`  |                     |            |              |            |      |       |
@@ -75,6 +75,7 @@ Translator links: use "[username]: link" format to keep the readability of the t
 [Yeşim]: https://github.com/yesimcemek
 [Murat]: https://github.com/mekici
 [Melike]: https://github.com/melikenurm
+[Yunusemre]: https://github.com/EmreOzkose
 # Terminology conventions 
 
 ## Rules / Kurallar 
