@@ -29,7 +29,7 @@
 |`06.md`    |[jiqihumanR]         |2020-04-17| ||
 |`06-1.md`  |[jiqihumanR]        |2020-04-17|  ||
 |`06-2.md`  |          |||
-|`06-3.md`  |[Elizabeth Zhao]     |2020-6-11||
+|`06-3.md`  |[Elizabeth Zhao]     |2020-06-11||
 |`07.md`    |[Siqi Wang]          |            |||
 |`07-1.md`  |[jiqihumanR]         |2020-04-17|  ||
 |`07-2.md`  |[lejinghu]|2020-06-12||
@@ -41,7 +41,7 @@
 |`09.md`    |[Teresa Huang]
 |`09-1.md`  |[Teresa Huang]
 |`09-2.md`  |[Zeping Zhan]
-|`09-3.md`  |
+|`09-3.md`  |[Elizabeth Zhao]
 
 <!--
 Translator links: use "[username]: link" format to keep the readability of the table above.
