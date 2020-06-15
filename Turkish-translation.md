@@ -18,8 +18,8 @@ En çok kullanılan kelimeler ve uygun Türkçe karşılıkları buraya eklenebi
 |`03-1.md`  | [Meva]              |June 12     |  June 12     | [Emir]     |#345  |       |    
 |`03-2.md`  | [Yeşim]             |June 12     |              |            |      |       |                    
 |`03-3.md`  | [Yeşim]             |June 13     |              |            |      |       |       
-|`04.md`    | [Yavuz]             |June 15     |              |            |      |       |
-|`04-1.md`  | [Yavuz]             |June 15     |              |            |      |       |
+|`04.md`    | [Yavuz]             |June 15     |  June 16     |            |#355  |       |
+|`04-1.md`  | [Yavuz]             |June 15     |  June 16     |            |#355  |       |
 |`05.md`    | [Melike]            |June 15     |              |            |      |       |
 |`05-1.md`  | [Melike]            |June 15     |              |            |      |       |
 |`05-2.md`  | [Melike]            |June 16     |              |            |      |       |
