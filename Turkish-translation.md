@@ -33,7 +33,7 @@ En çok kullanılan kelimeler ve uygun Türkçe karşılıkları buraya eklenebi
 |`08.md`    |[Emir]               |June 16     |              |            |      |       |
 |`08-1.md`  |[Emir]               |June 17     |              |            |      |       |
 |`08-2.md`  |[Emir]               |June 17     |              |            |      |       |
-|`08-3.md`  | [Cihan]             |June        |              |[Emir]      |      |       |
+|`08-3.md`  | [Cihan]             |June 15     | June 16      |[Emir]      |      |       |
 |`09.md`    | [M.Selim]           |            |              |            |      |       |
 |`09-1.md`  | [Bera]              |June 12     |              |            |      |       |
 |`09-2.md`  |[Emir]               |June 18     |              |            |      |       |
@@ -138,6 +138,7 @@ Jacobian matrix |
 kernel (of a matrix) | çekirdek
 kernel (of a convolution) | kernel/çekirdek
 lane tracking |
+latent | saklı
 logistic regression | 
 loss function | 
 machine learning | makine öğrenmesi
