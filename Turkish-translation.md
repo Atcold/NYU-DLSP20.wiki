@@ -168,7 +168,7 @@ semantic segmentation |
 shearing | 
 sparse | seyrek
 speech recognition | 
-stochastic gradient descent | 
+stochastic gradient ascent/descent | stokastik gradyan çıkışı/inişi
 structured prediction |
 supervised learning | denetimli öğrenme
 template matching | şablon eşleştirme
