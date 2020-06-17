@@ -111,6 +111,7 @@ channel | kanal
 chain rule | zincir kuralı
 computer vision | bilgisayarlı görme/görü 
 contrast normalization | kontrast normalizasyonu
+contrastive learning | karşıtsal öğrenme
 convolution | evrişim/konvolusyon
 cosine similarity | kosinüs benzerliği
 cost function | maliyet fonksiyonu
