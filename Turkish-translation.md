@@ -7,7 +7,7 @@ En çok kullanılan kelimeler ve uygun Türkçe karşılıkları buraya eklenebi
 |`README.md`| [Bera]              |June 11     |  June 12     | [M.Selim]  | #344 |       |
 |`index.md` | [Murat]             |June 12     |  June 13     | [M.Selim]  | #348 |       |    
 |`01.md`    | [Murat]             |June 12     |  June 13     | [M.Selim]  | #348 |       |
-|`01-1.md`  | [yigit]             |June 12     |              | [M.Selim]  |      |       |
+|`01-1.md`  | [yigit]             |June 12     |              | [M.Selim]  | #364 |       |
 |`01-2.md`  | [M.Selim]           |June 13     |              | [yigit]    |      |       |
 |`01-3.md`  | [M.Selim]           |June 13     |              | [yigit]    |      |       |
 |`02.md`    | [Alperen]           |June        |              | [M.Selim]  |      |       |
