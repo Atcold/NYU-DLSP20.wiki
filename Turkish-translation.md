@@ -24,39 +24,41 @@ En çok kullanılan kelimeler ve uygun Türkçe karşılıkları buraya eklenebi
 |`05-1.md`  | [Melike]            |June 15     |              |            |      |       |
 |`05-2.md`  | [Melike]            |June 16     |              |            |      |       |
 |`05-3.md`  | [Melike]            |June 16     |              |            |      |       |
-|`06-2.md`  | [İrem]              |            |              |            |      |       |
+|`06.md`    |                     |            |              |            |      |       |
+|`06-1.md`  |                     |            |              |            |      |       |
+|`06-2.md`  | [İrem]              |June 17     |June 17       |            |      |       |
 |`06-3.md`  | [İrem]              |            |              |            |      |       |
 |`07.md`    |                     |            |              |            |      |       |
 |`07-1.md`  | [Berkay]            |June 18     |              |            |      |       |
 |`07-2.md`  |                     |            |              |            |      |       |
 |`07-3.md`  |                     |            |              |            |      |       |
-|`08.md`    |[Emir]               |June 16     |              |[yigit]     |#363  |       |
-|`08-1.md`  |[Emir]               |June 17     |              |            |      |       |
-|`08-2.md`  |[Emir]               |June 17     |              |            |      |       |
+|`08.md`    | [Emir]              |June 16     |              |[yigit]     |#363  |       |
+|`08-1.md`  | [Emir]              |June 17     |              |            |      |       |
+|`08-2.md`  | [Emir]              |June 17     |              |            |      |       |
 |`08-3.md`  | [Cihan]             |June 15     | June 16      |[Emir]      |      |       |
 |`09.md`    | [M.Selim]           |            |              |            |      |       |
 |`09-1.md`  | [Bera]              |June 12     |              |            |      |       |
-|`09-2.md`  |[Emir]               |June 18     |              |            |      |       |
-|`09-3.md`  |[Emir]               |June 18     |              |            |      |       |
-|`10.md`    |[Yunusemre]          |June 13     |              |            |      |       |
-|`10-1.md`  |[Yunusemre]          |June 13     |              |            |      |       |
-|`10-2.md`  |[Yunusemre]          |June 13     |              |            |      |       |
-|`10-3.md`  |[Yunusemre]          |June 13     |              |            |      |       |
+|`09-2.md`  | [Emir]              |June 18     |              |            |      |       |
+|`09-3.md`  | [Emir]              |June 18     |              |            |      |       |
+|`10.md`    | [Yunusemre]         |June 13     |              |            |      |       |
+|`10-1.md`  | [Yunusemre]         |June 13     |              |            |      |       |
+|`10-2.md`  | [Yunusemre]         |June 13     |              |            |      |       |
+|`10-3.md`  | [Yunusemre]         |June 13     |              |            |      |       |
 |`11.md`    |                     |            |              |            |      |       |
-|`11-1.md`  |[Ahmet](https://github.com/aeytkn-tr)                     |            |              |            |      |       |
-|`11-2.md`  |     [Ahmet](https://github.com/aeytkn-tr)                |            |              |            |      |       |
-|`11-3.md`  |  [Ahmet](https://github.com/aeytkn-tr)                   |            |              |            |      |       |
+|`11-1.md`  | [Ahmet]             |            |              |            |      |       |
+|`11-2.md`  | [Ahmet]             |            |              |            |      |       |
+|`11-3.md`  | [Ahmet]             |            |              |            |      |       |
 |`12.md`    |                     |            |              |            |      |       |
-|`12-1.md`  |[Berkay]             |  June      |              |            |      |       |
-|`12-2.md`  |[Berkay]             |  June      |              |            |      |       |
+|`12-1.md`  | [Berkay]            |  June      |              |            |      |       |
+|`12-2.md`  | [Berkay]            |  June      |              |            |      |       |
 |`12-3.md`  |                     |            |              |[Emir]      |      |       |
 |`13.md`    |                     |            |              |            |      |       |
-|`13-1.md`  |[Emir]               |            |              |            |      |       |
-|`13-2.md`  |[Emir]               |            |              |            |      |       |
-|`13-3.md`  |[Emir]               |            |              |            |      |       |
+|`13-1.md`  | [Emir]              |            |              |            |      |       |
+|`13-2.md`  | [Emir]              |            |              |            |      |       |
+|`13-3.md`  | [Emir]              |            |              |            |      |       |
 |`14.md`    |                     |            |              |            |      |       |
-|`14-1.md`  |[Emir]               |            |              |            |      |       |
-|`14-2.md`  |[Emir]               |            |              |            |      |       |
+|`14-1.md`  | [Emir]              |            |              |            |      |       |
+|`14-2.md`  | [Emir]              |            |              |            |      |       |
 |`14-3.md`  |                     |            |              |            |      |       |
 
 <!--
@@ -76,6 +78,7 @@ Translator links: use "[username]: link" format to keep the readability of the t
 [Murat]: https://github.com/mekici
 [Melike]: https://github.com/melikenurm
 [Yunusemre]: https://github.com/EmreOzkose
+[Ahmet]: https://github.com/aeytkn-tr 
 # Terminology conventions 
 
 ## Rules / Kurallar 
