@@ -32,7 +32,7 @@ En çok kullanılan kelimeler ve uygun Türkçe karşılıkları buraya eklenebi
 |`07-1.md`  | [Berkay]            |June 18     |              |            |      |       |
 |`07-2.md`  |                     |            |              |            |      |       |
 |`07-3.md`  |                     |            |              |            |      |       |
-|`08.md`    | [Emir]              |June 16     |              |[yigit]     |#363  |       |
+|`08.md`    | [Emir]              |June 16     |              |[yigit]     |#363  |reviewed       |
 |`08-1.md`  | [Emir]              |June 17     |              |[yigit]     |#367  |       |
 |`08-2.md`  | [Emir]              |June 17     |              |[yigit]     |#368  |       |
 |`08-3.md`  | [Cihan]             |June 15     | June 16      |[Emir]      |      |       |
