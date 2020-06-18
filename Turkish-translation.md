@@ -33,13 +33,13 @@ En çok kullanılan kelimeler ve uygun Türkçe karşılıkları buraya eklenebi
 |`07-2.md`  |                     |            |              |            |      |       |
 |`07-3.md`  |                     |            |              |            |      |       |
 |`08.md`    | [Emir]              |June 16     |              |[yigit]     |#363  |       |
-|`08-1.md`  | [Emir]              |June 17     |              |            |#367  |       |
-|`08-2.md`  | [Emir]              |June 17     |              |            |#368  |       |
+|`08-1.md`  | [Emir]              |June 17     |              |[yigit]     |#367  |       |
+|`08-2.md`  | [Emir]              |June 17     |              |[yigit]     |#368  |       |
 |`08-3.md`  | [Cihan]             |June 15     | June 16      |[Emir]      |      |       |
 |`09.md`    | [M.Selim]           |            |              |            |      |       |
 |`09-1.md`  | [Bera]              |June 12     |              |            |      |       |
 |`09-2.md`  | [Emir]              |June 18     |              |            |      |       |
-|`09-3.md`  | [Emir]              |June 18     |              |            |#369  |       |
+|`09-3.md`  | [Emir]              |June 18     |              |[yigit]     |#369  |       |
 |`10.md`    | [Yunusemre]         |June 13     |              |            |      |       |
 |`10-1.md`  | [Yunusemre]         |June 13     |              |            |      |       |
 |`10-2.md`  | [Yunusemre]         |June 13     |              |            |      |       |
