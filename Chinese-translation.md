@@ -29,7 +29,7 @@
 |`06.md`    |[jiqihumanR]         |2020-04-17| ||
 |`06-1.md`  |[jiqihumanR]        |2020-04-17|  ||
 |`06-2.md`  |          |||
-|`06-3.md`  |[Elizabeth Zhao]     |2020-06-11|2020-06-18|
+|`06-3.md`  |[Elizabeth Zhao]     |2020-06-11|2020-06-18| |
 |`07.md`    |[Siqi Wang]          |            |||
 |`07-1.md`  |[jiqihumanR]         |2020-04-17|  ||
 |`07-2.md`  |[lejinghu]|2020-06-12||
@@ -37,7 +37,7 @@
 |`08.md`    |
 |`08-1.md`  |
 |`08-2.md`  |
-|`08-3.md`  |
+|`08-3.md`  |[Elizabeth Zhao]  | 2020-06-20 | | |
 |`09.md`    |[Teresa Huang]
 |`09-1.md`  |[Teresa Huang]
 |`09-2.md`  |[Zeping Zhan]
@@ -78,8 +78,6 @@ autonomous vehicles | 自动驾驶（技术）
 backpropagation | 反向传播（算法）
 batch normalization | 批量归一化
 bias | 偏置
-digital electronics | 数字电路
-distortion | 畸变
 chain rule | 链式法则
 combinational logic | 组合电路
 contrast normalization | 对比度归一化
@@ -87,6 +85,8 @@ convolution | 卷积
 cost function | 代价函数
 cybernetic | 控制论
 deep-learning | 深度学习
+digital electronics | 数字电路
+distortion | 畸变
 embedding | 嵌入
 ensemble | 集成
 explicit | 显性的
