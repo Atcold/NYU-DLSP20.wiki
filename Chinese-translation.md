@@ -29,7 +29,7 @@
 |`06.md`    |[jiqihumanR]         |2020-04-17| ||
 |`06-1.md`  |[jiqihumanR]        |2020-04-17|  ||
 |`06-2.md`  |          |||
-|`06-3.md`  |[Elizabeth Zhao]     |2020-06-11||
+|`06-3.md`  |[Elizabeth Zhao]     |2020-06-11|2020-06-18|
 |`07.md`    |[Siqi Wang]          |            |||
 |`07-1.md`  |[jiqihumanR]         |2020-04-17|  ||
 |`07-2.md`  |[lejinghu]|2020-06-12||
