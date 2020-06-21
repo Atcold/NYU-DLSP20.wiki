@@ -91,7 +91,7 @@ digital electronics | 数字电路
 distortion | 畸变
 embedding | 嵌入
 ensemble | 集成
-epoch ｜ 周期
+epoch | 周期
 explicit | 显性的
 fully connected layer | 全连接层
 flip-flop | 触发器
