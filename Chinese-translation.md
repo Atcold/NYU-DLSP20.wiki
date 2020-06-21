@@ -41,7 +41,7 @@
 |`09.md`    |[Teresa Huang]
 |`09-1.md`  |[Teresa Huang]
 |`09-2.md`  |[Zeping Zhan]
-|`09-3.md`  |[Elizabeth Zhao]
+|`09-3.md`  |
 
 <!--
 Translator links: use "[username]: link" format to keep the readability of the table above.
@@ -76,7 +76,9 @@ affine transformation | 仿射变换
 (artificial) neural network | （人工）神经网络
 autonomous vehicles | 自动驾驶（技术）
 backpropagation | 反向传播（算法）
+batch | 批次
 batch normalization | 批量归一化
+batch size | 批次大小
 bias | 偏置
 chain rule | 链式法则
 combinational logic | 组合电路
@@ -89,6 +91,7 @@ digital electronics | 数字电路
 distortion | 畸变
 embedding | 嵌入
 ensemble | 集成
+epoch ｜ 周期
 explicit | 显性的
 fully connected layer | 全连接层
 flip-flop | 触发器
@@ -100,12 +103,14 @@ implicit | 隐性的
 inference | 推断
 Jacobian matrix | 雅可比矩阵
 lane tracking | 车道跟踪
+latent variable | 隐变量
 learning rate | 学习率
 logistic regression | 逻辑回归
 loss function | 损失函数
 Nash equilibrium | 纳什均衡
 nearest neighbor | 近邻算法
 object detection | 目标检测
+penalty term | 惩罚因子
 pattern recognition | 模式识别
 pooling | 池化(下采样）
 reflection | 反射
@@ -117,6 +122,7 @@ self-supervised learning | 自监督学习
 semantic segmentation | 语义分割
 sequential data | 序列数据
 sequential logic | 时序逻辑电路
+sequential model ｜ 序列模型
 shearing | 错切
 stochastic gradient descent | 随机梯度下降法
 supervised learning|监督学习
@@ -151,4 +157,5 @@ Jupyter Notebook | An open-source live document
 one-hot | one-hot
 PyTorch | PyTorch
 ReLU | Rectified linear unit 修正线性单元
+VAE | Variational Auto-Encoder 变分自编码器
 Vanilla NN | Vanilla Neural Network ("vanilla" means "plain")
