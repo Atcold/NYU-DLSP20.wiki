@@ -88,6 +88,7 @@ cost function | 代价函数
 cybernetic | 控制论
 deep-learning | 深度学习
 digital electronics | 数字电路
+discriminative model | 判别模型
 distortion | 畸变
 embedding | 嵌入
 ensemble | 集成
@@ -95,6 +96,7 @@ epoch | 周期
 explicit | 显性的
 fully connected layer | 全连接层
 flip-flop | 触发器
+generative model | 生成模型 
 gradient descent| 梯度下降（算法）
 hierarchical representation | 层次结构
 image classification | 图像分类
