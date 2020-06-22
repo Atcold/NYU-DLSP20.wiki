@@ -28,7 +28,7 @@ En çok kullanılan kelimeler ve uygun Türkçe karşılıkları buraya eklenebi
 |`06-1.md`  | [İrem]              |            |              |            |      |       |
 |`06-2.md`  | [İrem]              |June 17     |June 17       |            |#365  |merged |
 |`06-3.md`  | [İrem]              |            |              |            |      |       |
-|`07.md`    |                     |            |              |            |      |       |
+|`07.md`    | [Murat]             |            |              |            |      |       |
 |`07-1.md`  | [Berkay]            |June 18     |              |            |      |       |
 |`07-2.md`  | [Yavuz]             |June 23     |              |            |      |       |
 |`07-3.md`  |                     |            |              |            |      |       |
@@ -44,19 +44,19 @@ En çok kullanılan kelimeler ve uygun Türkçe karşılıkları buraya eklenebi
 |`10-1.md`  | [Yunusemre]         |June 13     |              |            |      |       |
 |`10-2.md`  | [Yunusemre]         |June 13     |              |            |      |       |
 |`10-3.md`  | [Yunusemre]         |June 13     |              |            |      |       |
-|`11.md`    |                     |            |              |            |      |       |
+|`11.md`    | [Murat]             |            |              |            |      |       |
 |`11-1.md`  | [Ahmet]             |            |              |            |      |       |
 |`11-2.md`  | [Ahmet]             |            |              |            |      |       |
 |`11-3.md`  | [Ahmet]             |            |              |            |      |       |
-|`12.md`    |                     |            |              |            |      |       |
+|`12.md`    | [Murat]             |            |              |            |      |       |
 |`12-1.md`  | [Berkay]            |  June      |              |            |      |       |
 |`12-2.md`  | [Berkay]            |  June      |              |            |      |       |
 |`12-3.md`  |                     |            |              |[Emir]      |      |       |
-|`13.md`    |                     |            |              |            |      |       |
+|`13.md`    | [Murat]             |            |              |            |      |       |
 |`13-1.md`  | [Emir]              |            |              |            |      |       |
 |`13-2.md`  | [Emir]              |            |              |            |      |       |
 |`13-3.md`  | [Emir]              |            |              |            |      |       |
-|`14.md`    |                     |            |              |            |      |       |
+|`14.md`    | [Murat]             |            |              |            |      |       |
 |`14-1.md`  | [Emir]              |            |              |            |      |       |
 |`14-2.md`  | [Emir]              |            |              |            |      |       |
 |`14-3.md`  |                     |            |              |            |      |       |
