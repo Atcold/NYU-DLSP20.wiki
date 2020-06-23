@@ -37,11 +37,14 @@
 |`08.md`    |
 |`08-1.md`  |
 |`08-2.md`  |
-|`08-3.md`  |[Elizabeth Zhao]  | 2020-06-20 | | |
+|`08-3.md`  |[Elizabeth Zhao]  | 2020-06-20 | 2020-06-23 | |
 |`09.md`    |[Teresa Huang]
 |`09-1.md`  |[Teresa Huang]
 |`09-2.md`  |[Zeping Zhan]
 |`09-3.md`  |
+|`10-1.md`  |
+|`10-2.md`  |
+|`10-3.md`  | [Elizabeth Zhao] | 2020-06-25 | |
 
 <!--
 Translator links: use "[username]: link" format to keep the readability of the table above.
