@@ -49,8 +49,8 @@ En çok kullanılan kelimeler ve uygun Türkçe karşılıkları buraya eklenebi
 |`11-2.md`  | [Ahmet]             |            |              |            |      |       |
 |`11-3.md`  | [Ahmet]             |            |              |            |      |       |
 |`12.md`    | [Murat]             |            |              |            |      |       |
-|`12-1.md`  | [Berkay]            |  June      |              |            |      |       |
-|`12-2.md`  | [Berkay]            |  June      |              |            |      |       |
+|`12-1.md`  |                     |  June      |              |            |      |       |
+|`12-2.md`  |                     |  June      |              |            |      |       |
 |`12-3.md`  |                     |            |              |[Emir]      |      |       |
 |`13.md`    | [Murat]             |            |              |            |      |       |
 |`13-1.md`  | [Emir]              |            |              |            |      |       |
