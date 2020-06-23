@@ -24,8 +24,8 @@ En çok kullanılan kelimeler ve uygun Türkçe karşılıkları buraya eklenebi
 |`05-1.md`  | [Melike]            |June 15     |              |            |      |       |
 |`05-2.md`  | [Melike]            |June 16     |              |            |      |       |
 |`05-3.md`  | [Melike]            |June 16     |              |            |      |       |
-|`06.md`    | [İrem]              |            |              |            |      |       |
-|`06-1.md`  | [İrem]              |            |              |            |      |       |
+|`06.md`    | [İrem]              |June 23     |June 23       |            |#381  |       |
+|`06-1.md`  | [İrem]              |June 23     |June 23       |            |#381  |       |
 |`06-2.md`  | [İrem]              |June 17     |June 17       |            |#365  |merged |
 |`06-3.md`  | [İrem]              |            |              |            |      |       |
 |`07.md`    | [Murat]             |            |              |            |      |       |
