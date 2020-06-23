@@ -39,7 +39,7 @@ En çok kullanılan kelimeler ve uygun Türkçe karşılıkları buraya eklenebi
 |`09.md`    | [M.Selim]           |            |              |            |      |       |
 |`09-1.md`  | [Bera]              |June 12     |              |            |      |       |
 |`09-2.md`  | [Emir]              |June 18     |              |            |#370  |       |
-|`09-3.md`  | [Emir]              |June 18     |              |[yigit]     |#369  |       |
+|`09-3.md`  | [Emir]              |June 18     |              |[yigit]     |#369  |reviewed (#380)      |
 |`10.md`    | [Yunusemre]         |June 13     |              |            |      |       |
 |`10-1.md`  | [Yunusemre]         |June 13     |              |            |      |       |
 |`10-2.md`  | [Yunusemre]         |June 13     |              |            |      |       |
