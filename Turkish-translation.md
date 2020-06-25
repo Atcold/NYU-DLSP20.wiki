@@ -130,7 +130,8 @@ explicit |
 factor graph |
 fully connected layer | tam bağlantılı katman
 gradient descent | 
-graph convolutional network | 
+graph | çizge
+graph convolutional network | çizge evrişimli ağ
 hierarchical representation | 
 hinge loss |
 [neural] hyper learning | 
