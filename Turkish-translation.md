@@ -171,6 +171,7 @@ self-attention |
 semantic segmentation | 
 shearing | 
 sparse | seyrek
+spatial | uzamsal
 speech recognition | 
 stochastic gradient ascent/descent | stokastik gradyan çıkışı/inişi
 structured prediction |
