@@ -30,7 +30,7 @@
 |`06-1.md`  |[Yujin]              | April 17   | April 26     |            |
 |`06-2.md`  |[Junha]              | April 19   | May 8        |[Gio]       |
 |`06-3.md`  |[Seok Hoan]          | May 3      | May 8        |[Chanseok]  |
-|`07.md`    | Stop Here           |            |              |            |
+|`07.md`    |[Seok Hoan]          | June 25    |              |            |
 |`07-1.md`  |                     |            |              |            |
 |`07-2.md`  |                     |            |              |            |
 |`07-3.md`  |                     |            |              |            |
