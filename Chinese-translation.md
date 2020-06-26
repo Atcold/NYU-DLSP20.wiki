@@ -45,6 +45,12 @@
 |`10-1.md`  |
 |`10-2.md`  |
 |`10-3.md`  | [Elizabeth Zhao] | 2020-06-25 | |
+|`11.md`  |
+|`11-1.md`  |
+|`11-2.md`  |
+|`11-3.md`  |
+|`12.md`  |
+|`12-1.md`  | [eric] | 2020-06-27 | |
 
 <!--
 Translator links: use "[username]: link" format to keep the readability of the table above.
