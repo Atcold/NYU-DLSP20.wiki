@@ -168,5 +168,6 @@ Jupyter Notebook | An open-source live document
 one-hot | one-hot
 PyTorch | PyTorch
 ReLU | Rectified linear unit 修正线性单元
+Transformer| Transformer
 VAE | Variational Auto-Encoder 变分自编码器
 Vanilla NN | Vanilla Neural Network ("vanilla" means "plain")
