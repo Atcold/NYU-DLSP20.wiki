@@ -40,8 +40,8 @@ En çok kullanılan kelimeler ve uygun Türkçe karşılıkları buraya eklenebi
 |`09-1.md`  | [Bera]              |June 12     |              |            |      |       |
 |`09-2.md`  | [Emir]              |June 18     |              |            |#370  |       |
 |`09-3.md`  | [Emir]              |June 18     |              |[yigit]     |#369  |reviewed (#380)      |
-|`10.md`    | [Yunusemre]         |June 13     |June 24       |            |#383  |       |
-|`10-1.md`  | [Yunusemre]         |June 13     |June 24       |            |#383  |       |
+|`10.md`    | [Yunusemre]         |June 13     |June 24       |            |#383  |merged       |
+|`10-1.md`  | [Yunusemre]         |June 13     |June 24       |            |#383  |merged       |
 |`10-2.md`  | [Yunusemre]         |June 13     |              |            |      |       |
 |`10-3.md`  | [Yunusemre]         |June 13     |              |            |      |       |
 |`11.md`    | [Murat]             |            |              |            |      |       |
