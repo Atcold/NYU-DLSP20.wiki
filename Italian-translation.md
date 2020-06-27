@@ -19,7 +19,7 @@
 |`01-2.md`  | [Stefano]           | March 27   | March 29     | [Marco]    | #193 | reviewed (#296)|
 |`01-3.md`  | [Edoardo]           | March      | March 29     | [Marco]    | #193 | reviewed (#296)|
 |`02.md`    | [Edoardo]           | March      | March 29     | [Marco]    | #193 | reviewed (#296)|
-|`02-1.md`  | [Edoardo]           | March      |              | [Marco]    |      |       |
+|`02-1.md`  | [Edoardo]           | March      | Jun 27       | [Marco]    |      |       |
 |`02-2.md`  | [Yuri]              | March 30   | April 14     | [Marco]    | #240 |*reviewable*|
 |`02-3.md`  | [Yuri]              | April 06   | April 14     | [Marco]    | #240 |*reviewable*|
 |`03.md`    | [Marco]             | March 30   | April 2      |[Francesca] |      | Review approved |
@@ -36,7 +36,7 @@
 |`06-1.md`  | [Alessio]           | April  25  | May 8th      |            | #294 |*reviewable*|
 |`06-2.md`  | [Alessio]           | April      |              |            |      |       |
 |`06-3.md`  | [Alessio]           | April      |              |            |      |       |
-|`07.md`    | [Michela]           | April      | May 13       |            | [#314](https://github.com/Atcold/pytorch-Deep-Learning/pull/314) |*reviewable*|
+|`07.md`    | [Michela]           | April      | May 13       |            | #314 |*reviewable*|
 |`07-1.md`  | [Michela]           | April      |              |            |      |       |
 |`07-2.md`  | [Marco]             | April      | May 05       |            | #289 |*reviewable*|
 |`07-3.md`  | [Marco]             | April      | May 05       |            | #289 |*reviewable*|
