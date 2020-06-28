@@ -10,8 +10,8 @@ En çok kullanılan kelimeler ve uygun Türkçe karşılıkları buraya eklenebi
 |`01-1.md`  | [yigit]             |June 12     |              | [M.Selim]  | #364 |       |
 |`01-2.md`  | [M.Selim]           |June 13     |              | [yigit]    |      |       |
 |`01-3.md`  | [M.Selim]           |June 13     |              | [yigit]    |      |       |
-|`02.md`    | [Alperen]           |June        |              | [M.Selim]  |      |       |
-|`02-1.md`  | [Alperen]           |June        |              | [M.Selim]  |      |       |             
+|`02.md`    | [Alperen]           |July        |              | [M.Selim]  |      |       |
+|`02-1.md`  | [Alperen]           |July        |              | [M.Selim]  |      |       |             
 |`02-2.md`  | [M.Selim]           |June 13     |              | [Alperen]  |      |       |
 |`02-3.md`  | [M.Selim]           |June 14     |              | [Alperen]  |      |       |
 |`03.md`    | [Meva]              |June 12     |  June 12     | [Emir]     |#345  |reviewed (#366)  |
