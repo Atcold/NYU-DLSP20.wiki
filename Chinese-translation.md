@@ -168,6 +168,7 @@ GAN | generative adversarial networks 生成对抗网络
 GPU | GPU
 Jupyter Notebook | An open-source live document
 one-hot | one-hot
+pretext task | Did not find a formal translation
 PyTorch | PyTorch
 ReLU | Rectified linear unit 修正线性单元
 Transformer| Transformer
