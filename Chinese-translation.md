@@ -93,6 +93,7 @@ bias | 偏置
 chain rule | 链式法则
 combinational logic | 组合电路
 contrast normalization | 对比度归一化
+contrastive learning | 对比学习
 convolution | 卷积
 cost function | 代价函数
 cybernetic | 控制论
@@ -135,7 +136,7 @@ self-supervised learning | 自监督学习
 semantic segmentation | 语义分割
 sequential data | 序列数据
 sequential logic | 时序逻辑电路
-sequential model ｜ 序列模型
+sequential model | 序列模型
 shearing | 错切
 stochastic gradient descent | 随机梯度下降法
 supervised learning|监督学习
