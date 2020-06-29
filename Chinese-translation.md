@@ -42,8 +42,9 @@
 |`09-1.md`  |[Teresa Huang]
 |`09-2.md`  |[Zeping Zhan]
 |`09-3.md`  |
-|`10-1.md`  |
-|`10-2.md`  |
+|`10.md`    | [Elizabeth Zhao] | 2020-06-29 | |
+|`10-1.md`  | 
+|`10-2.md`  | 
 |`10-3.md`  | [Elizabeth Zhao] | 2020-06-25 | |
 |`11.md`  |
 |`11-1.md`  |
