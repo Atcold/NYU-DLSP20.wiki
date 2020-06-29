@@ -45,8 +45,8 @@
 |`08-3.md`  | [Marco]             |            | May 17       |            | #330 |*reviewable*|
 |`09.md`    | [Marco]             | May 24     | June 12      |            | #347 |       |
 |`09-1.md`  | [Marco]             | May 24     | June 12      |            | #347 |       |
-|`09-2.md`  | [Marco]             | June 24    |              |            |      |       |
-|`09-3.md`  | [Marco]             | June 24    |              |            |      |       |
+|`09-2.md`  | [Marco]             | June 24    |              |            | #390 |       |
+|`09-3.md`  | [Marco]             | June 24    |              |            | #390 |       |
 |`10.md`    |                     |            |              |            |      |       |
 |`10-1.md`  |                     |            |              |            |      |       |
 |`10-2.md`  |                     |            |              |            |      |       |
