@@ -126,7 +126,6 @@ deep-learning | 딥러닝
 dropout | 드롭아웃
 embedding | 임베딩
 ensemble | 앙상블
-explicit | 
 feature | 특징
 fire (of neuron) | (뉴런의) 발화
 fully connected layer | 완전 연결 계층
@@ -137,12 +136,12 @@ hidden layer | 은닉층
 hierarchical representation | 계층적 표현
 image classification | 이미지 분류
 image segmentation | 영상 분할
-implicit | 
 inference | 추론
 Jacobian matrix | 야코비안 행렬
 Jupyter Notebook | 주피터 노트북
 label | 레이블
 lane tracking | 차선 추적
+latent space | 잠재 공간
 layer | 레이어, 층
 layers | 계층
 lecture part A| 이론 part A
