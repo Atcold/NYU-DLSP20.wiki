@@ -15,7 +15,7 @@ En çok kullanılan kelimeler ve uygun Türkçe karşılıkları buraya eklenebi
 |`02-2.md`  | [M.Selim]           |June 13     |              | [Alperen]  |      |       |
 |`02-3.md`  | [M.Selim]           |June 14     |              | [Alperen]  |      |       |
 |`03.md`    | [Meva]              |June 12     |  June 12     | [Emir]     |#345  |reviewed (#366)  |
-|`03-1.md`  | [Meva]              |June 12     |  June 12     | [Emir]     |#345  |       |    
+|`03-1.md`  | [Meva]              |June 12     |  June 12     | [Emir]     |#345  |reviewed (#401)       |    
 |`03-2.md`  | [Yeşim]             |June 12     |              | [Yavuz]    |      |       |                    
 |`03-3.md`  | [Yeşim]             |June 13     |              | [Yavuz]    |      |       |       
 |`04.md`    | [Yavuz]             |June 15     |  June 16     |            |#355  |       |
