@@ -151,7 +151,10 @@ weighted sum | 加权和
 activation-selective neuron | 选择性激活神经元
 receptive field | 感受野
 hypernetwork | 超网络
-
+Energy-Based Models | 能量基础模型
+divergence | 发散
+convergence | 收敛
+latent space | 潜在空间
 
 ## Names of people
 
