@@ -15,13 +15,13 @@
 |`README.md`| [Nantas]            | March      | March        |[Francesca] |      | Review approved |
 |`index.md` | [Nantas]            | March      | March        |            |      |       |
 |`01.md`    | [Nantas]            | March      | March        |[Francesca] |      | Review approved |
-|`01-1.md`  | [Nantas]            | Apr 1      | Apr 1        | [Marco]    | #203 |**PR needs user intervention**|
-|`01-2.md`  | [Stefano]           | March 27   | March 29     | [Marco]    | #193 | reviewed (#296)|
-|`01-3.md`  | [Edoardo]           | March      | March 29     | [Marco]    | #193 | reviewed (#296)|
-|`02.md`    | [Edoardo]           | March      | March 29     | [Marco]    | #193 | reviewed (#296)|
-|`02-1.md`  | [Edoardo]           | March      | Jun 27       | [Marco]    |      | reviewed (#403)|
-|`02-2.md`  | [Yuri]              | March 30   | April 14     | [Marco]    | #240 | reviewed (#403)|
-|`02-3.md`  | [Yuri]              | April 06   | April 14     | [Marco]    | #240 | reviewed (#403)|
+|`01-1.md`  | [Nantas]            | Apr 1      | Apr 1        | [Marco]    | #203 | Review approved |
+|`01-2.md`  | [Stefano]           | March 27   | March 29     | [Marco]    | #193 | Review approved |
+|`01-3.md`  | [Edoardo]           | March      | March 29     | [Marco]    | #193 | Review approved |
+|`02.md`    | [Edoardo]           | March      | March 29     | [Marco]    | #193 | Review approved |
+|`02-1.md`  | [Edoardo]           | March      | Jun 27       | [Marco]    |      | Review approved |
+|`02-2.md`  | [Yuri]              | March 30   | April 14     | [Marco]    | #240 | Review approved |
+|`02-3.md`  | [Yuri]              | April 06   | April 14     | [Marco]    | #240 | Review approved |
 |`03.md`    | [Marco]             | March 30   | April 2      |[Francesca] |      | Review approved |
 |`03-1.md`  | [Marco]             | March 31   | April 2      |[Francesca] |      | Review approved |
 |`03-2.md`  | [Francesca]         | April 6    | April 27     | [Marco]    | #288 | Review approved |
