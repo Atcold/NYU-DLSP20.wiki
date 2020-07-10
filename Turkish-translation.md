@@ -29,7 +29,7 @@ En çok kullanılan kelimeler ve uygun Türkçe karşılıkları buraya eklenebi
 |`06-2.md`  | [İrem]              |June 17     |June 17       |            |#365  |merged |
 |`06-3.md`  | [İrem]              |            |              |            |      |       |
 |`07.md`    | [Murat]             |            |              |            |      |       |
-|`07-1.md`  | [Berkay]            |June 18     |June 29       |            |#393  |       |
+|`07-1.md`  | [Berkay]            |June 18     |June 29       |            |#405  |       |
 |`07-2.md`  | [Yavuz]             |            |              |            |      |       |
 |`07-3.md`  | [Yavuz]             |            |              |            |      |       |
 |`08.md`    | [Emir]              |June 16     |              |[yigit]     |#363  |reviewed       |
