@@ -125,6 +125,7 @@ cybernetic | 인공두뇌학
 deep-learning | 딥러닝
 dropout | 드롭아웃
 embedding | 임베딩
+energy-based model | 에너지 기반 모델
 ensemble | 앙상블
 feature | 특징
 fire (of neuron) | (뉴런의) 발화
