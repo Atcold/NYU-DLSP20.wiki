@@ -30,10 +30,10 @@
 |`06-1.md`  |[jiqihumanR]        |2020-04-17|  ||
 |`06-2.md`  |               |||
 |`06-3.md`  |[Elizabeth Zhao]     |2020-06-11|2020-06-18| |
-|`07.md`    |[Jonathan Sum]          |            |||
+|`07.md`    |Jonathan Sum          |            |||
 |`07-1.md`  |[jiqihumanR]         |2020-04-17|  ||
 |`07-2.md`  ||||
-|`07-3.md`  |[Jonathan Sum]          |            |||
+|`07-3.md`  |Jonathan Sum          |            |||
 |`08.md`    |
 |`08-1.md`  |
 |`08-2.md`  |
