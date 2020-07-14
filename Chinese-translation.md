@@ -28,28 +28,29 @@
 |`05-3.md`  |[titusjgr]           |2020-04-04|2020-04-13||
 |`06.md`    |[jiqihumanR]         |2020-04-17| ||
 |`06-1.md`  |[jiqihumanR]        |2020-04-17|  ||
-|`06-2.md`  |               |||
+|`06-2.md`  |  [Jonathan Sum] | 2020-06-10 | 2020-06-20 |
 |`06-3.md`  |[Elizabeth Zhao]     |2020-06-11|2020-06-18| |
-|`07.md`    |Jonathan Sum          |            |||
-|`07-1.md`  |[jiqihumanR]         |2020-04-17|  ||
-|`07-2.md`  ||||
-|`07-3.md`  |Jonathan Sum          |            |||
-|`08.md`    |
-|`08-1.md`  |
-|`08-2.md`  |
+|`07.md`    |  [Jonathan Sum] | 2020-06-10 | 2020-06-11 |
+|`07-1.md`  |[jiqihumanR]         |2020-04-17|  ||                
+|`07-2.md`  |  [Jonathan Sum] | 2020-06-10 | 2020-06-19 |
+|`07-3.md`  |  [Jonathan Sum] | 2020-06-10 | 2020-06-20 |
+|`08.md`    |  [Jonathan Sum] | 2020-06-10 | 2020-06-15 |
+|`08-1.md`  |  [Jonathan Sum] | 2020-06-10 | 2020-06-15 |
+|`08-2.md`  |  [Jonathan Sum] | 2020-06-10 | 2020-06-15 |
 |`08-3.md`  |[Elizabeth Zhao]  | 2020-06-20 | 2020-06-23 | |
 |`09.md`    |[Teresa Huang]
 |`09-1.md`  |[Teresa Huang]
 |`09-2.md`  |[Zeping Zhan]
-|`09-3.md`  |
+|`09-3.md`  |  [Jonathan Sum] | 2020-06-10 | 2020-06-15 |
+|`10-1.md`  |  [Jonathan Sum] | 2020-06-20 | 2020-06-27 |
 |`10.md`    | [Elizabeth Zhao] | 2020-06-29 | 2020-06-29 |
-|`10-1.md`  | 
+|`10-1.md`  |  [Jonathan Sum] | 2020-06-20 | 2020-06-27 |
 |`10-2.md`  | [Elizabeth Zhao] | 2020-07-03 |  |
 |`10-3.md`  | [Elizabeth Zhao] | 2020-06-25 | 2020-07-02 |
 |`11.md`  |
-|`11-1.md`  |
+|`11-1.md`  |  [Jonathan Sum] | 2020-07-01 | 2020-07-06 |
 |`11-2.md`  |
-|`11-3.md`  |
+|`11-3.md`  |  [Jonathan Sum] | 2020-07-05 | Still in the pull request |
 |`12.md`  |
 |`12-1.md`  | [eric] | 2020-06-27 | |
 
@@ -72,6 +73,7 @@ Translator links: use "[username]: link" format to keep the readability of the t
 [Teresa Huang]: https://github.com/nhuang37
 [Elizabeth Zhao]: https://github.com/lizruonan
 [Zeping Zhan]: https://github.com/zepingz
+[Jonathan Sum]: https://github.com/JonathanSum
 
 # Terminology conventions
 
