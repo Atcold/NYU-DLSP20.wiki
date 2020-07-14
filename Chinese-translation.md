@@ -53,6 +53,16 @@
 |`11-3.md`  |  [Jonathan Sum] | 2020-07-05 | Still in the pull request |
 |`12.md`  |
 |`12-1.md`  | [eric] | 2020-06-27 | |
+|`12-2.md`  |
+|`12-3.md`  | 
+|`13.md`  |
+|`13-1.md`  | 
+|`13-2.md`  |
+|`13-3.md`  | 
+|`14.md`  |
+|`14-1.md`  | 
+|`14-2.md`  |
+|`14-3.md`  | 
 
 <!--
 Translator links: use "[username]: link" format to keep the readability of the table above.
