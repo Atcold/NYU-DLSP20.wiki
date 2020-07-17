@@ -157,7 +157,7 @@ weighted sum |
 
 ## Names of people
 
-Term| Targeted Korean
+Term| Targeted Japanese
 --- | ---
 Alfredo Canziani | 
 Kunihiko Fukishima | 福島邦彦
