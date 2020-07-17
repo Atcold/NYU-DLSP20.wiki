@@ -46,8 +46,8 @@ En çok kullanılan kelimeler ve uygun Türkçe karşılıkları buraya eklenebi
 |`10-3.md`  | [Yunusemre]         |June 13     |              |            |      |       |
 |`11.md`    | [Murat]             |            |              |            |      |       |
 |`11-1.md`  | [Mehmet]            |July 17     |              |            |      |       |
-|`11-2.md`  |                     |July 17     |              |            |      |       |
-|`11-3.md`  |                     |     |              |            |      |       |
+|`11-2.md`  |                     |            |              |            |      |       |
+|`11-3.md`  |                     |            |              |            |      |       |
 |`12.md`    | [Murat]             |            |              |            |      |       |
 |`12-1.md`  |                     |            |              |            |      |       |
 |`12-2.md`  |                     |            |              |            |      |       |
