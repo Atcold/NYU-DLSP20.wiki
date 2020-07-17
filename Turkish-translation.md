@@ -31,7 +31,7 @@ En çok kullanılan kelimeler ve uygun Türkçe karşılıkları buraya eklenebi
 |`07.md`    | [Murat]             |            |              |            |      |       |
 |`07-1.md`  | [Berkay]            |June 18     |June 29       |            |#405  |       |
 |`07-2.md`  | [Yavuz]             |July 17     |July 18       |            |#410  |       |
-|`07-3.md`  | [Yavuz]             |            |              |            |      |       |
+|`07-3.md`  | [Yavuz]             |July 18     |              |            |      |       |
 |`08.md`    | [Emir]              |June 16     |              |[yigit]     |#363  |reviewed       |
 |`08-1.md`  | [Emir]              |June 17     |              |[yigit]     |#367  |reviewed (#373)      |
 |`08-2.md`  | [Emir]              |June 17     |              |[yigit]     |#368  |reviewed (#376)      |
