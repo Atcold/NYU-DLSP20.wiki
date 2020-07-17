@@ -1,0 +1,183 @@
+<!--
+1. Please keep forms in alphabetical order.
+-->
+
+# Workload distribution
+
+| File name | Translator  | Start date | Publish date | Reviewers  |
+|:----------|:----------- | :--------- | :----------- |:-------    |
+|`README.md`|             |            |              |            |
+|`index.md` |             |            |              |            |
+|`01.md`    |             |            |              |            |
+|`01-1.md`  |             |            |              |            |
+|`01-2.md`  |             |            |              |            |
+|`01-3.md`  |             |            |              |            |
+|`02.md`    |             |            |              |            |
+|`02-1.md`  |             |            |              |            |
+|`02-2.md`  |             |            |              |            |
+|`02-3.md`  |             |            |              |            |
+|`03.md`    |             |            |              |            |
+|`03-1.md`  |             |            |              |            |
+|`03-2.md`  |             |            |              |            |
+|`03-3.md`  |             |            |              |            |
+|`04.md`    |             |            |              |            |
+|`04-1.md`  |             |            |              |            |
+|`05.md`    |             |            |              |            |
+|`05-1.md`  |             |            |              |            |
+|`05-2.md`  |             |            |              |            |
+|`05-3.md`  |             |            |              |            |
+|`06.md`    |             |            |              |            |
+|`06-1.md`  |             |            |              |            |
+|`06-2.md`  |             |            |              |            |
+|`06-3.md`  |             |            |              |            |
+|`07.md`    |             |            |              |            |
+|`07-1.md`  |             |            |              |            |
+|`07-2.md`  |             |            |              |            |
+|`07-3.md`  |             |            |              |            |
+|`08.md`    |             |            |              |            |
+|`08-1.md`  |             |            |              |            |
+|`08-2.md`  |             |            |              |            |
+|`08-3.md`  |             |            |              |            |
+|`09.md`    |             |            |              |            |
+|`09-1.md`  |             |            |              |            |
+|`09-2.md`  |             |            |              |            |
+|`09-3.md`  |             |            |              |            |
+|`10.md`    |             |            |              |            |
+|`10-1.md`  |             |            |              |            |
+|`10-2.md`  |             |            |              |            |
+|`10-3.md`  |             |            |              |            |
+|`11.md`    |             |            |              |            |
+|`11-1.md`  |             |            |              |            |
+|`11-2.md`  |             |            |              |            |
+|`11-3.md`  |             |            |              |            |
+|`12.md`    |             |            |              |            |
+|`12-1.md`  |             |            |              |            |
+|`12-2.md`  |             |            |              |            |
+|`12-3.md`  |             |            |              |            |
+|`13.md`    |             |            |              |            |
+|`13-1.md`  |             |            |              |            |
+|`13-2.md`  |             |            |              |            |
+|`13-3.md`  |             |            |              |            |
+|`14.md`    |             |            |              |            |
+|`14-1.md`  |             |            |              |            |
+|`14-2.md`  |             |            |              |            |
+|`14-3.md`  |             |            |              |            |
+
+<!--
+Translator links: use "[username]: link" format to keep the readability of the table above.
+-->
+
+[atcold]: https://github.com/atcold
+[Wataru]: https://github.com/tarohi24
+
+# Terminology conventions
+
+## Rules
+
+
+## Terms
+
+Term| Targeted Korean
+--- | ---
+activation | 
+activation function | 
+adaline | 
+affine transformation | 
+(artificial) neural network | 
+autoencoder | 
+autonomous vehicles | 
+backpropagation | 
+batch normalization | 
+bias | 
+chain rule | 
+computer vision | 
+contrast normalization | 
+convolution | 
+cost function | 
+cybernetic | 
+deep-learning | 
+dropout | 
+embedding | 
+energy-based model | 
+ensemble | 
+feature | 
+fire (of neuron) | 
+fully connected layer | 
+fully connected network | 
+gradient | 
+gradient descent| 
+hidden layer | 
+hierarchical representation | 
+image classification | 
+image segmentation | 
+inference | 
+Jacobian matrix | 
+Jupyter Notebook | 
+label | 
+lane tracking | 
+latent space | 
+layer | 
+layers | 
+lecture part A| 
+logistic regression | 
+loss function | 
+Nash equilibrium | 
+natural language understanding | 
+natural language processing | 
+nearest neighbor | 
+non-maximum suppression | 
+norm | 
+object detection | 
+one-hot | 
+parameter | 
+pattern recognition | 
+perceptron | 
+pooling | 
+practicum | 
+recurrent neural networks | 
+reflection | 
+regularization | 
+rotation | 
+scaling | 
+self-supervised learning | 
+scalar | 
+semantic segmentation | 
+shearing | 
+softmax, soft (arg)max | 
+speech recognition | 
+stochastic gradient descent | 
+supervised learning | 
+tensor | 
+translation | 
+trajectory | 
+unsupervised learning | 
+visual cortex | 
+weight | 
+weighted sum | 
+
+## Names of people
+
+Term| Targeted Korean
+--- | ---
+Alfredo Canziani | 
+Kunihiko Fukishima | 福島 邦彦
+Yann Lecun | 
+
+## Proper Noun
+
+Term| Targeted Korean
+--- | ---
+Anaconda | 
+Miniconda | 
+PyTorch | 
+Python | 
+
+## Do not translate
+
+Term| Explanation
+--- | ---
+actor critic | 
+CNN | Convolutional Neural Network
+GAN | generative adversarial networks
+GPU | Graphic Processing Unit
+ReLU | Rectified linear unit
