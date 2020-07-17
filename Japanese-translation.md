@@ -160,7 +160,7 @@ weighted sum |
 Term| Targeted Korean
 --- | ---
 Alfredo Canziani | 
-Kunihiko Fukishima | 福島 邦彦
+Kunihiko Fukishima | 福島邦彦
 Yann Lecun | 
 
 ## Proper Noun
