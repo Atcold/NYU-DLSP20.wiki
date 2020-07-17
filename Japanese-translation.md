@@ -77,7 +77,7 @@ Translator links: use "[username]: link" format to keep the readability of the t
 
 ## Terms
 
-Term| Targeted Korean
+Term| Targeted Japanese
 --- | ---
 activation | 
 activation function | 
@@ -165,7 +165,7 @@ Yann Lecun |
 
 ## Proper Noun
 
-Term| Targeted Korean
+Term| Targeted Japanese
 --- | ---
 Anaconda | 
 Miniconda | 
