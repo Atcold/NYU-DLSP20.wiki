@@ -30,10 +30,10 @@
 | `06-1.md`   | [victorsergio]        | May 10     | July 5       | Pending        |
 | `06-2.md`   | [victorsergio]        | April 13   | May 10       | Pending        |
 | `06-3.md`   | [LecJackS]            | April 19   | May 2        | Pending        |
-| `07.md`     |                       |            |              |                |
-| `07-1.md`   |                       |            |              |                |
-| `07-2.md`   |                       |            |              |                |
-| `07-3.md`   |                       |            |              |                |
+| `07.md`     | [dbparedes]           | July 26    |              |                |
+| `07-1.md`   | [dbparedes]           | July 26    |              |                |
+| `07-2.md`   | [dbparedes]           | July 26    |              |                |
+| `07-3.md`   | [dbparedes]           | July 26    |              |                |
 | `08.md`     |                       |            |              |                |
 | `08-1.md`   |                       |            |              |                |
 | `08-2.md`   |                       |            |              |                |
@@ -77,6 +77,8 @@ Translator links: use "[username]: link" format to keep the readability of the t
 [Manuel Piñar-Molina]: https://github.com/manuelpinar
 [Mauricio Oliveto]: https://github.com/olivetom
 [marylicious]:https://github.com/marylicious
+[dbparedes]:https://github.com/dbparedes
+
 # Terminology conventions
 
 ## Rules
