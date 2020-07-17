@@ -45,9 +45,9 @@ En çok kullanılan kelimeler ve uygun Türkçe karşılıkları buraya eklenebi
 |`10-2.md`  | [Yunusemre]         |June 13     |              |            |      |       |
 |`10-3.md`  | [Yunusemre]         |June 13     |              |            |      |       |
 |`11.md`    | [Murat]             |            |              |            |      |       |
-|`11-1.md`  |             |            |              |            |      |       |
-|`11-2.md`  |              |            |              |            |      |       |
-|`11-3.md`  |             |            |              |            |      |       |
+|`11-1.md`  | [Mehmet]            |July 17     |              |            |      |       |
+|`11-2.md`  | [Mehmet]            |July 17     |              |            |      |       |
+|`11-3.md`  | [Mehmet]            |July 17     |              |            |      |       |
 |`12.md`    | [Murat]             |            |              |            |      |       |
 |`12-1.md`  |                     |            |              |            |      |       |
 |`12-2.md`  |                     |            |              |            |      |       |
@@ -78,7 +78,8 @@ Translator links: use "[username]: link" format to keep the readability of the t
 [Murat]: https://github.com/mekici
 [Melike]: https://github.com/melikenurm
 [Yunusemre]: https://github.com/EmreOzkose
-[Ahmet]: https://github.com/aeytkn-tr 
+[Ahmet]: https://github.com/aeytkn-tr
+[Mehmet]: https://github.com/MehmetAygun
 # Terminology conventions 
 
 ## Rules / Kurallar 
