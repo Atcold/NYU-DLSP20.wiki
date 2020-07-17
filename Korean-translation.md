@@ -54,8 +54,8 @@
 |`12-1.md`  |[Jieun]              | July 18    |              |            |
 |`12-2.md`  |[Jieun]              | July 21    |              |            |
 |`12-3.md`  |[Jieun]              | July 21    |              |            |
-|`13.md`    |                     |            |              |            |
-|`13-1.md`  |                     |            |              |            |
+|`13.md`    |[SeungHeon]          | July 17    |              |            |
+|`13-1.md`  |[SeungHeon]          | July 17    |              |            |
 |`13-2.md`  |                     |            |              |            |
 |`13-3.md`  |                     |            |              |            |
 |`14.md`    |                     |            |              |            |
