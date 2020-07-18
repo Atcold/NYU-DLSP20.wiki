@@ -32,12 +32,12 @@
 |`06-3.md`  |[Seok Hoan]          | May 3      | May 8        |[Chanseok]  |
 |`07.md`    |[Seok Hoan]          | June 25    |              |            |
 |`07-1.md`  |[Seok Hoan]          | June 25    |              |            |
-|`07-2.md`  |[Yujin]              | July 4     |              |            |
+|`07-2.md`  |[Yujin]              | July 4     | July 17      |[Gio]       |
 |`07-3.md`  |[Gio]                | July 2     |              |            |
 |`08.md`    |[Yujin]              | July 4     |              |            |
 |`08-1.md`  |[Yujin]              | July 4     |              |            |
-|`08-2.md`  |                     |            |              |            |
-|`08-3.md`  |                     |            |              |            |
+|`08-2.md`  |[Yujin]              | July 18    |              |            |
+|`08-3.md`  |[Yujin]              | July 18    |              |            |
 |`09.md`    |[Choong Hee]         | July 17    |              |            |
 |`09-1.md`  |[Choong Hee]         |            |              |            |
 |`09-2.md`  |[Choong Hee]         |            |              |            |
