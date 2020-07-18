@@ -53,7 +53,7 @@
 |`11-3.md`  |  [Jonathan Sum] | 2020-07-05 | Still in the pull request |
 |`12.md`  |
 |`12-1.md`  | [eric] | 2020-06-27 | |
-|`12-2.md`  |
+|`12-2.md`  |[Shengkun Tang]      |   2020-07-16         |||
 |`12-3.md`  | 
 |`13.md`  |
 |`13-1.md`  | 
