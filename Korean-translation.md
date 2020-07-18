@@ -119,7 +119,8 @@ bias | 편향
 chain rule | 연쇄 법칙
 computer vision | 컴퓨터 비전
 contrast normalization | 대비 평준화
-convolution | 합성곱
+convolution | 합성
+convolutional sparse coding | 합성곱 희소 코딩, 합성곱 스파스 코딩
 cost function | 비용 함수
 cybernetic | 인공두뇌학
 deep-learning | 딥러닝
@@ -171,6 +172,7 @@ scalar | 스칼라
 semantic segmentation | 시맨틱 분할, 의미론적 분할
 shearing | 절단, 전단
 softmax, soft (arg)max | 소프트맥스
+sparse coding | 희소 코딩, 스파스 코딩
 speech recognition | 음성 인식
 stochastic gradient descent | 확률적 경사 하강법
 supervised learning | 지도 학습
