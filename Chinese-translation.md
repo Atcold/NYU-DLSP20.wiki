@@ -50,7 +50,7 @@
 |`11.md`  |
 |`11-1.md`  |  [Jonathan Sum] | 2020-07-01 | 2020-07-06 |
 |`11-2.md`  |
-|`11-3.md`  |  [Jonathan Sum] | 2020-07-05 | Still in the pull request |
+|`11-3.md`  |  [Jonathan Sum] | 2020-07-05 | 2020-07-10 |
 |`12.md`  |
 |`12-1.md`  | [eric] | 2020-06-27 | |
 |`12-2.md`  |[Shengkun Tang]      |   2020-07-16         |||
