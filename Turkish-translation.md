@@ -43,7 +43,7 @@ En çok kullanılan kelimeler ve uygun Türkçe karşılıkları buraya eklenebi
 |`10.md`    | [Yunusemre]         |June 13     |June 24       |            |#383  |merged       |
 |`10-1.md`  | [Yunusemre]         |June 13     |June 24       |            |#383  |merged       |
 |`10-2.md`  | [Yunusemre]         |June 13     |              |            |      |       |
-|`10-3.md`  | [Yunusemre]         |June 13     |              |            |      |       |
+|`10-3.md`  | [Yunusemre]         |June 13     |July 18       |            |      |       |
 |`11.md`    | [Murat]             |            |              |            |      |       |
 |`11-1.md`  | [Mehmet]            |July 17     | July 18      |            |#412  |       |
 |`11-2.md`  |                     |            |              |            |      |       |
