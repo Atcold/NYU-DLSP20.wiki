@@ -16,8 +16,8 @@ En çok kullanılan kelimeler ve uygun Türkçe karşılıkları buraya eklenebi
 |`02-3.md`  | [M.Selim]           |June 14     |              | [Alperen]  |      |       |
 |`03.md`    | [Meva]              |June 12     |  June 12     | [Emir]     |#345  |reviewed (#366)  |
 |`03-1.md`  | [Meva]              |June 12     |  June 12     | [Emir]     |#345  |reviewed (#401)       |    
-|`03-2.md`  | [Onur]              |    |              | [Yavuz]    |      |       |                    
-|`03-3.md`  | [Onur]              |     |              | [Yavuz]    |      |       |       
+|`03-2.md`  | [Onur]              |July 19     |  July 19     | [Yavuz]    |      |       |                    
+|`03-3.md`  | [Onur]              |            |              | [Yavuz]    |      |       |       
 |`04.md`    | [Yavuz]             |June 15     |  June 16     |            |#355  |merged |
 |`04-1.md`  | [Yavuz]             |June 15     |  June 16     |            |#355  |merged |
 |`05.md`    | [Melike]            |June 15     |              |            |      |       |
