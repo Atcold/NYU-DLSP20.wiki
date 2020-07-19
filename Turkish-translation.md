@@ -16,8 +16,8 @@ En çok kullanılan kelimeler ve uygun Türkçe karşılıkları buraya eklenebi
 |`02-3.md`  | [M.Selim]           |June 14     |              | [Alperen]  |      |       |
 |`03.md`    | [Meva]              |June 12     |  June 12     | [Emir]     |#345  |reviewed (#366)  |
 |`03-1.md`  | [Meva]              |June 12     |  June 12     | [Emir]     |#345  |reviewed (#401)       |    
-|`03-2.md`  | [Yeşim]             |June 12     |              | [Yavuz]    |      |       |                    
-|`03-3.md`  | [Yeşim]             |June 13     |              | [Yavuz]    |      |       |       
+|`03-2.md`  |              |    |              | [Yavuz]    |      |       |                    
+|`03-3.md`  |              |     |              | [Yavuz]    |      |       |       
 |`04.md`    | [Yavuz]             |June 15     |  June 16     |            |#355  |merged |
 |`04-1.md`  | [Yavuz]             |June 15     |  June 16     |            |#355  |merged |
 |`05.md`    | [Melike]            |June 15     |              |            |      |       |
@@ -74,7 +74,6 @@ Translator links: use "[username]: link" format to keep the readability of the t
 [Berkay]: https://github.com/berkaysilsupur
 [Meva]: https://github.com/mevah
 [Yavuz]: https://github.com/yavuzdrmzksr
-[Yeşim]: https://github.com/yesimcemek
 [Murat]: https://github.com/mekici
 [Melike]: https://github.com/melikenurm
 [Yunusemre]: https://github.com/EmreOzkose
