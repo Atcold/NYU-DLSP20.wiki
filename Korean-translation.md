@@ -149,6 +149,7 @@ layers | 계층
 lecture part A| 이론 part A
 logistic regression | 로지스틱 회귀
 loss function | 손실함수
+L2 norm | L2 정규화
 manifold | 매니폴드, 다양체
 Nash equilibrium | 내시 균형
 natural language understanding | 자연어 이해
