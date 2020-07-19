@@ -16,8 +16,8 @@ En çok kullanılan kelimeler ve uygun Türkçe karşılıkları buraya eklenebi
 |`02-3.md`  | [M.Selim]           |June 14     |              | [Alperen]  |      |       |
 |`03.md`    | [Meva]              |June 12     |  June 12     | [Emir]     |#345  |reviewed (#366)  |
 |`03-1.md`  | [Meva]              |June 12     |  June 12     | [Emir]     |#345  |reviewed (#401)       |    
-|`03-2.md`  |              |    |              | [Yavuz]    |      |       |                    
-|`03-3.md`  |              |     |              | [Yavuz]    |      |       |       
+|`03-2.md`  | [Onur]             |    |              | [Yavuz]    |      |       |                    
+|`03-3.md`  | [Onur]             |     |              | [Yavuz]    |      |       |       
 |`04.md`    | [Yavuz]             |June 15     |  June 16     |            |#355  |merged |
 |`04-1.md`  | [Yavuz]             |June 15     |  June 16     |            |#355  |merged |
 |`05.md`    | [Melike]            |June 15     |              |            |      |       |
@@ -46,8 +46,8 @@ En çok kullanılan kelimeler ve uygun Türkçe karşılıkları buraya eklenebi
 |`10-3.md`  | [Yunusemre]         |June 13     |July 18       |            |      |       |
 |`11.md`    | [Murat]             |            |              |            |      |       |
 |`11-1.md`  | [Mehmet]            |July 17     | July 18      |            |#412  |       |
-|`11-2.md`  |                     |            |              |            |      |       |
-|`11-3.md`  |                     |            |              |            |      |       |
+|`11-2.md`  | [Onur]              |            |              |            |      |       |
+|`11-3.md`  | [Onur]              |            |              |            |      |       |
 |`12.md`    | [Murat]             |            |              |            |      |       |
 |`12-1.md`  |                     |            |              |            |      |       |
 |`12-2.md`  |                     |            |              |            |      |       |
@@ -79,6 +79,7 @@ Translator links: use "[username]: link" format to keep the readability of the t
 [Yunusemre]: https://github.com/EmreOzkose
 [Ahmet]: https://github.com/aeytkn-tr
 [Mehmet]: https://github.com/MehmetAygun
+[Onur]: https://github.com/onuralg
 # Terminology conventions 
 
 ## Rules / Kurallar 
