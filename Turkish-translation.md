@@ -20,8 +20,8 @@ En çok kullanılan kelimeler ve uygun Türkçe karşılıkları buraya eklenebi
 |`03-3.md`  | [Onur]              |            |              | [Yavuz]    |      |       |       
 |`04.md`    | [Yavuz]             |June 15     |  June 16     |            |#355  |merged |
 |`04-1.md`  | [Yavuz]             |June 15     |  June 16     |            |#355  |merged |
-|`05.md`    | [Melike]            |June 15     |              |            |      |       |
-|`05-1.md`  | [Melike]            |June 15     |              |            |      |       |
+|`05.md`    | [Melike]            |June 15     |  July 17     |            |#409  |merged |
+|`05-1.md`  | [Melike]            |June 15     |  July 17     |            |#409  |merged |
 |`05-2.md`  | [Melike]            |June 16     |              |            |      |       |
 |`05-3.md`  | [Melike]            |June 16     |              |            |      |       |
 |`06.md`    | [İrem]              |June 23     |June 23       |            |#381  |merged |
