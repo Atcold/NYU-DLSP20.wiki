@@ -119,6 +119,7 @@ bias | 편향
 chain rule | 연쇄 법칙
 computer vision | 컴퓨터 비전
 contrast normalization | 대비 평준화
+contrastive divergence | 대조 발산
 convolution | 합성
 convolutional sparse coding | 합성곱 희소 코딩, 합성곱 스파스 코딩
 cost function | 비용 함수
