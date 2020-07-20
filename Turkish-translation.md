@@ -31,7 +31,7 @@ En çok kullanılan kelimeler ve uygun Türkçe karşılıkları buraya eklenebi
 |`07.md`    | [Murat]             |            |              |            |      |       |
 |`07-1.md`  | [Berkay]            |June 18     |June 29       |            |#405  |       |
 |`07-2.md`  | [Yavuz]             |July 17     |July 18       |            |#410  |merged |
-|`07-3.md`  | [Yavuz]             |July 19     |July 19       |            |#422  |       |
+|`07-3.md`  | [Yavuz]             |July 19     |July 19       |[bera]      |#422  |       |
 |`08.md`    | [Emir]              |June 16     |              |[yigit]     |#363  |reviewed       |
 |`08-1.md`  | [Emir]              |June 17     |              |[yigit]     |#367  |reviewed (#373)      |
 |`08-2.md`  | [Emir]              |June 17     |              |[yigit]     |#368  |reviewed (#376)      |
@@ -43,7 +43,7 @@ En çok kullanılan kelimeler ve uygun Türkçe karşılıkları buraya eklenebi
 |`10.md`    | [Yunusemre]         |June 13     |June 24       |            |#383  |merged       |
 |`10-1.md`  | [Yunusemre]         |June 13     |June 24       |            |#383  |merged       |
 |`10-2.md`  | [Yunusemre]         |June 13     |              |            |      |       |
-|`10-3.md`  | [Yunusemre]         |June 13     |July 18       |            |      |       |
+|`10-3.md`  | [Yunusemre]         |June 13     |July 18       |[bera]      |      |       |
 |`11.md`    | [Murat]             |            |              |            |      |       |
 |`11-1.md`  | [Mehmet]            |July 17     | July 18      |            |#412  |       |
 |`11-2.md`  | [Onur]              |            |              |            |      |       |
