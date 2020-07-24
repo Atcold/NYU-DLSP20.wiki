@@ -132,6 +132,7 @@ dropout | dropout
 embedding | embedding
 ensemble | ensemble
 explicit | esplicito 
+feed-forward neural network | [rete neurale feed-forward](https://it.wikipedia.org/wiki/Rete_neurale_feed-forward)
 fully connected layer |
 gradient descent | discesa del gradiente / gradient descent
 hierarchical representation | rappresentazione gerarchica
