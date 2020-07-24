@@ -158,6 +158,7 @@ non-maximum suppression | soppressione dei non-massimi
 object detection | 
 one-hot | 
 overfitting | sovradattamento
+overcomplete / undercomplete | [sovracompleto / sottocompleto](https://amslaurea.unibo.it/16369/1/Tesi_Matteo_Campanini.pdf)
 padding | 
 pattern recognition | [riconoscimento di pattern](https://it.wikipedia.org/wiki/Riconoscimento_di_pattern)
 pooling | [pooling](https://it.wikipedia.org/wiki/Rete_neurale_convoluzionale#Costruzione_dei_blocchi)
