@@ -12,9 +12,9 @@
 
 | File name | Translate           | Start Date | Publish Date | Reviewers  | PR   | Notes |
 |:----------|:-----------         |:-----------|:-----------  |:-------    |:---- |:----- |
-|`README.md`| [Nantas]            | March      | March        |[Francesca] |      | Review approved |
+|`README.md`| [Nantas]            | March      | March        | [Francesca]|      | Review approved |
 |`index.md` | [Nantas]            | March      | March        |            |      |       |
-|`01.md`    | [Nantas]            | March      | March        |[Francesca] |      | Review approved |
+|`01.md`    | [Nantas]            | March      | March        | [Francesca]|      | Review approved |
 |`01-1.md`  | [Nantas]            | Apr 1      | Apr 1        | [Marco]    | #203 | Review approved |
 |`01-2.md`  | [Stefano]           | March 27   | March 29     | [Marco]    | #193 | Review approved |
 |`01-3.md`  | [Edoardo]           | March      | March 29     | [Marco]    | #193 | Review approved |
@@ -22,8 +22,8 @@
 |`02-1.md`  | [Edoardo]           | March      | Jun 27       | [Marco]    |      | Review approved |
 |`02-2.md`  | [Yuri]              | March 30   | April 14     | [Marco]    | #240 | Review approved |
 |`02-3.md`  | [Yuri]              | April 06   | April 14     | [Marco]    | #240 | Review approved |
-|`03.md`    | [Marco]             | March 30   | April 2      |[Francesca] |      | Review approved |
-|`03-1.md`  | [Marco]             | March 31   | April 2      |[Francesca] |      | Review approved |
+|`03.md`    | [Marco]             | March 30   | April 2      | [Francesca]|      | Review approved |
+|`03-1.md`  | [Marco]             | March 31   | April 2      | [Francesca]|      | Review approved |
 |`03-2.md`  | [Francesca]         | April 6    | April 27     | [Marco]    | #288 | Review approved |
 |`03-3.md`  | [Francesca]         | April 17   | April 27     | [Marco]    | #288 | Review approved |
 |`04.md`    | [Marco]             | April 3    | April 6      | [Francesca]| #223 |*reviewable*|
@@ -38,8 +38,8 @@
 |`06-3.md`  | [Alessio]           | April      |              |            |      |       |
 |`07.md`    | [Michela]           | April      | May 13       | [Francesca]|      |*Review Approved*|
 |`07-1.md`  | [Michela]           | April      | May 22       | [Francesca]|      |*Review Approved*|
-|`07-2.md`  | [Marco]             | April      | May 05       |            | #289 |*reviewable*|
-|`07-3.md`  | [Marco]             | April      | May 05       |            | #289 |*reviewable*|
+|`07-2.md`  | [Marco]             | April      | May 05       | [Francesca]| #433 |*reviewed*|
+|`07-3.md`  | [Marco]             | April      | May 05       | [Francesca]| #289 |*reviewable*|
 |`08-1.md`  | [Marco]             |            | May 17       |            | #330 |*reviewable*|
 |`08-2.md`  | [Marco]             |            | May 17       |            | #330 |*reviewable*|
 |`08-3.md`  | [Marco]             |            | May 17       |            | #330 |*reviewable*|
