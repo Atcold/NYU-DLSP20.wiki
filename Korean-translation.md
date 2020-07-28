@@ -35,8 +35,8 @@
 |`07-2.md`  |[Yujin]              | July 4     | July 17      |[Gio]       |
 |`07-3.md`  |[Gio]                | July 2     |              |            |
 |`08.md`    |[Yujin]              | July 4     |              |            |
-|`08-1.md`  |[Yujin]              | July 4     |              |            |
-|`08-2.md`  |[Yujin]              | July 18    |              |            |
+|`08-1.md`  |[Yujin]              | July 4     | July 28      |[Gio]       |
+|`08-2.md`  |[Yujin]              | July 18    | July 28      |[Gio]       |
 |`08-3.md`  |[Yujin]              | July 18    |              |            |
 |`09.md`    |[Choong Hee]         | July 17    | July 22      |            |
 |`09-1.md`  |[Choong Hee]         | July 18    | July 22      |            |
