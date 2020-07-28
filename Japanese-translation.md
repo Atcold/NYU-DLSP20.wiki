@@ -8,8 +8,8 @@
 |:----------|:----------- | :--------- | :----------- |:-------    |
 |`README.md`|             |            |              |            |
 |`index.md` |             |            |              |            |
-|`01.md`    | [Shohei]    |            |              |            |
-|`01-1.md`  | [Shohei]    |            |              |            |
+|`01.md`    | [shohei]    |            |              |            |
+|`01-1.md`  | [shohei]    |            |              |            |
 |`01-2.md`  |             |            |              |            |
 |`01-3.md`  |             |            |              |            |
 |`02.md`    |             |            |              |            |
@@ -69,6 +69,7 @@ Translator links: use "[username]: link" format to keep the readability of the t
 
 [atcold]: https://github.com/atcold
 [Wataru]: https://github.com/tarohi24
+[shohei]: https://github.com/shoheiogawa
 
 # Terminology conventions
 
