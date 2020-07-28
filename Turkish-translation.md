@@ -130,7 +130,7 @@ ensemble | topluluk
 explicit | 
 factor graph |
 fully connected layer | tam bağlantılı katman
-gradient descent | 
+gradient descent | gradyan inişi
 graph | çizge
 graph convolutional network | çizge evrişimli ağ
 hierarchical representation | 
@@ -139,8 +139,8 @@ hinge loss |
 image classification | görüntü sınıflandırma
 image segmentation | 
 implicit | 
-inference | 
-Jacobian matrix | 
+inference | çıkarım
+Jacobian matrix | Jacobian matrisi
 kernel (of a matrix) | çekirdek
 kernel (of a convolution) | kernel/çekirdek
 lane tracking |
@@ -157,7 +157,7 @@ nearest neighbor | en yakın komşu
 non-maximum suppression | 
 object detection | 
 one-hot | one-hot
-overfitting | 
+overfitting | aşırı öğrenme
 padding | dolgulama
 pattern recognition | 
 pooling | örnekleme
@@ -178,7 +178,7 @@ stochastic gradient ascent/descent | stokastik gradyan çıkışı/inişi
 structured prediction |
 supervised learning | denetimli öğrenme
 template matching | şablon eşleştirme
-tensor | tansör
+tensor | tensör
 translation | öteleme
 transformer | dönüştürücü
 trajectory |
@@ -187,7 +187,7 @@ upsampling |
 variational inference | 
 visual cortex | görme korteksi 
 weight | ağırlık
-weighted sum | 
+weighted sum | ağırlıklı toplam
 cross-entropy loss | 
 
 
@@ -206,3 +206,4 @@ GPU | Graphic Processing Unit
 ODE | Ordinary Differential Equations
 Neural ODE | Neural Ordinary Differential Equations
 ReLU | Rectified linear unit
+SGD | Stochastic Gradient Descent
