@@ -27,7 +27,7 @@ En çok kullanılan kelimeler ve uygun Türkçe karşılıkları buraya eklenebi
 |`06.md`    | [İrem]              |June 23     |June 23       |            |#381  |merged |
 |`06-1.md`  | [İrem]              |June 23     |June 23       |            |#381  |merged |
 |`06-2.md`  | [İrem]              |June 17     |June 17       |            |#365  |merged |
-|`06-3.md`  | [İrem]              |July 15     |July 21       |            |#425  |       |
+|`06-3.md`  | [İrem]              |July 15     |July 21       |            |#425  |merged |
 |`07.md`    | [Murat]             |            |              |            |      |       |
 |`07-1.md`  | [Berkay]            |June 18     |June 29       |            |#405  |       |
 |`07-2.md`  | [Yavuz]             |July 17     |July 18       |            |#410  |merged |
