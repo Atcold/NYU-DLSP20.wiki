@@ -33,16 +33,16 @@
 |`05-2.md`  | [Marco]             | April 11   | April 19     | [Francesca]|      | Review approved |
 |`05-3.md`  | [Marco]             | April 12   | April 19     | [Francesca]|      | Review approved |
 |`06.md`    | [Francesca]         | April 21   | April 21     |            |      |*reviewable*|
-|`06-1.md`  | [Alessio]           | April  25  | May 8th      |            | #294 |*reviewable*|
-|`06-2.md`  | [Alessio]           | April      |              |            |      |       |
-|`06-3.md`  | [Alessio]           | April      |              |            |      |       |
+|`06-1.md`  | [Alessio]           | April  25  | May 8th      | [Francesca]| #294 |*reviewable*|
+|`06-2.md`  | [Alessio]           | April      |              | [Francesca]|      |       |
+|`06-3.md`  | [Alessio]           | April      |              | [Francesca]|      |       |
 |`07.md`    | [Michela]           | April      | May 13       | [Francesca]|      |*Review Approved*|
 |`07-1.md`  | [Michela]           | April      | May 22       | [Francesca]|      |*Review Approved*|
 |`07-2.md`  | [Marco]             | April      | May 05       | [Francesca]| #433 |*reviewed*|
 |`07-3.md`  | [Marco]             | April      | May 05       | [Francesca]| #433 |*reviewed*|
-|`08-1.md`  | [Marco]             |            | May 17       |            | #330 |*reviewable*|
-|`08-2.md`  | [Marco]             |            | May 17       |            | #330 |*reviewable*|
-|`08-3.md`  | [Marco]             |            | May 17       |            | #330 |*reviewable*|
+|`08-1.md`  | [Marco]             |            | May 17       | [Francesca]| #330 |*reviewable*|
+|`08-2.md`  | [Marco]             |            | May 17       | [Francesca]| #330 |*reviewable*|
+|`08-3.md`  | [Marco]             |            | May 17       | [Francesca]| #330 |*reviewable*|
 |`09.md`    | [Marco]             | May 24     | June 12      |            | #347 |       |
 |`09-1.md`  | [Marco]             | May 24     | June 12      |            | #347 |       |
 |`09-2.md`  | [Marco]             | June 24    | June 29      |            | #390 |       |
