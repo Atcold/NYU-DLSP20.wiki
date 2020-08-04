@@ -2,6 +2,11 @@
 1. Please keep forms in alphabetical order.
 -->
 
+# レビュワー向けガイダンス
+
+- 用語については [Terminology conventions](https://github.com/Atcold/pytorch-Deep-Learning/wiki/Japanese-translation#terminology-conventions) を参照してください. もし対訳がまだない場合は新しく書き加えてください. 対訳について議論すべき事項がある場合は Issues か Slack を用いてください.
+
+
 # Workload distribution
 
 | File name | Translator  | Start date | Publish date | Reviewers  |
