@@ -27,11 +27,11 @@
 |`05-2.md`  |[Jieun]              | April 1    | April 6      |[Yujin]     |
 |`05-3.md`  |[Choong Hee]         | March 30   | April 6      |[Yujin]     |
 |`06.md`    |[Yujin]              | April 17   | April 20     |[Gio]       |
-|`06-1.md`  |[Yujin]              | April 17   | April 26     |            |
+|`06-1.md`  |[Yujin]              | April 17   | April 26     |[Gio]       |
 |`06-2.md`  |[Junha]              | April 19   | May 8        |[Gio]       |
 |`06-3.md`  |[Seok Hoan]          | May 3      | May 8        |[Chanseok]  |
-|`07.md`    |[Seok Hoan]          | June 25    |              |            |
-|`07-1.md`  |[Seok Hoan]          | June 25    |              |            |
+|`07.md`    |[Seok Hoan]          | June 25    | August 5     |[Gio]       |
+|`07-1.md`  |[Seok Hoan]          | June 25    | August 5     |[Gio]       |
 |`07-2.md`  |[Yujin]              | July 4     | July 17      |[Gio]       |
 |`07-3.md`  |[Gio]                | July 2     |              |            |
 |`08.md`    |[Yujin]              | July 4     |              |            |
