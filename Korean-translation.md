@@ -34,7 +34,7 @@
 |`07-1.md`  |[Seok Hoan]          | June 25    | August 5     |[Gio]       |
 |`07-2.md`  |[Yujin]              | July 4     | July 17      |[Gio]       |
 |`07-3.md`  |[Gio]                | July 2     |              |            |
-|`08.md`    |[Yujin]              | July 4     |              |            |
+|`08.md`    |[Yujin]              | July 4     | August 5     |[Gio]       |
 |`08-1.md`  |[Yujin]              | July 4     | July 28      |[Gio]       |
 |`08-2.md`  |[Yujin]              | July 18    | July 28      |[Gio]       |
 |`08-3.md`  |[Yujin]              | July 18    |              |            |
