@@ -12,7 +12,7 @@
 | File name | Translator  | Start date | Publish date | Reviewers  |
 |:----------|:----------- | :--------- | :----------- |:-------    |
 |`README.md`| [wataru]    | 2020/08/03 |              |            |
-|`index.md` |             |            |              |            |
+|`index.md` | [go]        |            |              |            |
 |`01.md`    | [shohei]    |            |              |            |
 |`01-1.md`  | [shohei]    |            |              |            |
 |`01-2.md`  |             |            |              |            |
@@ -76,6 +76,7 @@ Translator links: use "[username]: link" format to keep the readability of the t
 [Wataru]: https://github.com/tarohi24
 [shohei]: https://github.com/shoheiogawa
 [ysaito]: https://github.com/ysaito8015
+[go]: https://github.com/go-inoue
 
 # Terminology conventions
 
