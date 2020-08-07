@@ -126,6 +126,7 @@ cost function | 비용 함수
 cybernetic | 인공두뇌학
 deep-learning | 딥러닝
 dropout | 드롭아웃
+dynamic time warping | 동적 시간 왜곡
 embedding | 임베딩
 energy-based model | 에너지 기반 모델
 ensemble | 앙상블
