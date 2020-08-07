@@ -45,7 +45,7 @@
 |`08-3.md`  |             |            |              |            |
 |`09.md`    |             |            |              |            |
 |`09-1.md`  |             |            |              |            |
-|`09-2.md`  |             |            |              |            |
+|`09-2.md`  | [Xiao]      | 2020/08/08 |              |            |
 |`09-3.md`  |             |            |              |            |
 |`10.md`    |             |            |              |            |
 |`10-1.md`  |             |            |              |            |
@@ -77,6 +77,7 @@ Translator links: use "[username]: link" format to keep the readability of the t
 [shohei]: https://github.com/shoheiogawa
 [ysaito]: https://github.com/ysaito8015
 [go]: https://github.com/go-inoue
+[Xiao]: https://github.com/zuoanqh
 
 # Terminology conventions
 
