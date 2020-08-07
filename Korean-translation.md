@@ -162,6 +162,7 @@ object detection | 객체 탐지
 one-hot | 원-핫
 parameter | 매개 변수
 pattern recognition | 패턴 인식
+penalty term | 벌칙 항, 페널티 항
 perceptron | 퍼셉트론
 pooling | 풀링
 practicum | 실습
@@ -169,6 +170,7 @@ recurrent neural networks | 순환 신경망
 reflection | 반사
 regularization | 규제
 rotation | 로테이션
+relative entropy | 상대 엔트로피
 scaling | 스케일링
 self-supervised learning | 자기지도학습
 scalar | 스칼라
