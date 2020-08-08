@@ -48,8 +48,8 @@ En çok kullanılan kelimeler ve uygun Türkçe karşılıkları buraya eklenebi
 |`11-1.md`  | [Mehmet]            |July 17     | July 18      |            |#412  |       |
 |`11-2.md`  | [Onur]              |            |              |            |      |       |
 |`11-3.md`  | [Onur]              |            |              |            |      |       |
-|`12.md`    | [Murat]             |            |              |            |      |       |
-|`12-1.md`  | [Meva]              |            |              |            |      |       |
+|`12.md`    | [Meva]              |July 20     |July 20       |            |#444  |       |
+|`12-1.md`  | [Meva]              |July 20     |August 8      |            |#444  |       |
 |`12-2.md`  | [yigit]             |            |              |            |      |       |
 |`12-3.md`  |                     |            |              |[Emir]      |      |       |
 |`13.md`    | [Murat]             |            |              |            |      |       |
