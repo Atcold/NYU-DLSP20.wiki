@@ -35,7 +35,7 @@
 | `07-2.md`   | [dbparedes]           | July 26    |              |                |
 | `07-3.md`   | [dbparedes]           | July 26    |              |                |
 | `08.md`     | [victorsergio]        | July 17    |              |                |
-| `08-1.md`   |                       |            |              |                |
+| `08-1.md`   | [LecJackS]            | Augs 08    |              |                |
 | `08-2.md`   |                       |            |              |                |
 | `08-3.md`   | [victorsergio]        | July 17    |              |                |
 | `09.md`     |                       |            |              |                |
