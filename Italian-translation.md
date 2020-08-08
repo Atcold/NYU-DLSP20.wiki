@@ -38,8 +38,8 @@
 |`06-3.md`  | [Alessio]           | April      |              | [Francesca]|      |       |
 |`07.md`    | [Michela]           | April      | May 13       | [Francesca]|      |*Review Approved*|
 |`07-1.md`  | [Michela]           | April      | May 22       | [Francesca]|      |*Review Approved*|
-|`07-2.md`  | [Marco]             | April      | May 05       | [Francesca]| #433 |*reviewed*|
-|`07-3.md`  | [Marco]             | April      | May 05       | [Francesca]| #433 |*reviewed*|
+|`07-2.md`  | [Marco]             | April      | May 05       | [Francesca]|      |*Review Approved*|
+|`07-3.md`  | [Marco]             | April      | May 05       | [Francesca]|      |*Review Approved*|
 |`08-1.md`  | [Marco]             |            | May 17       | [Francesca]| #330 |*reviewable*|
 |`08-2.md`  | [Marco]             |            | May 17       | [Francesca]| #330 |*reviewable*|
 |`08-3.md`  | [Marco]             |            | May 17       | [Francesca]| #330 |*reviewable*|
