@@ -95,7 +95,7 @@ affine transformation |
 (artificial) neural network | 
 autoencoder | 
 autonomous vehicles | 
-backpropagation | 
+backpropagation | 誤差逆伝播法
 batch normalization | 
 bias | 
 chain rule | 
@@ -109,12 +109,12 @@ dropout |
 embedding | 
 energy-based model | 
 ensemble | 
-feature | 
+feature | 特徴
 fire (of neuron) | 
 fully connected layer | 
 fully connected network | 
-gradient | 
-gradient descent| 
+gradient | 勾配
+gradient descent| 勾配降下(法)
 hidden layer | 
 hierarchical representation | 
 image classification | 
@@ -122,14 +122,14 @@ image segmentation |
 inference | 
 Jacobian matrix | 
 Jupyter Notebook | 
-label | 
+label | ラベル
 lane tracking | 
 latent space | 
 layer | 
 layers | 
 lecture part A| 
 logistic regression | 
-loss function | 
+loss function | ロス関数
 Nash equilibrium | 
 natural language understanding | 
 natural language processing | 
@@ -145,10 +145,10 @@ pooling |
 practicum | 
 recurrent neural networks | 
 reflection | 
-regularization | 
+regularization | 正則化
 rotation | 
 scaling | 
-self-supervised learning | 
+self-supervised learning | 自己教師あり学習
 scalar | 
 semantic segmentation | 
 shearing | 
