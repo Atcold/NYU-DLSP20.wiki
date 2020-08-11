@@ -36,25 +36,25 @@
 |`06-1.md`  | [Alessio]           | April 25   | May 8th      | [Francesca]| #445 |*Reviewed*|
 |`06-2.md`  | [Alessio]           | April 25   | August 3th   | [Francesca]| #438 |*reviewable*|
 |`06-3.md`  | [Alessio]           | April 25   | August 9th   | [Francesca]| #438 |            |
-|`07.md`    | [Michela]           | April      | May 13       | [Francesca]|      |*Review Approved*|
-|`07-1.md`  | [Michela]           | April      | May 22       | [Francesca]|      |*Review Approved*|
-|`07-2.md`  | [Marco]             | April      | May 05       | [Francesca]|      |*Review Approved*|
-|`07-3.md`  | [Marco]             | April      | May 05       | [Francesca]|      |*Review Approved*|
+|`07.md`    | [Michela]           | April      | May 13       | [Francesca]|      | Review Approved |
+|`07-1.md`  | [Michela]           | April      | May 22       | [Francesca]|      | Review Approved |
+|`07-2.md`  | [Marco]             | April      | May 05       | [Francesca]|      | Review Approved |
+|`07-3.md`  | [Marco]             | April      | May 05       | [Francesca]|      | Review Approved |
 |`08-1.md`  | [Marco]             |            | May 17       | [Francesca]| #330 |*reviewable*|
 |`08-2.md`  | [Marco]             |            | May 17       | [Francesca]| #330 |*reviewable*|
 |`08-3.md`  | [Marco]             |            | May 17       | [Francesca]| #330 |*reviewable*|
-|`09.md`    | [Marco]             | May 24     | June 12      |            | #347 |       |
-|`09-1.md`  | [Marco]             | May 24     | June 12      |            | #347 |       |
-|`09-2.md`  | [Marco]             | June 24    | June 29      |            | #390 |       |
-|`09-3.md`  | [Marco]             | June 24    | June 29      |            | #390 |       |
+|`09.md`    | [Marco]             | May 24     | June 12      | [Francesca]| #347 |       |
+|`09-1.md`  | [Marco]             | May 24     | June 12      | [Francesca]| #347 |       |
+|`09-2.md`  | [Marco]             | June 24    | June 29      | [Francesca]| #390 |       |
+|`09-3.md`  | [Marco]             | June 24    | June 29      | [Francesca]| #390 |       |
 |`10.md`    | [Marco]             | July 10    |              |            |      |       |
 |`10-1.md`  | [Marco]             |            |              |            |      |       |
 |`10-2.md`  | [Marco]             |            |              |            |      |       |
 |`10-3.md`  | [Marco]             |            |              |            |      |       |
-|`11-1.md`  |                     |            |              |            |      |       |
-|`11.md`    |                     |            |              |            |      |       |
-|`11-2.md`  |                     |            |              |            |      |       |
-|`11-3.md`  |                     |            |              |            |      |       |
+|`11.md`    | [Francesca]         |            |              |            |      |       |
+|`11-1.md`  | [Francesca]         |            |              |            |      |       |
+|`11-2.md`  | [Francesca]         |            |              |            |      |       |
+|`11-3.md`  | [Francesca]         |            |              |            |      |       |
 |`12.md`    | [Francesca]         |            |              |            |      |       |
 |`12-1.md`  | [Francesca]         |            |              |            |      |       |
 |`12-2.md`  | [Francesca]         |            |              |            |      |       |
