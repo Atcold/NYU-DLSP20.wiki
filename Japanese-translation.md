@@ -35,7 +35,7 @@
 |`06-1.md`  |             |            |              |            |
 |`06-2.md`  |             |            |              |            |
 |`06-3.md`  |             |            |              |            |
-|`07.md`    |             |            |              |            |
+|`07.md`    | [shiro]     | 2020/08/11 |              |            |
 |`07-1.md`  |             |            |              |            |
 |`07-2.md`  |             |            |              |            |
 |`07-3.md`  |             |            |              |            |
@@ -78,6 +78,7 @@ Translator links: use "[username]: link" format to keep the readability of the t
 [ysaito]: https://github.com/ysaito8015
 [go]: https://github.com/go-inoue
 [Xiao]: https://github.com/zuoanqh
+[shiro]: https://github.com/t46
 
 # Terminology conventions
 
