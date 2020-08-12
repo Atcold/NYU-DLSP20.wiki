@@ -12,7 +12,7 @@
 | File name | Translator  | Start date | Publish date | Reviewers  |
 |:----------|:----------- | :--------- | :----------- |:-------    |
 |`README.md`| [wataru]    | 2020/08/03 |              |            |
-|`index.md` | [go]        |            |              |            |
+|`index.md` | [go]        | 2020/08/12 |              |            |
 |`01.md`    | [shohei]    |            |              |            |
 |`01-1.md`  | [shohei]    |            |              |            |
 |`01-2.md`  |             |            |              |            |
