@@ -90,7 +90,7 @@ Translator links: use "[username]: link" format to keep the readability of the t
 
 Term| Targeted Japanese
 --- | ---
-activation | 活性
+activation | 活性（activation）
 activation function | 活性化関数
 adaline | アダライン / adaline / ADALINE
 affine transformation | アフィン変換
