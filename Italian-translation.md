@@ -40,13 +40,13 @@
 |`07-1.md`  | [Michela]           | April      | May 22       | [Francesca]|      | Review Approved |
 |`07-2.md`  | [Marco]             | April      | May 05       | [Francesca]|      | Review Approved |
 |`07-3.md`  | [Marco]             | April      | May 05       | [Francesca]|      | Review Approved |
-|`08-1.md`  | [Marco]             |            | May 17       | [Francesca]| #330 |*reviewable*|
-|`08-2.md`  | [Marco]             |            | May 17       | [Francesca]| #330 |*reviewable*|
-|`08-3.md`  | [Marco]             |            | May 17       | [Francesca]| #330 |*reviewable*|
-|`09.md`    | [Marco]             | May 24     | June 12      | [Francesca]| #347 |       |
-|`09-1.md`  | [Marco]             | May 24     | June 12      | [Francesca]| #347 |       |
-|`09-2.md`  | [Marco]             | June 24    | June 29      | [Francesca]| #390 |       |
-|`09-3.md`  | [Marco]             | June 24    | June 29      | [Francesca]| #390 |       |
+|`08-1.md`  | [Marco]             |            | May 17       | [Francesca]|      |*Review in progress*|
+|`08-2.md`  | [Marco]             |            | May 17       | [Francesca]|      |*Review in progress*|
+|`08-3.md`  | [Marco]             |            | May 17       | [Francesca]|      |*Review in progress*|
+|`09.md`    | [Marco]             | May 24     | June 12      | [Francesca]|      |*Review in progress*|
+|`09-1.md`  | [Marco]             | May 24     | June 12      | [Francesca]|      |*Review in progress*|
+|`09-2.md`  | [Marco]             | June 24    | June 29      | [Francesca]|      |*Review in progress*|
+|`09-3.md`  | [Marco]             | June 24    | June 29      | [Francesca]|      |*Review in progress*|
 |`10.md`    | [Marco]             | July 10    |              |            |      |       |
 |`10-1.md`  | [Marco]             |            |              |            |      |       |
 |`10-2.md`  | [Marco]             |            |              |            |      |       |
