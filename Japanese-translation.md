@@ -170,18 +170,18 @@ weighted sum | 重み付き和
 
 Term| Targeted Japanese
 --- | ---
-Alfredo Canziani | 
+Alfredo Canziani | Alfredo Canziani
 Kunihiko Fukishima | 福島邦彦
-Yann Lecun | 
+Yann Lecun | Yann Lecun
 
 ## Proper Noun
 
 Term| Targeted Japanese
 --- | ---
-Anaconda | 
-Miniconda | 
-PyTorch | 
-Python | 
+Anaconda | Anaconda
+Miniconda | Miniconda
+PyTorch | PyTorch
+Python | Python
 
 ## Do not translate
 
