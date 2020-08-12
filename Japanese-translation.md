@@ -22,7 +22,7 @@
 |`02-2.md`  |             |            |              |            |
 |`02-3.md`  |             |            |              |            |
 |`03.md`    |             |            |              |            |
-|`03-1.md`  |             |            |              |            |
+|`03-1.md`  | [tshino]    | 2020/08/12 |              |            |
 |`03-2.md`  |             |            |              |            |
 |`03-3.md`  |             |            |              |            |
 |`04.md`    |             |            |              |            |
@@ -79,6 +79,7 @@ Translator links: use "[username]: link" format to keep the readability of the t
 [go]: https://github.com/go-inoue
 [Xiao]: https://github.com/zuoanqh
 [shiro]: https://github.com/t46
+[tshino]: https://github.com/t-shinozaki
 
 # Terminology conventions
 
