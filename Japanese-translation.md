@@ -90,81 +90,81 @@ Translator links: use "[username]: link" format to keep the readability of the t
 
 Term| Targeted Japanese
 --- | ---
-activation | 
-activation function | 
-adaline | 
-affine transformation | 
-(artificial) neural network | 
-autoencoder | 
-autonomous vehicles | 
+activation | 活性
+activation function | 活性化関数
+adaline | アダライン / adaline / ADALINE
+affine transformation | アフィン変換
+(artificial) neural network | （人工）ニューラルネットワーク
+autoencoder | オートエンコーダー（自己符号化器）
+autonomous vehicles | 自動運転車
 backpropagation | 誤差逆伝播法
-batch normalization | 
-bias | 
-chain rule | 
-computer vision | 
-contrast normalization | 
-convolution | 
-cost function | 
+batch normalization | バッチ正規化（batch normalization）
+bias | バイアス
+chain rule | 連鎖律
+computer vision | コンピュータービジョン
+contrast normalization | コントラスト正規化（contrast normalization）
+convolution | 畳み込み
+cost function | コスト関数
 cybernetic | 
-deep-learning | 
-dropout | 
-embedding | 
-energy-based model | 
-ensemble | 
+deep-learning | 深層学習（ディープラーニング）
+dropout | ドロップアウト
+embedding | 埋め込み
+energy-based model | エネルギーベースモデル
+ensemble | アンサンブル
 feature | 特徴
-fire (of neuron) | 
-fully connected layer | 
-fully connected network | 
+fire (of neuron) | 発火
+fully connected layer | 全結合層
+fully connected network | 全結合ネットワーク
 gradient | 勾配
 gradient descent| 勾配降下(法)
-hidden layer | 
-hierarchical representation | 
-image classification | 
-image segmentation | 
-inference | 
-Jacobian matrix | 
-Jupyter Notebook | 
+hidden layer | 隠れ層
+hierarchical representation | 階層的表現
+image classification | 画像分類
+image segmentation | 画像セグメンテーション
+inference | 推論
+Jacobian matrix | ヤコビ行列
+Jupyter Notebook | Jupyter Notebook
 label | ラベル
 lane tracking | 
-latent space | 
-layer | 
-layers | 
-lecture part A| 
-logistic regression | 
-loss function | ロス関数
-Nash equilibrium | 
-natural language understanding | 
-natural language processing | 
-nearest neighbor | 
-non-maximum suppression | 
-norm | 
-object detection | 
-one-hot | 
-parameter | 
-pattern recognition | 
-perceptron | 
-pooling | 
+latent space | 潜在空間
+layer | 層
+layers | 層
+lecture part A| レクチャーパートA
+logistic regression | ロジスティック回帰
+loss function | ロス関数（損失関数）
+Nash equilibrium | ナッシュ均衡
+natural language understanding | 自然言語理解
+natural language processing | 自然言語処理
+nearest neighbor | 最近傍
+non-maximum suppression | non-maximum suppression
+norm | ノルム
+object detection | 物体検出
+one-hot | one-hot
+parameter | パラメーター
+pattern recognition | パターン認識
+perceptron | パーセプトロン
+pooling | プーリング
 practicum | 
-recurrent neural networks | 
+recurrent neural networks | リカレントニューラルネットワーク（再帰的ニューラルネットワーク）
 reflection | 
 regularization | 正則化
-rotation | 
+rotation | 回転
 scaling | 
 self-supervised learning | 自己教師あり学習
-scalar | 
-semantic segmentation | 
+scalar | スカラー
+semantic segmentation | セマンティックセグメンテーション
 shearing | 
-softmax, soft (arg)max | 
-speech recognition | 
-stochastic gradient descent | 
-supervised learning | 
-tensor | 
-translation | 
-trajectory | 
-unsupervised learning | 
-visual cortex | 
-weight | 
-weighted sum | 
+softmax, soft (arg)max | ソフトマックス
+speech recognition | 音声認識
+stochastic gradient descent | 確率的勾配降下法
+supervised learning | 教師あり学習
+tensor | テンソル 
+translation | 変換
+trajectory | 軌跡
+unsupervised learning | 教師なし学習
+visual cortex | 視覚野
+weight | 重み
+weighted sum | 重み付き和
 
 ## Names of people
 
