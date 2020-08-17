@@ -76,7 +76,7 @@ Translator links: use "[username]: link" format to keep the readability of the t
 [AndresCastro]: https://github.com/andrescastro-itm
 [Manuel Piñar-Molina]: https://github.com/manuelpinar
 [Mauricio Oliveto]: https://github.com/olivetom
-[marylicious]:https://github.com/marylicious
+[mvortizr]:https://github.com/mvortizr
 [dbparedes]:https://github.com/dbparedes
 
 # Terminology conventions
