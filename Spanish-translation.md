@@ -36,11 +36,11 @@
 | `07-3.md`   | [dbparedes]           | July 26    |              |                |
 | `08.md`     | [victorsergio]        | July 17    |              |                |
 | `08-1.md`   | [LecJackS]            | Augs 08    |              |                |
-| `08-2.md`   |                       |            |              |                |
+| `08-2.md`   | [mvortizr]            | Aug 17     |              |                |
 | `08-3.md`   | [victorsergio]        | July 17    |              |                |
-| `09.md`     |                       |            |              |                |
-| `09-1.md`   |                       |            |              |                |
-| `09-2.md`   |                       |            |              |                |
+| `09.md`     | [mvortizr]            | Aug 17     |              |                |
+| `09-1.md`   | [mvortizr]            | Aug 17     |              |                |
+| `09-2.md`   | [mvortizr]            | Aug 17     |              |                |
 | `09-3.md`   |                       |            |              |                |
 | `10.md`     |                       |            |              |                |
 | `10-1.md`   |                       |            |              |                |
