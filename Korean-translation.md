@@ -55,7 +55,7 @@
 |`12-2.md`  |[Jieun]              | July 21    |              |            |
 |`12-3.md`  |[Jieun]              | July 21    |              |            |
 |`13.md`    |[SeungHeon]          | July 17    |              |            |
-|`13-1.md`  |                     | July 17    |              |            |
+|`13-1.md`  |[Seok Hoan]          | Aug 17     |              |            |
 |`13-2.md`  |                     |            |              |            |
 |`13-3.md`  |                     |            |              |            |
 |`14.md`    |[Yujin]              | July 18    | August 9     |[Gio]       |
