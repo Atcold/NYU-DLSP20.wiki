@@ -1,0 +1,51 @@
+<!--
+1. Please keep forms in alphabetical order.
+-->
+
+### Gudelines for reviews:
+
+
+- Try to keep the translation of terms consistent with the #Terms table below. If you're unsure about a translation, ask on Slack, have no fear :)
+- After having completed the review, create another Pull Request. Write the PR number in the *Notes* column of the workload distribution, like so "*Reviewed (#000)*". When the PR is approved, write **Review approved** in the same column.
+
+# Workload distribution
+
+| File name | Translate           | Start Date | Publish Date | Reviewers  | PR   | Notes |
+|:----------|:-----------         |:-----------|:-----------  |:-------    |:---- |:----- |
+|`README.md`|                     | August     |              |            |      |       |
+|`index.md` |                     | August     |              |            |      |       |
+
+
+<!--
+Translator links: use "[username]: link" format to keep the readability of the table above.
+-->
+
+[Abdo]: https://github.com/abdelwahedkhamis
+
+
+
+# Terminology conventions
+
+## Rules
+
+```
+# الإختصارات لا تستبدل
+CNN -> CNN
+
+# أضف الأقواس عند إستخدام المصطلح لأول مره
+Recurrent neural nets -> الشبكات العصبيه الدوريه(RNN, Recurrent Neural Network)
+
+```
+
+## Terms
+
+Term| Translation
+--- | ---
+activation | التنشيط
+
+
+
+
+Term| Explanation
+--- | ---
+RNN | Recurrent Neural Network
