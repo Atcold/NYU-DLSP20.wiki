@@ -22,7 +22,7 @@ Translator links: use "[username]: link" format to keep the readability of the t
 -->
 
 [Abdo]: https://github.com/abdelwahedkhamis
-[Anass]: https://github.com/anasselhoud
+[AnassElhoud] : https://github.com/anasselhoud
 
 
 
