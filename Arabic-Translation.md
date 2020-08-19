@@ -14,7 +14,7 @@
 |:----------|:-----------         |:-----------|:-----------  |:-------    |:---- |:----- |
 |`README.md`|                     | August     |              |            |      |       |
 |`index.md` |                     | August     |              |            |      |       |
-|`01.md` | [AnassElhoud]                     | August 20     |              |            |      |       |
+|`01.md` | [Anass]                     | August 20     |              |            |      |       |
 
 
 <!--
@@ -22,7 +22,7 @@ Translator links: use "[username]: link" format to keep the readability of the t
 -->
 
 [Abdo]: https://github.com/abdelwahedkhamis
-[AnassElhoud] : https://github.com/anasselhoud
+[Anass] : https://github.com/anasselhoud
 
 
 
