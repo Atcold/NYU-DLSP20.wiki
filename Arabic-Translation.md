@@ -14,6 +14,7 @@
 |:----------|:-----------         |:-----------|:-----------  |:-------    |:---- |:----- |
 |`README.md`|                     | August     |              |            |      |       |
 |`index.md` |                     | August     |              |            |      |       |
+|`01.md` | [Anass]                     | August 20     |              |            |      |       |
 
 
 <!--
@@ -21,6 +22,7 @@ Translator links: use "[username]: link" format to keep the readability of the t
 -->
 
 [Abdo]: https://github.com/abdelwahedkhamis
+[Anass]: https://github.com/anasselhoud
 
 
 
@@ -42,6 +44,7 @@ Recurrent neural nets -> الشبكات العصبيه الدوريه(RNN, Recur
 Term| Translation
 --- | ---
 activation | التنشيط
+Autoencoder | المشفر التلقائي
 
 
 
