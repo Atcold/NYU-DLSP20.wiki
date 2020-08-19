@@ -12,7 +12,7 @@
 
 | File name | Translate           | Start Date | Publish Date | Reviewers  | PR   | Notes |
 |:----------|:-----------         |:-----------|:-----------  |:-------    |:---- |:----- |
-|`README.md`|                     | August     |              |            |      |       |
+|`README.md`|  [Anass Elhoud]                    | August 20     |              |            |      |       |
 |`index.md` |                     | August     |              |            |      |       |
 |`01.md` | [Anass Elhoud]                     | August 20     |              |            |      |       |
 
@@ -45,6 +45,9 @@ Term| Translation
 --- | ---
 activation | التنشيط
 Autoencoder | المشفر التلقائي
+Gradient descent Algorithm | خوارزمية أصل التدرج
+
+
 
 
 
@@ -52,3 +55,4 @@ Autoencoder | المشفر التلقائي
 Term| Explanation
 --- | ---
 RNN | Recurrent Neural Network
+CNN | Convolutional Neural Network
