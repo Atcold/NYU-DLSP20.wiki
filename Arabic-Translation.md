@@ -20,6 +20,7 @@
 |`01-3.md` | [Reem AlYami]         | August 20  |              |            |      |       |
 |`03-1.md` | [Ebtesam J. Alqahtani]| August 21  |              |            |      |       |
 |`03-2.md` |[Mohamed Adel Musallam]| August 20  |              |            |      |       |
+|`05-1.md` |[Wejdan AlOtaibi]      | August 21  |              |            |      |       |
 
 <!--
 Translator links: use "[username]: link" format to keep the readability of the table above.
