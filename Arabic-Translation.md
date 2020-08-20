@@ -47,7 +47,7 @@ Recurrent neural nets -> الشبكات العصبيه الدوريه(RNN, Recur
 
 Term| Translation
 --- | ---
-activation | التنشيط
+Activation function | دالة التفعيل 
 Autoencoder | المشفر التلقائي
 Gradient descent Algorithm | خوارزمية الإنحدارالتدريجي
 
