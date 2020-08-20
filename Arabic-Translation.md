@@ -49,7 +49,7 @@ Term| Translation
 --- | ---
 activation | التنشيط
 Autoencoder | المشفر التلقائي
-Gradient descent Algorithm | خوارزمية أصل التدرج
+Gradient descent Algorithm | خوارزمية الإنحدارالتدريجي
 
 
 
