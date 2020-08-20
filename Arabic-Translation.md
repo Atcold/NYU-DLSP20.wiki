@@ -54,6 +54,7 @@ Learning rate | معدل التعلم
 Autoencoder | المشفر التلقائي
 Gradient descent Algorithm | خوارزمية الإنحدارالتدريجي
 Backpropagation | الانتشار الخلفي
+Backpropagation | الانتشار الرَّجعيّ للأخطاء
 Dropout | الإسقاط
 Convolution neural nets | الشبكات العصبية الالتفافية
 visual cortex |   القشرة البصرية \ اللحاء البصري
