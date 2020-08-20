@@ -20,6 +20,7 @@
 |`01-3.md` | [Reem AlYami]         | August 20  |              |            |      |       |
 |`02.md` | [Muhammed Abogazia]         | August 20  |              |            |      |       |
 |`02-1.md` | [Jafar Albadarneh]         | August 21  |              |            |      |       |
+|`02-2.md` |    [Ahmed Shahin]     | August 21  |              |            |      |       |
 |`03-1.md` | [Ebtesam J. Alqahtani]| August 21  |              |            |      |       |
 |`03-2.md` |[Mohamed Adel Musallam]| August 20  |              |            |      |       |
 |`04.md` |[Ahmed Alhassan]| August 20  |              |            |      |       |
