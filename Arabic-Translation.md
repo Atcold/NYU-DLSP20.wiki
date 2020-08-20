@@ -15,10 +15,9 @@
 |`README.md`|  [Anass Elhoud]      | August 20  |              |            |      |       |
 |`index.md` |                      | August     |              |            |      |       |
 |`01.md` | [Anass Elhoud]          | August 20  |              |            |      |       |
+|`01-1.md` | [Haya Alsharif]       | August 20  |              |            |      |       |
+|`01-3.md` | [Reem AlYami]         | August 20  |              |            |      |       |
 |`03-1.md` | [Ebtesam J. Alqahtani]| August 21  |              |            |      |       |
-|`01-1.md` | [Haya Alsharif]  | August 20     |              |            |      |       |
-|`01-3.md` | [Reem AlYami]  | August 20     |              |            |      |       |
-
 <!--
 Translator links: use "[username]: link" format to keep the readability of the table above.
 -->
