@@ -10,11 +10,12 @@
 
 # Workload distribution
 
-| File name | Translate           | Start Date | Publish Date | Reviewers  | PR   | Notes |
-|:----------|:-----------         |:-----------|:-----------  |:-------    |:---- |:----- |
-|`README.md`|  [Anass Elhoud]                    | August 20     |              |            |      |       |
-|`index.md` |                     | August     |              |            |      |       |
-|`01.md` | [Anass Elhoud]                     | August 20     |              |            |      |       |
+| File name | Translate            | Start Date | Publish Date | Reviewers  | PR   | Notes |
+|:----------|:-----------          |:-----------|:-----------  |:-------    |:---- |:----- |
+|`README.md`|  [Anass Elhoud]      | August 20  |              |            |      |       |
+|`index.md` |                      | August     |              |            |      |       |
+|`01.md` | [Anass Elhoud]          | August 20  |              |            |      |       |
+|`03-1.md` | [Ebtesam J. Alqahtani]| August 21  |              |            |      |       |
 |`01-1.md` | [Haya Alsharif]  | August 20     |              |            |      |       |
 |`01-3.md` | [Reem AlYami]  | August 20     |              |            |      |       |
 
