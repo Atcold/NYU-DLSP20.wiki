@@ -16,6 +16,7 @@
 |`index.md` |    [Anass Elhoud]                | August  20   |              |            |      |       |
 |`01.md` | [Anass Elhoud]          | August 20  |              |            |      |       |
 |`01-1.md` | [Haya Alsharif]       | August 20  |              |            |      |       |
+|`01-2.md` |    [Ahmed Shahin]     | August 20  |              |            |      |       |
 |`01-3.md` | [Reem AlYami]         | August 20  |              |            |      |       |
 |`03-1.md` | [Ebtesam J. Alqahtani]| August 21  |              |            |      |       |
 |`03-2.md` |[Mohamed Adel Musallam]| August 20  |              |            |      |       |
@@ -29,6 +30,7 @@ Translator links: use "[username]: link" format to keep the readability of the t
 [Haya Alsharif]: https://github.com/hayaalsh
 [Reem AlYami]: https://github.com/reemalyami.
 [Mohamed Adel Musallam]: https://github.com/ElJAZRY
+[Ahmed Shahin]: https://github.com/ahmedhshahin
 
 # Terminology conventions
 
