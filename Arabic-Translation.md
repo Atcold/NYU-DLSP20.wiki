@@ -55,7 +55,7 @@ Backpropagation | الانتشار الخلفي
 Dropout | الإسقاط
 Convolution neural nets | الشبكات العصبية الالتفافية
 visual cortex |   القشرة البصرية \ اللحاء البصري
-
+Layer | طبقة
 
 
 
