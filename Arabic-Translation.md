@@ -16,7 +16,7 @@
 |`index.md` |                     | August     |              |            |      |       |
 |`01.md` | [Anass Elhoud]                     | August 20     |              |            |      |       |
 |`01-1.md` | [Haya Alsharif]  | August 20     |              |            |      |       |
-
+|`01-3.md` | [Reem AlYami]  | August 20     |              |            |      |       |
 
 <!--
 Translator links: use "[username]: link" format to keep the readability of the table above.
@@ -25,7 +25,7 @@ Translator links: use "[username]: link" format to keep the readability of the t
 [Abdo]: https://github.com/abdelwahedkhamis
 [Anass Elhoud]: https://github.com/anasselhoud
 [Haya Alsharif]: https://github.com/hayaalsh
-
+[Reem AlYami]: https://github.com/reemalyami
 
 # Terminology conventions
 
