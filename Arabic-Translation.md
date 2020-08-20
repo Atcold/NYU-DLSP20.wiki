@@ -53,8 +53,8 @@ Autoencoder | المشفر التلقائي
 Gradient descent Algorithm | خوارزمية الإنحدارالتدريجي
 Backpropagation | الانتشار الخلفي
 Dropout | الإسقاط
-
-
+Convolution neural nets | الشبكات العصبيه الالتفافية
+visual cortex |   القشرة البصرية \ اللحاء البصري
 
 
 
