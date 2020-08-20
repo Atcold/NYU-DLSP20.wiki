@@ -19,7 +19,7 @@
 |`01-2.md` |    [Ahmed Shahin]     | August 20  |              |            |      |       |
 |`01-3.md` | [Reem AlYami]         | August 20  |              |            |      |       |
 |`02.md` | [Muhammed Abogazia]         | August 20  |              |            |      |       |
-|`02-1.md` | [Jafar Albadarneh]         | August 20  |              |            |      |       |
+|`02-1.md` | [Jafar Albadarneh]         | August 21  |              |            |      |       |
 |`03-1.md` | [Ebtesam J. Alqahtani]| August 21  |              |            |      |       |
 |`03-2.md` |[Mohamed Adel Musallam]| August 20  |              |            |      |       |
 |`05-1.md` |[Wejdan AlOtaibi](https://github.com/WejdanAlOtaibi)      | August 21  |              |            |      |       |
