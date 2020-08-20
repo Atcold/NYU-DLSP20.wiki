@@ -68,3 +68,4 @@ Term| Explanation
 --- | ---
 RNN | Recurrent Neural Network
 CNN | Convolutional Neural Network
+GPU | Graphics Processing Unit
