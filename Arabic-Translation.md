@@ -74,6 +74,7 @@ Semantic Segmentation | التقسيم الدلالي
 Support Vector Machines | المتجهات المتوازية
 overfitting | فرط التخصيص
 pooling | تجميع
+Stride | خطوة انتقالية
 
 
 
