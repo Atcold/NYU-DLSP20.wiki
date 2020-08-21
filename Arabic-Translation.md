@@ -71,6 +71,7 @@ visual cortex |   القشرة البصرية \ اللحاء البصري
 Layer | طبقة
 Semantic Segmentation | التجزئة الدلالية
 overfitting | فرط التخصيص
+pooling | تجميع
 
 
 
