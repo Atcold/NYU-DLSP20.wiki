@@ -26,6 +26,8 @@
 |`04.md` |[Ahmed Alhassan]| August 20  |              |            |      |       |
 |`04-1.md` |[Ahmed Alhassan]| August 20  |              |            |      |       |
 |`05-1.md` |[Wejdan AlOtaibi](https://github.com/WejdanAlOtaibi)      | August 21  |              |            |      |       |
+|`06.md` |[Abdo]| August 21  |              |            |      |       |
+|`06-1.md` |[Abdo]| August 21  |              |            |      |       |
 
 <!--
 Translator links: use "[username]: link" format to keep the readability of the table above.
