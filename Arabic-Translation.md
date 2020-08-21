@@ -36,7 +36,7 @@ Translator links: use "[username]: link" format to keep the readability of the t
 [Abdo]: https://github.com/abdelwahedkhamis
 [Anass Elhoud]: https://github.com/anasselhoud
 [Haya Alsharif]: https://github.com/hayaalsh
-[Reem AlYami]: https://github.com/reemalyami.
+[Reem AlYami]: https://github.com/reemalyami
 [Mohamed Adel Musallam]: https://github.com/ElJAZRY
 [Ahmed Shahin]: https://github.com/ahmedhshahin
 [Muhammed Abogazia]: https://github.com/abogaziah
