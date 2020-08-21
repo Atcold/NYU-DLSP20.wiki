@@ -53,6 +53,7 @@ CNN -> CNN
 # أضف الأقواس عند إستخدام المصطلح لأول مره
 Recurrent neural nets -> الشبكات العصبيه الدوريه(RNN, Recurrent Neural Network)
 
+Support Vector Machines -> المتجهات المتوازية (SVMs, Support Vector Machines)
 ```
 
 ## Terms
@@ -69,7 +70,7 @@ Dropout | الإسقاط
 Convolution neural nets | الشبكات العصبية الالتفافية
 visual cortex |   القشرة البصرية \ اللحاء البصري
 Layer | طبقة
-Semantic Segmentation | التجزئة الدلالية
+Semantic Segmentation | التقسيم الدلالي
 overfitting | فرط التخصيص
 pooling | تجميع
 
@@ -81,3 +82,4 @@ Term| Explanation
 RNN | Recurrent Neural Network
 CNN | Convolutional Neural Network
 GPU | Graphics Processing Unit
+SVM | Support Vector Machines
