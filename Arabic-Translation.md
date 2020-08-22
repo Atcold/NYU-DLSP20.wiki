@@ -77,7 +77,7 @@ Support Vector Machines | المتجهات المتوازية
 overfitting | فرط التخصيص
 pooling | تجميع
 Stride | خطوة انتقالية
-
+Shift equivariance | إزاحة متساوية التغير
 
 
 
