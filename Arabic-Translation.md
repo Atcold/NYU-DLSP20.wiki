@@ -21,6 +21,7 @@
 |`02.md` | [Muhammed Abogazia]         | August 20  |              |            | #467 |       |
 |`02-1.md` | [Jafar Albadarneh]         | August 21  |              |            |      |       |
 |`02-2.md` |    [Ahmed Shahin]     | August 21  |              |            |      |       |
+|`03.md` | [Aissam Out]| August 22  |              |            |      |       |
 |`03-1.md` | [Ebtesam J. Alqahtani]| August 21  |              |            |      |       |
 |`03-2.md` |[Mohamed Adel Musallam]| August 20  |              |            |      |       |
 |`04.md` |[Ahmed Alhassan]| August 20  |              |            |      |       |
@@ -42,6 +43,7 @@ Translator links: use "[username]: link" format to keep the readability of the t
 [Muhammed Abogazia]: https://github.com/abogaziah
 [Jafar Albadarneh]: https://github.com/jafar-albadarneh
 [Ahmed Alhassan]: https://github.com/Ahmed-5
+[Aissam Out]: https://github.com/aissam-out
 # Terminology conventions
 
 ## Rules
