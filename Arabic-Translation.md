@@ -29,6 +29,7 @@
 |`05-1.md` |[Wejdan AlOtaibi](https://github.com/WejdanAlOtaibi)      | August 21  |              |            |      |       |
 |`06.md` |[Abdo]| August 21  |              |            |      |       |
 |`06-1.md` |[Abdo]| August 21  |              |            |      |       |
+|`05.md` |    [Ala Alsanabani]     | August 22  |  August 22   |            | #471 |       |
 
 <!--
 Translator links: use "[username]: link" format to keep the readability of the table above.
@@ -44,6 +45,8 @@ Translator links: use "[username]: link" format to keep the readability of the t
 [Jafar Albadarneh]: https://github.com/jafar-albadarneh
 [Ahmed Alhassan]: https://github.com/Ahmed-5
 [Aissam Out]: https://github.com/aissam-out
+[Ala Alsanabani]: https://github.com/Alsanabani
+
 # Terminology conventions
 
 ## Rules
