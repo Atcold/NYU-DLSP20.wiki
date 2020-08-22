@@ -18,7 +18,7 @@
 |`01-1.md` | [Haya Alsharif]       | August 20  |              |            |      |       |
 |`01-2.md` |    [Ahmed Shahin]     | August 20  |  August 20   |            | #463 |       |
 |`01-3.md` | [Reem AlYami]         | August 20  |              |            |      |       |
-|`02.md` | [Muhammed Abogazia]         | August 20  |              |            |      |       |
+|`02.md` | [Muhammed Abogazia]         | August 20  |              |            | #467 |       |
 |`02-1.md` | [Jafar Albadarneh]         | August 21  |              |            |      |       |
 |`02-2.md` |    [Ahmed Shahin]     | August 21  |              |            |      |       |
 |`03-1.md` | [Ebtesam J. Alqahtani]| August 21  |              |            |      |       |
