@@ -53,12 +53,12 @@ En çok kullanılan kelimeler ve uygun Türkçe karşılıkları buraya eklenebi
 |`12-2.md`  | [yigit]             |            |              |            |      |       |
 |`12-3.md`  | [Meva]              |            |              |[Emir]      |      |       |
 |`13.md`    | [Murat]             |            |              |            |      |       |
-|`13-1.md`  | [Emir]              |            |              |            |      |       |
-|`13-2.md`  | [Emir]              |            |              |            |      |       |
-|`13-3.md`  | [Emir]              |            |              |            |      |       |
+|`13-1.md`  | [Emir]              |August 15   |August 24     |            |      |       |
+|`13-2.md`  | [Emir]              |August 24   |August 30     |            |      |       |
+|`13-3.md`  | [Emir]              |August 15   |August 22     |            |#468  |       |
 |`14.md`    | [Murat]             |            |              |            |      |       |
-|`14-1.md`  | [Emir]              |            |              |            |      |       |
-|`14-2.md`  | [Emir]              |            |              |            |      |       |
+|`14-1.md`  | [Emir]              |August 22   |August 23     |            |#475  |       |
+|`14-2.md`  | [Emir]              |August 22   |August 23     |            |#475  |       |
 |`14-3.md`  |                     |            |              |            |      |       |
 
 <!--
