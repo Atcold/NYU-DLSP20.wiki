@@ -46,15 +46,15 @@
 |`10-1.md`  |[SeungHeon]          | August 15  |              |            |
 |`10-2.md`  |[SeungHeon]          | August 17  |              |            |
 |`10-3.md`  |                     |            |              |            |
-|`11.md`    |[Jinwoo]             | July 18    |              |            |
+|`11.md`    |[Jinwoo]             | July 18    |August 23     |[Gio]       |
 |`11-1.md`  |[Jinwoo]             | August 01  |              |            |
 |`11-2.md`  |                     |            |              |            |
 |`11-3.md`  |                     |            |              |            |
-|`12.md`    |[Jieun]              | July 18    |              |            |
-|`12-1.md`  |[Jieun]              | July 18    |              |            |
-|`12-2.md`  |[Jieun]              | July 21    |              |            |
-|`12-3.md`  |[Jieun]              | July 21    |              |            |
-|`13.md`    |[SeungHeon]          | July 17    |              |            |
+|`12.md`    |[Jieun]              | July 18    |August 23     |[Gio]       |
+|`12-1.md`  |[Jieun]              | July 18    |August 23     |[Gio]       |
+|`12-2.md`  |[Jieun]              | July 21    |August 23     |[Gio]       |
+|`12-3.md`  |[Jieun]              | July 21    |August 23     |[Gio]       |
+|`13.md`    |[SeungHeon]          | July 17    |              |[atcold]    |
 |`13-1.md`  |[Seok Hoan]          | Aug 17     |              |            |
 |`13-2.md`  |                     |            |              |            |
 |`13-3.md`  |                     |            |              |            |
