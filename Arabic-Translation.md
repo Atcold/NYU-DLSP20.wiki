@@ -23,7 +23,7 @@
 |`02-2.md` |    [Ahmed Shahin]     | August 21  |              |            |      |       |
 |`03.md` | [Aissam Out]| August 22  |              |            | #469 |       |
 |`03-1.md` | [Ebtesam J. Alqahtani]| August 21  |              |            |      |       |
-|`03-2.md` |[Mohamed Adel Musallam]| August 20  |              |  #476       |      |       |
+|`03-2.md` |[Mohamed Adel Musallam]| August 20  |              |        |     #476  |       |
 |`04.md` |[Ahmed Alhassan]| August 20  |  August 22  |            | #470 |       |
 |`04-1.md` |[Ahmed Alhassan]| August 20  | August 22  |            | #470 |       |
 |`05-1.md` |[Wejdan AlOtaibi](https://github.com/WejdanAlOtaibi)      | August 21  |              |            |      |       |
