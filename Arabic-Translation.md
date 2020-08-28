@@ -87,7 +87,8 @@ Stride | خطوة انتقالية
 Shift | إزاحة 
 Shift equivariance | إزاحة متساوية التغير
 mini-batching | التحزيم الصغير 
-
+Stochastic Gradient Ascent | صعود تدريجي عشوائي
+Stochastic Gradient Descent | نزول تدريجي عشوائي
 
 Term| Explanation
 --- | ---
@@ -95,3 +96,5 @@ RNN | Recurrent Neural Network
 CNN | Convolutional Neural Network
 GPU | Graphics Processing Unit
 SVM | Support Vector Machines
+SGA | Stochastic Gradient Ascent
+SGD | Stochastic Gradient Descent
