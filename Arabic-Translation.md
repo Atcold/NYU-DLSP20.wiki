@@ -86,7 +86,7 @@ pooling | تجميع
 Stride | خطوة انتقالية
 Shift | إزاحة 
 Shift equivariance | إزاحة متساوية التغير
-
+mini-batching | التحزيم الصغير 
 
 
 Term| Explanation
