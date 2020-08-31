@@ -51,7 +51,7 @@ Translator links: use "[username]: link" format to keep the readability of the t
 [Aissam Out]: https://github.com/aissam-out
 [Ala Alsanabani]: https://github.com/Alsanabani
 [Mohammed Almakki]: https://github.com/MohamedAlmaki
-[Abdullah Alahmad]: (https://github.com/abdullah852) 
+[Abdullah Alahmad]: https://github.com/abdullah852
 
 # Terminology conventions
 
