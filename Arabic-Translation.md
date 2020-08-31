@@ -33,7 +33,7 @@
 |`05.md` |    [Ala Alsanabani]     | August 22  |              |            | #471 |       |
 |`05-2.md` |    [Mohammed Almakki]     | August 24  |              |            |  |       |
 |`05-3.md` |    [Mohammed Almakki]     | August 24  |              |            |  |       |
-|`07.md` |[Abdullah Alahmad](https://github.com/abdullah852)      | August 31  |              |            |      |       |
+|`07.md` |[Abdullah Alahmad]      | August 31  |              |            |      |       |
 
 <!--
 Translator links: use "[username]: link" format to keep the readability of the table above.
@@ -51,6 +51,7 @@ Translator links: use "[username]: link" format to keep the readability of the t
 [Aissam Out]: https://github.com/aissam-out
 [Ala Alsanabani]: https://github.com/Alsanabani
 [Mohammed Almakki]: https://github.com/MohamedAlmaki
+[Abdullah Alahmad]: (https://github.com/abdullah852) 
 
 # Terminology conventions
 
