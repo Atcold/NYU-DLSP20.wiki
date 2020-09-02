@@ -51,7 +51,7 @@ En çok kullanılan kelimeler ve uygun Türkçe karşılıkları buraya eklenebi
 |`12.md`    | [Meva]              |July 20     |July 20       |            |#444  |       |
 |`12-1.md`  | [Meva]              |July 20     |August 8      |            |#444  |       |
 |`12-2.md`  | [yigit]             |            |              |            |      |       |
-|`12-3.md`  | [Meva]              |            |              |[Emir]      |      |       |
+|`12-3.md`  | [Meva]              |August 9    |September 2   |[Emir]      |      |       |
 |`13.md`    | [Murat]             |            |              |            |      |       |
 |`13-1.md`  | [Emir]              |August 15   |August 24     |            |      |       |
 |`13-2.md`  | [Emir]              |August 24   |August 30     |            |      |       |
