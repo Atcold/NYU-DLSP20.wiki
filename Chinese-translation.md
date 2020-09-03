@@ -6,25 +6,25 @@
 
 | File name | Translator          | Start date | Publish date | Reviewers  |
 |:----------|:-----------         | :--------- | :----------- |:-------    |
-|`README.md`|[jiqihumanR]         |||[Mingyang]  |
-|`index.md` |[Mingyang]           |||           |||
-|`01.md`    |[Mingyang]           |||[jiqihumanR]|
-|`01-1.md`  |[lejinghu], [Mingyang]|||[zhounan]   |
-|`01-2.md`  |[jiqihumanR]         |||[lejinghu]  |
-|`01-3.md`  |[titusjgr]           |||[Lin]       |
-|`02.md`    |[Matt]               |||[Yusu]      |
-|`02-1.md`  |[eric]               |||[Mingyang]  |
-|`02-2.md`  |[titusjgr]           |||[Shengkun Tang]|
-|`02-3.md`  |[titusjgr]           |||[Shengkun Tang]|
-|`03.md`    |[jiqihumanR]         |            |||
-|`03-1.md`  |[jiqihumanR]         |            |||
-|`03-2.md`  |[Mingyang]           |            |||
-|`03-3.md`  |[Matt]               |            |||
-|`04.md`    |[jiqihumanR]         |            |||
-|`04-1.md`  |[jiqihumanR]         |            |||
-|`05.md`    |[Shengkun Tang]      |            |||
-|`05-1.md`  |[Shengkun Tang]      |            |||
-|`05-2.md`  |[Harry Yang]         |            |||
+|`README.md`|[jiqihumanR]         ||[x]|[Mingyang]  |
+|`index.md` |[Mingyang]           ||[x]|           |||
+|`01.md`    |[Mingyang]           ||[x]|[jiqihumanR]|
+|`01-1.md`  |[lejinghu], [Mingyang]||[x]|[zhounan]   |
+|`01-2.md`  |[jiqihumanR]         ||[x]|[lejinghu]  |
+|`01-3.md`  |[titusjgr]           ||[x]|[Lin]       |
+|`02.md`    |[Matt]               ||[x]|[Yusu]      |
+|`02-1.md`  |[eric]               ||[x]|[Mingyang]  |
+|`02-2.md`  |[titusjgr]           ||[x]|[Shengkun Tang]|
+|`02-3.md`  |[titusjgr]           ||[x]|[Shengkun Tang]|
+|`03.md`    |[jiqihumanR]         |            |[x]||
+|`03-1.md`  |[jiqihumanR]         |            |[x]||
+|`03-2.md`  |[Mingyang]           |            |[x]||
+|`03-3.md`  |[Matt]               |            |[x]||
+|`04.md`    |[jiqihumanR]         |            |[x]||
+|`04-1.md`  |[jiqihumanR]         |            |[x]||
+|`05.md`    |[Shengkun Tang]      |            |[x]||
+|`05-1.md`  |[Shengkun Tang]      |            |[x]||
+|`05-2.md`  |[Harry Yang]         |            |[x]||
 |`05-3.md`  |[titusjgr]           |2020-04-04|2020-04-13||
 |`06.md`    |[jiqihumanR]         |2020-04-17| ||
 |`06-1.md`  |[jiqihumanR]        |2020-04-17|  ||
