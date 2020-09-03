@@ -80,6 +80,7 @@ Translator links: use "[username]: link" format to keep the readability of the t
 [dbparedes]:https://github.com/dbparedes
 [ricalanis]:https://github.com/ricalanis
 [ccaballeroh]:https://github.com/ccaballeroh
+[jcremona]:https://github.com/jcremona
 # Terminology conventions
 
 ## Rules
