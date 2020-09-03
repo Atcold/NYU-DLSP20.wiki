@@ -47,10 +47,10 @@
 |`09-1.md`  | [Marco]             | May 24     | June 12      | [Francesca]|      |*Review in progress*|
 |`09-2.md`  | [Marco]             | June 24    | June 29      | [Francesca]|      |*Review in progress*|
 |`09-3.md`  | [Marco]             | June 24    | June 29      | [Francesca]|      |*Review in progress*|
-|`10.md`    | [Marco]             | July 10    |              | [Stefano]  |      |*Review in progress*|
-|`10-1.md`  | [Marco]             |            |              | [Stefano]  |      |*Review in progress*|
-|`10-2.md`  | [Marco]             |            |              | [Stefano]  |      |*Review in progress*|
-|`10-3.md`  | [Marco]             |            |              | [Stefano]  |      |*Review in progress*|
+|`10.md`    | [Marco]             | July 10    |              |            |      |       |
+|`10-1.md`  | [Marco]             |            |              |            |      |       |
+|`10-2.md`  | [Marco]             |            |              |            |      |       |
+|`10-3.md`  | [Marco]             |            |              |            |      |       |
 |`11.md`    | [Francesca]         |            |              |            |      |       |
 |`11-1.md`  | [Francesca]         |            |              |            |      |       |
 |`11-2.md`  | [Francesca]         |            |              |            |      |       |
