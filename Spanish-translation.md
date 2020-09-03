@@ -43,7 +43,7 @@
 | `09-2.md`   | [mvortizr]            | Aug 17     |              |                |
 | `09-3.md`   | [ricalanis]           | Sep 3      |              |                |
 | `10.md`     | [ccaballeroh]         | Sep 3      |              |                |
-| `10-1.md`   |                       |            |              |                |
+| `10-1.md`   | [jcremona]            | Sep 3      |              |                |
 | `10-2.md`   |                       |            |              |                |
 | `10-3.md`   |                       |            |              |                |
 | `11.md`     |                       |            |              |                |
