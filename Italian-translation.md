@@ -2,7 +2,7 @@
 1. Please keep forms in alphabetical order.
 -->
 
-### Gudelines for reviews:
+### Guidelines for reviewers:
 
 - Try to pick up *all* of the files from the same week. Most of the times, EN files from the same week are homogeneous in writers, topics, and style. We wish to keep the structure consistent also in the IT files. Especially if the IT translations are authored by different people, try to keep the translation of terms, particularly the techical and mathematical ones, consistent throughought the files.
 - Try to keep the translation of terms consistent with the #Terms table below. If you're unsure about a translation, ask on Slack, have no fear :)
@@ -47,10 +47,10 @@
 |`09-1.md`  | [Marco]             | May 24     | June 12      | [Francesca]|      |*Review in progress*|
 |`09-2.md`  | [Marco]             | June 24    | June 29      | [Francesca]|      |*Review in progress*|
 |`09-3.md`  | [Marco]             | June 24    | June 29      | [Francesca]|      |*Review in progress*|
-|`10.md`    | [Marco]             | July 10    |              |            |      |       |
-|`10-1.md`  | [Marco]             |            |              |            |      |       |
-|`10-2.md`  | [Marco]             |            |              |            |      |       |
-|`10-3.md`  | [Marco]             |            |              |            |      |       |
+|`10.md`    | [Marco]             | July 10    |              | [Stefano]  |      |*Review in progress*|
+|`10-1.md`  | [Marco]             |            |              | [Stefano]  |      |*Review in progress*|
+|`10-2.md`  | [Marco]             |            |              | [Stefano]  |      |*Review in progress*|
+|`10-3.md`  | [Marco]             |            |              | [Stefano]  |      |*Review in progress*|
 |`11.md`    | [Francesca]         |            |              |            |      |       |
 |`11-1.md`  | [Francesca]         |            |              |            |      |       |
 |`11-2.md`  | [Francesca]         |            |              |            |      |       |
@@ -182,7 +182,7 @@ upsampling | sovracampionamento
 visual cortex | corteccia visiva
 weight | peso/parametro
 weighted sum | somma pesata
-cross-entropy loss | perdità di [entropia incrociata](https://it.wikipedia.org/wiki/Entropia_incrociata)
+cross-entropy loss | perdita di [entropia incrociata](https://it.wikipedia.org/wiki/Entropia_incrociata)
 
 
 
