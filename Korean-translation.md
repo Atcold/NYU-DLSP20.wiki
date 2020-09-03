@@ -44,7 +44,7 @@
 |`09-3.md`  |[Choong Hee]         | August 10  | August 31    |[Gio]       |
 |`10.md`    | [Chanseok]          | July 17    | August 23    |[Gio]       |
 |`10-1.md`  |[SeungHeon]          | August 15  | August 25    |[Gio]       |
-|`10-2.md`  |[SeungHeon]          | August 17  |              |            |
+|`10-2.md`  |[SeungHeon]          | August 17  | September 3  |[Gio]       |
 |`10-3.md`  |[SeungHeon]          | August 26  |              |            |
 |`11.md`    |[Jinwoo]             | July 18    |August 23     |[Gio]       |
 |`11-1.md`  |[Jinwoo]             | August 18  |              |            |
