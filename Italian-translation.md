@@ -48,9 +48,9 @@
 |`09-2.md`  | [Marco]             | June 24    | June 29      | [Francesca]|      |*Review in progress*|
 |`09-3.md`  | [Marco]             | June 24    | June 29      | [Francesca]|      |*Review in progress*|
 |`10.md`    | [Marco]             | July 10    |              |            |      |       |
-|`10-1.md`  | [Marco]             |            |              |            |      |       |
-|`10-2.md`  | [Marco]             |            |              |            |      |       |
-|`10-3.md`  | [Marco]             |            |              |            |      |       |
+|`10-1.md`  | [Marco]             | August 1   |              |            |      |       |
+|`10-2.md`  | [Marco]             | August 1   |              |            |      |       |
+|`10-3.md`  | [Marco]             | August 1   | Sept. 6 (exp)|            |      |       |
 |`11.md`    | [Francesca]         |            |              |            |      |       |
 |`11-1.md`  | [Francesca]         |            |              |            |      |       |
 |`11-2.md`  | [Francesca]         |            |              |            |      |       |
