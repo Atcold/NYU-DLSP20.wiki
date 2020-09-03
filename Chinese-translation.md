@@ -26,7 +26,7 @@
 |`05-1.md`  |[Shengkun Tang]      |            |[x]||
 |`05-2.md`  |[Harry Yang]         |            |[x]||
 |`05-3.md`  |[titusjgr]           |2020-04-04|2020-04-13||
-|`06.md`    |[jiqihumanR]         |2020-04-17| |[x]|
+|`06.md`    |[jiqihumanR]         |2020-04-17|[x]||
 |`06-1.md`  |[jiqihumanR]        |2020-04-17|  ||
 |`06-2.md`  |  [Jonathan Sum] | 2020-06-10 | 2020-06-20 |
 |`06-3.md`  |[Elizabeth Zhao]     |2020-06-11|2020-06-18| |
