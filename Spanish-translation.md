@@ -42,7 +42,7 @@
 | `09-1.md`   | [mvortizr]            | Aug 17     |              |                |
 | `09-2.md`   | [mvortizr]            | Aug 17     |              |                |
 | `09-3.md`   | [ricalanis]           | Sep 3      |              |                |
-| `10.md`     |                       |            |              |                |
+| `10.md`     | [ccaballeroh]         | Sep 3      |              |                |
 | `10-1.md`   |                       |            |              |                |
 | `10-2.md`   |                       |            |              |                |
 | `10-3.md`   |                       |            |              |                |
@@ -79,7 +79,7 @@ Translator links: use "[username]: link" format to keep the readability of the t
 [mvortizr]:https://github.com/mvortizr
 [dbparedes]:https://github.com/dbparedes
 [ricalanis]:https://github.com/ricalanis
-
+[ccaballeroh]:https://github.com/ccaballeroh
 # Terminology conventions
 
 ## Rules
