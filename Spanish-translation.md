@@ -41,7 +41,7 @@
 | `09.md`     | [mvortizr]            | Aug 17     |              |                |
 | `09-1.md`   | [mvortizr]            | Aug 17     |              |                |
 | `09-2.md`   | [mvortizr]            | Aug 17     |              |                |
-| `09-3.md`   |                       |            |              |                |
+| `09-3.md`   | [ricalanis]           | Sep 3      |              |                |
 | `10.md`     |                       |            |              |                |
 | `10-1.md`   |                       |            |              |                |
 | `10-2.md`   |                       |            |              |                |
