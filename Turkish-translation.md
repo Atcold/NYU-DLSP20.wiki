@@ -56,10 +56,10 @@ En çok kullanılan kelimeler ve uygun Türkçe karşılıkları buraya eklenebi
 |`13-1.md`  | [Emir]              |August 15   |August 24     |            |      |       |
 |`13-2.md`  | [Emir]              |August 24   |August 30     |            |      |       |
 |`13-3.md`  | [Emir]              |August 15   |August 22     |            |#468  |       |
-|`14.md`    | [Murat]             |            |              |            |      |       |
-|`14-1.md`  | [Emir]              |August 22   |August 23     |            |#475  |       |
-|`14-2.md`  | [Emir]              |August 22   |August 23     |            |#475  |       |
-|`14-3.md`  |                     |            |              |            |      |       |
+|`14.md`    | [Murat]             |            |              |[Serim]     |      |       |
+|`14-1.md`  | [Emir]              |August 22   |August 23     |[Serim]     |#475  |       |
+|`14-2.md`  | [Emir]              |August 22   |August 23     |[Serim]     |#475  |       |
+|`14-3.md`  | [Serim]             |September 5 |              |[Serim]     |      |       |
 
 <!--
 Translator links: use "[username]: link" format to keep the readability of the table above.
@@ -81,6 +81,7 @@ Translator links: use "[username]: link" format to keep the readability of the t
 [Mehmet]: https://github.com/MehmetAygun
 [Onur]: https://github.com/onuralg
 [Tuğba]: https://github.com/tugbatumer
+[Serim]: https://github.com/HandeTarcan
 # Terminology conventions 
 
 ## Rules / Kurallar 
