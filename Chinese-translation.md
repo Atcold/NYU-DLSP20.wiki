@@ -55,8 +55,8 @@
 |`12-1.md`  | [eric] | 2020-06-27 | |
 |`12-2.md`  |[Shengkun Tang]      |   2020-07-16         |||
 |`12-3.md`  |[Shengkun Tang]      |   2020-08-30         |||
-|`13.md`  |[Shengkun Tang]      |   2020-09-3         |||
-|`13-1.md`  | [lejinghu]  |   2020-09-3         |||
+|`13.md`  |[Shengkun Tang]      |   2020-09-03         |||
+|`13-1.md`  | [lejinghu]  |   2020-09-03         |||
 |`13-2.md`  |
 |`13-3.md`  | 
 |`14.md`  |[Jonathan Sum]
