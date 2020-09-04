@@ -16,10 +16,10 @@
 |`02-1.md`  |[eric]               ||[x]|[Mingyang]  |
 |`02-2.md`  |[titusjgr]           ||[x]|[Shengkun Tang]|
 |`02-3.md`  |[titusjgr]           ||[x]|[Shengkun Tang]|
-|`03.md`    |[jiqihumanR]         |            |[x]||
-|`03-1.md`  |[jiqihumanR]         |            |[x]||
-|`03-2.md`  |[Mingyang]           |            |[x]||
-|`03-3.md`  |[Matt]               |            |[x]||
+|`03.md`    |[jiqihumanR]         |            |[x]| [Mingyang] ⌛ |
+|`03-1.md`  |[jiqihumanR]         |            |[x]| [Mingyang] ⌛ |
+|`03-2.md`  |[Mingyang]           |            |[x]| |
+|`03-3.md`  |[Matt]               |            |[x]| [Mingyang] ⌛ |
 |`04.md`    |[jiqihumanR]         |            |[x]||
 |`04-1.md`  |[jiqihumanR]         |            |[x]||
 |`05.md`    |[Shengkun Tang]      |            |[x]||
