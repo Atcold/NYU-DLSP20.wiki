@@ -62,7 +62,7 @@
 |`14.md`  |[Jonathan Sum]
 |`14-1.md`  | 
 |`14-2.md`  |
-|`14-3.md`  | 
+|`14-3.md`  | [Mingyang]  |  2020-09-03  |||
 
 <!--
 Translator links: use "[username]: link" format to keep the readability of the table above.
