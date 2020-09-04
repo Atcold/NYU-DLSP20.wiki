@@ -167,6 +167,8 @@ Energy-Based Models | 能量基础模型
 divergence | 发散
 convergence | 收敛
 latent space | 潜在空间
+forward pass | ??
+attention | 注意力模型
 
 ## Names of people
 
