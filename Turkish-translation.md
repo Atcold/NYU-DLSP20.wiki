@@ -28,7 +28,7 @@ En çok kullanılan kelimeler ve uygun Türkçe karşılıkları buraya eklenebi
 |`06-1.md`  | [İrem]              |June 23     |June 23       |[Meva]      |#381  |merged |
 |`06-2.md`  | [İrem]              |June 17     |June 17       |[Meva]      |#365  |merged |
 |`06-3.md`  | [İrem]              |July 15     |July 21       |[Meva]      |#425  |merged |
-|`07.md`    | [Murat]             |            |              |            |      |       |
+|`07.md`    | [Murat]             |September 4 |September 5   |            |#491  |       |
 |`07-1.md`  | [Berkay]            |June 18     |June 29       |            |#405  |       |
 |`07-2.md`  | [Yavuz]             |July 17     |July 18       |            |#410  |merged |
 |`07-3.md`  | [Yavuz]             |July 19     |July 19       |[bera]      |#422  |merged |
@@ -44,7 +44,7 @@ En çok kullanılan kelimeler ve uygun Türkçe karşılıkları buraya eklenebi
 |`10-1.md`  | [Yunusemre]         |June 13     |June 24       |            |#383  |merged       |
 |`10-2.md`  | [Yunusemre]         |June 13     |              |            |      |       |
 |`10-3.md`  | [Yunusemre]         |June 13     |July 18       |[bera]      |#423  |merged |
-|`11.md`    | [Murat]             |            |              |            |      |       |
+|`11.md`    | [Murat]             |September 4 |September 5   |            |#491  |       |
 |`11-1.md`  | [Mehmet]            |July 17     | July 18      |            |#412  |       |
 |`11-2.md`  | [Onur]              |            |              |            |      |       |
 |`11-3.md`  | [Onur]              |            |              |            |      |       |
@@ -52,11 +52,11 @@ En çok kullanılan kelimeler ve uygun Türkçe karşılıkları buraya eklenebi
 |`12-1.md`  | [Meva]              |July 20     |August 8      |            |#444  |       |
 |`12-2.md`  | [yigit]             |            |              |            |      |       |
 |`12-3.md`  | [Meva]              |August 9    |September 2   |[Emir]      |      |       |
-|`13.md`    | [Murat]             |            |              |            |      |       |
+|`13.md`    | [Murat]             |September 4 |September 5   |            |#491  |       |
 |`13-1.md`  | [Emir]              |August 15   |August 24     |            |      |       |
 |`13-2.md`  | [Emir]              |August 24   |August 30     |            |      |       |
 |`13-3.md`  | [Emir]              |August 15   |August 22     |            |#468  |       |
-|`14.md`    | [Murat]             |            |              |[Serim]     |      |       |
+|`14.md`    | [Murat]             |September 4 |September 5   |[Serim]     |#491  |       |
 |`14-1.md`  | [Emir]              |August 22   |August 23     |[Serim]     |#475  |       |
 |`14-2.md`  | [Emir]              |August 22   |August 23     |[Serim]     |#475  |       |
 |`14-3.md`  | [Serim]             |September 5 |              |[Serim]     |      |       |
