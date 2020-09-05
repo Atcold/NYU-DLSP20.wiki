@@ -124,7 +124,7 @@ contrast normalization | normalización de contraste
 convolution | convolución
 cost function | función de costo
 ClusterFit | ClusterFit
-clustering | Agrupamiento
+clustering | agrupamiento
 Contrastive Learning | Aprendizaje contrastivo
 cybernetic | cibernética
 deep-learning | aprendizaje profundo
