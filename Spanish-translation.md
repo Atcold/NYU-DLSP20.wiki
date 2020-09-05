@@ -142,6 +142,7 @@ Jupyter Notebook | *Jupyter Notebook*
 lane tracking |
 logistic regression | regresión logística
 loss function | función de costo
+Mean Average Precision | Precisión Promedio de la Media
 Nash equilibrium | equilibrio de Nash
 natural language understanding | comprensión del lenguaje natural
 natural language processing | procesamiento del lenguaje natural
