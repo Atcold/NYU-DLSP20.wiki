@@ -171,6 +171,7 @@ forward pass | 前向度过
 Attention | 注意力模型
 Graph Transformer Net | 图形式变压器网路
 Energy-Based factor graph | 能量基础因素图形
+forward algorithm | 前向式算法
 
 ## Names of people
 
