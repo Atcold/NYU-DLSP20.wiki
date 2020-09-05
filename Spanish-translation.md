@@ -152,7 +152,7 @@ nearest neighbor | vecinos cercanos
 object detection | detección de objetos
 one-hot | *one-hot*
 pattern recognition | reconocimiento de patrones
-PIRL: Self-supervised learning of Pre-text Invariant Representations | ARPI: Aprendizaje Auto-Supervisado de Representaciones Invariantes de Pretexto
+PIRL: Self-supervised learning of Pre-text Invariant Representations | ARIP: Aprendizaje Auto-Supervisado de Representaciones Invariantes de Pretexto
 pooling | *pooling*
 reflection | 
 regularization | regularización
