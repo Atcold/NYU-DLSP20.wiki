@@ -169,8 +169,8 @@ convergence | 收敛
 latent space | 潜在空间
 forward pass | 前向度过
 Attention | 注意力模型
-Graph Transformer Net | 图表式变压器网路
-Energy-Based factor graph | 能量基础因素图表
+Graph Transformer Net | 图形化式变压器网路
+Energy-Based factor graph | 能量基础因素图形化式
 
 ## Names of people
 
