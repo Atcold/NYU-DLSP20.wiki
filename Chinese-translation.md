@@ -57,7 +57,7 @@
 |`12-3.md`  |[Shengkun Tang]      |   2020-08-30         |||
 |`13.md`  |[Shengkun Tang]      |   2020-09-03         |||
 |`13-1.md`  | [lejinghu]  |   2020-09-03         |||
-|`13-2.md`  |Jonathansum  |  2020-09-04  |||
+|`13-2.md`  | [Jonathansum]  |  2020-09-04  |||
 |`13-3.md`  | 
 |`14.md`  |[Jonathan Sum]
 |`14-1.md`  | 
