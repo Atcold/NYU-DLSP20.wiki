@@ -13,7 +13,7 @@
 | `01-2.md`   | [victorsergio]        | March 24   | March 27     | [LecJackS]     |
 | `01-3.md`   | [JuanMartinez]        | March 24   |              | [LecJackS]     |
 | `02.md`     | [JuanMartinez]        | March 24   |              | [JonathanVSV]  |
-| `02-1.md`   | [JuanMartinez]        | March 24   |              | Pending        |
+| `02-1.md`   | [JuanMartinez]        | March 24   |              | [JonathanVSV]  |
 | `02-2.md`   | [AndresCastro]        | March 24   | March 27     | Pending        |
 | `02-3.md`   | [AndresCastro]        | March 24   | April 03     | Pending        |
 | `03.md`     | [je-santos]           | March 24   |              | Pending        |
