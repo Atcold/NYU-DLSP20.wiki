@@ -44,7 +44,7 @@
 | `09-3.md`   | [ricalanis]           | Sep 3      |              |                |
 | `10.md`     | [ccaballeroh]         | Sep 3      |              |                |
 | `10-1.md`   | [jcremona]            | Sep 3      |              |                |
-| `10-2.md`   |                       |            |              |                |
+| `10-2.md`   | [tiagogiraldo]        | Sep 5      |              |                |
 | `10-3.md`   |                       |            |              |                |
 | `11.md`     |                       |            |              |                |
 | `11-1.md`   |                       |            |              |                |
