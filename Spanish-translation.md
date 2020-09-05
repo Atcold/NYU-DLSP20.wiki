@@ -123,6 +123,7 @@ computer vision | visión por computadora
 contrast normalization | normalización de contraste
 convolution | convolución
 cost function | función de costo
+ClusterFit | ClusterFit
 cybernetic | cibernética
 deep-learning | aprendizaje profundo
 dropout | *dropout*
@@ -147,6 +148,7 @@ natural language processing | procesamiento del lenguaje natural
 nearest neighbor | vecinos cercanos
 object detection | detección de objetos
 one-hot | *one-hot*
+PIRL: Self-supervised learning of Pre-text Invariant Representations | ARPI: Aprendizaje Auto-Supervisado de Representaciones Invariantes de Pretexto
 pattern recognition | reconocimiento de patrones
 pooling | *pooling*
 reflection | 
