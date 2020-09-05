@@ -51,13 +51,13 @@
 |`11-1.md`  |  [Jonathan Sum] | 2020-07-01 | 2020-07-06 |
 |`11-2.md`  |
 |`11-3.md`  |  [Jonathan Sum] | 2020-07-05 | 2020-07-10 |
-|`12.md`  |[Jonathan Sum]| 2020-09-02 | 2020-09-4 |
+|`12.md`  |[Jonathan Sum]| 2020-09-02 | 2020-09-04 |
 |`12-1.md`  | [eric] | 2020-06-27 | |
 |`12-2.md`  |[Shengkun Tang]      |   2020-07-16         |||
 |`12-3.md`  |[Shengkun Tang]      |   2020-08-30         |||
 |`13.md`  |[Shengkun Tang]      |   2020-09-03         |||
 |`13-1.md`  | [lejinghu]  |   2020-09-03         |||
-|`13-2.md`  | [Jonathansum]  |  2020-09-04  |||
+|`13-2.md`  | [Jonathan Sum]  |  2020-09-04  |||
 |`13-3.md`  | 
 |`14.md`  |[Jonathan Sum]
 |`14-1.md`  | 
