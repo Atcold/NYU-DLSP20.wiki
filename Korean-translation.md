@@ -56,8 +56,8 @@
 |`12-3.md`  |[Jieun]              | July 21    |August 23     |[Gio]       |
 |`13.md`    |[SeungHeon]          | July 17    |August 23     |[atcold]    |
 |`13-1.md`  |[Seok Hoan]          | Aug 17     |              |            |
-|`13-2.md`  |                     |            |              |            |
-|`13-3.md`  |                     |            |              |            |
+|`13-2.md`  |[Seok Hoan]          | Sep 1      |              |            |
+|`13-3.md`  |[Seok Hoan]          | Sep 1      |              |            |
 |`14.md`    |[Yujin]              | July 18    | August 9     |[Gio]       |
 |`14-1.md`  |[Yujin]              | July 18    |              |            |
 |`14-2.md`  |[Yujin]              | July 18    |              |            |
