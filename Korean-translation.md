@@ -33,7 +33,7 @@
 |`07.md`    |[Seok Hoan]          | June 25    | August 5     |[Gio]       |
 |`07-1.md`  |[Seok Hoan]          | June 25    | August 5     |[Gio]       |
 |`07-2.md`  |[Yujin]              | July 4     | July 17      |[Gio]       |
-|`07-3.md`  |                     |            |              |            |
+|`07-3.md`  |[Yujin]              | Sep 5      |              |            |
 |`08.md`    |[Yujin]              | July 4     | August 5     |[Gio]       |
 |`08-1.md`  |[Yujin]              | July 4     | July 28      |[Gio]       |
 |`08-2.md`  |[Yujin]              | July 18    | July 28      |[Gio]       |
@@ -115,6 +115,7 @@ autoencoder | 오토인코더
 autonomous vehicles | 자율주행 (차량)
 backpropagation | 역전파
 batch normalization | 배치 정규화
+belief-propagaation | 신뢰 전파
 bias | 편향
 chain rule | 연쇄 법칙
 computer vision | 컴퓨터 비전
@@ -134,7 +135,7 @@ feature | 특징
 fire (of neuron) | (뉴런의) 발화
 fully connected layer | 완전 연결 계층
 fully connected network | 완전 연결 신경망
-gradient | 경사
+gradient | 경사, 그래디언트
 gradient descent| 경사 하강법
 hidden layer | 은닉층
 hierarchical representation | 계층적 표현
@@ -176,6 +177,7 @@ scaling | 스케일링
 self-supervised learning | 자기지도학습
 scalar | 스칼라
 semantic segmentation | 시맨틱 분할, 의미론적 분할
+segmentor | 분할기
 shearing | 절단, 전단
 softmax, soft (arg)max | 소프트맥스
 sparse coding | 희소 코딩, 스파스 코딩
