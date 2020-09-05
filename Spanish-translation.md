@@ -12,7 +12,7 @@
 | `01-1.md`   | [LecJackS]            | March 24   | March 24     | [victorsergio] |
 | `01-2.md`   | [victorsergio]        | March 24   | March 27     | [LecJackS]     |
 | `01-3.md`   | [JuanMartinez]        | March 24   |              | [LecJackS]     |
-| `02.md`     | [JuanMartinez]        | March 24   |              | Pending        |
+| `02.md`     | [JuanMartinez]        | March 24   |              | [JonathanVSV]  |
 | `02-1.md`   | [JuanMartinez]        | March 24   |              | Pending        |
 | `02-2.md`   | [AndresCastro]        | March 24   | March 27     | Pending        |
 | `02-3.md`   | [AndresCastro]        | March 24   | April 03     | Pending        |
@@ -81,6 +81,7 @@ Translator links: use "[username]: link" format to keep the readability of the t
 [ricalanis]:https://github.com/ricalanis
 [ccaballeroh]:https://github.com/ccaballeroh
 [jcremona]:https://github.com/jcremona
+[JonathanVSV]:https://github.com/jonathanvsv
 # Terminology conventions
 
 ## Rules
