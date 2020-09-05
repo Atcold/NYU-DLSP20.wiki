@@ -123,6 +123,7 @@ computer vision | visión por computadora
 contrast normalization | normalización de contraste
 convolution | convolución
 cost function | función de costo
+cluster | clúster
 ClusterFit | ClusterFit
 clustering | agrupamiento
 Contrastive Learning | Aprendizaje contrastivo
