@@ -21,7 +21,7 @@
 |`02.md` | [Muhammed Abogazia]         | August 20  |              |            | #467 |       |
 |`02-1.md` | [Jafar Albadarneh]         | August 21  |              |            |      |       |
 |`02-2.md` |    [Ahmed Shahin]     | August 21  |              |            |      |       |
-|`03.md` | [Aissam Out]| August 22  |              |            | #469 |       |
+|`03.md` | [Aissam Out]| August 22  |  September 3 |            | #469 |       |
 |`03-1.md` | [Ebtesam J. Alqahtani]| August 21  |              |            |      |       |
 |`03-2.md` |[Mohamed Adel Musallam]| August 20  |              |        |     #476  |       |
 |`03-3.md` |[Mohamed Adel Musallam]| August 27  |              |        |       |       |
