@@ -83,6 +83,7 @@ Translator links: use "[username]: link" format to keep the readability of the t
 [jcremona]:https://github.com/jcremona
 [JonathanVSV]:https://github.com/jonathanvsv
 [tiagogiraldo]:https://github.com/tiagogiraldo
+[juliotorrest]:https://github.com/juliotorrest
 # Terminology conventions
 
 ## Rules
