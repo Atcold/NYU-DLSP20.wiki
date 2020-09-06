@@ -143,6 +143,7 @@ image classification | 이미지 분류
 image segmentation | 영상 분할
 inference | 추론
 Jacobian matrix | 야코비안 행렬
+Jensen's Inequality | 옌센 부등식
 Jupyter Notebook | 주피터 노트북
 label | 레이블
 lane tracking | 차선 추적
