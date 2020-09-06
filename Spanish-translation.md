@@ -46,7 +46,7 @@
 | `10-1.md`   | [jcremona]            | Sep 3      |              |                |
 | `10-2.md`   | [tiagogiraldo]        | Sep 5      |              |                |
 | `10-3.md`   | [ccaballeroh]         | Sep 6      |              |                |
-| `11.md`     |                       |            |              |                |
+| `11.md`     | [juliotorrest]        | Sep 6      |              |                |
 | `11-1.md`   |                       |            |              |                |
 | `11-2.md`   |                       |            |              |                |
 | `11-3.md`   |                       |            |              |                |
