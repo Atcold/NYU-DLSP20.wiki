@@ -46,8 +46,8 @@ En çok kullanılan kelimeler ve uygun Türkçe karşılıkları buraya eklenebi
 |`10-3.md`  | [Yunusemre]         |June 13     |July 18       |[bera]      |#423  |merged |
 |`11.md`    | [Murat]             |September 4 |September 5   |            |#491  |       |
 |`11-1.md`  | [Mehmet]            |July 17     | July 18      |            |#412  |       |
-|`11-2.md`  | [Onur]              |            |              |            |      |       |
-|`11-3.md`  | [Onur]              |            |              |            |      |       |
+|`11-2.md`  | [Mehmet             |Sep 8       |              |            |      |       |
+|`11-3.md`  | [Mehmet]            |Sep 8       |              |            |      |       |
 |`12.md`    | [Meva]              |July 20     |July 20       |            |#444  |       |
 |`12-1.md`  | [Meva]              |July 20     |August 8      |            |#444  |       |
 |`12-2.md`  | [yigit]             |September 5            |              |            |      |       |
