@@ -8,8 +8,8 @@ En çok kullanılan kelimeler ve uygun Türkçe karşılıkları buraya eklenebi
 |`index.md` | [Murat]             |June 12     |  June 13     | [M.Selim]  | #348 |       |    
 |`01.md`    | [Murat]             |June 12     |  June 13     | [M.Selim]  | #348 |       |
 |`01-1.md`  | [yigit]             |June 12     |              | [M.Selim]  | #364 |       |
-|`01-2.md`  | [Tuğba]             |            |              | [yigit]    |      |       |
-|`01-3.md`  | [Tuğba]             |            |              | [yigit]    |      |       |
+|`01-2.md`  | [Tuğba]             |September 9 |              | [yigit]    |      |       |
+|`01-3.md`  | [Tuğba]             |September 9 |              | [yigit]    |      |       |
 |`02.md`    | [İrem]              |            |              |            |      |       |
 |`02-1.md`  | [İrem]              |            |              |            |      |       |             
 |`02-2.md`  | [M.Selim]           |June 13     |              |            |      |       |
