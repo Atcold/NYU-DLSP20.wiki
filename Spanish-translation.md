@@ -50,8 +50,8 @@
 | `11-1.md`   | [alceballosa]         | Sep 9      |              |                |
 | `11-2.md`   | [alceballosa]         | Sep 9      |              |                |
 | `11-3.md`   |                       |            |              |                |
-| `12.md`     |                       |            |              |                |
-| `12-1.md`   |                       |            |              |                |
+| `12.md`     | [je-santos]           | Sep 9      |                |
+| `12-1.md`   | [je-santos]           | Sep 9      |              |                |
 | `12-2.md`   |                       |            |              |                |
 | `12-3.md`   |                       |            |              |                |
 | `13.md`     |                       |            |              |                |
