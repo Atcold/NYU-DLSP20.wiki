@@ -40,9 +40,9 @@
 |`07-1.md`  | [Michela]           | April      | May 22       | [Francesca]|      | Review Approved |
 |`07-2.md`  | [Marco]             | April      | May 05       | [Francesca]|      | Review Approved |
 |`07-3.md`  | [Marco]             | April      | May 05       | [Francesca]|      | Review Approved |
-|`08-1.md`  | [Marco]             |            | May 17       | [Francesca]|      | Review Approved |
-|`08-2.md`  | [Marco]             |            | May 17       | [Francesca]|      | Review Approved |
-|`08-3.md`  | [Marco]             |            | May 17       | [Francesca]|      | Review Approved |
+|`08-1.md`  | [Marco]             | May        | May 17       | [Francesca]|      | Review Approved |
+|`08-2.md`  | [Marco]             | May        | May 17       | [Francesca]|      | Review Approved |
+|`08-3.md`  | [Marco]             | May        | May 17       | [Francesca]|      | Review Approved |
 |`09.md`    | [Marco]             | May 24     | June 12      | [Francesca]|      |*Review in progress*|
 |`09-1.md`  | [Marco]             | May 24     | June 12      | [Francesca]|      |*Review in progress*|
 |`09-2.md`  | [Marco]             | June 24    | June 29      | [Francesca]|      |*Review in progress*|
