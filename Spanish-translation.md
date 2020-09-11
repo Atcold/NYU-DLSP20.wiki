@@ -52,16 +52,16 @@
 | `11-3.md`   | [juliotorrest]        | Sep 11     |              |                |
 | `12.md`     | [je-santos]           | Sep 9      |              |                |
 | `12-1.md`   | [je-santos]           | Sep 9      |              |                |
-| `12-2.md`   | [GastonMazzei]        | sep 11     |              |                |
+| `12-2.md`   | [GastonMazzei]        | Sep 11     |              |                |
 | `12-3.md`   |                       |            |              |                |
 | `13.md`     |                       |            |              |                |
 | `13-1.md`   |                       |            |              |                |
 | `13-2.md`   |                       |            |              |                |
 | `13-3.md`   |                       |            |              |                |
-| `14.md`     |  [lcipolina]          |            |              |                |
-| `14-1.md`   |  [lcipolina]          |            |              |                |
-| `14-2.md`   |  [lcipolina]          |            |              |                |
-| `14-3.md`   |  [lcipolina]          |            |              |                |
+| `14.md`     |  [lcipolina]          | Sep 11    |              |                |
+| `14-1.md`   |  [lcipolina]          | Sep 11    |              |                |
+| `14-2.md`   |  [lcipolina]          | Sep 11     |              |                |
+| `14-3.md`   |  [lcipolina]          | Sep 11     |              |                |
 
 <!--
 Translator links: use "[username]: link" format to keep the readability of the table above.
