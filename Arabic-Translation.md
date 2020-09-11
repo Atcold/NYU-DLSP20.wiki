@@ -34,6 +34,7 @@
 |`05-2.md` |    [Mohammed Almakki]     | August 24  |              |            |  |       |
 |`05-3.md` |    [Mohammed Almakki]     | August 24  |              |            |  |       |
 |`07.md` |[Abdullah Alahmad]      | August 31  |              |            |      |       |
+|`06-2.md`|  [AliEl-01]      | September 9  |              |            |      |       |
 
 <!--
 Translator links: use "[username]: link" format to keep the readability of the table above.
@@ -52,7 +53,7 @@ Translator links: use "[username]: link" format to keep the readability of the t
 [Ala Alsanabani]: https://github.com/Alsanabani
 [Mohammed Almakki]: https://github.com/MohamedAlmaki
 [Abdullah Alahmad]: https://github.com/abdullah852
-
+[AliEl-01]: https://github.com/AliEl-01
 # Terminology conventions
 
 ## Rules
