@@ -49,7 +49,7 @@
 | `11.md`     | [juliotorrest]        | Sep 6      |              |                |
 | `11-1.md`   | [alceballosa]         | Sep 9      |              |                |
 | `11-2.md`   | [alceballosa]         | Sep 9      |              |                |
-| `11-3.md`   |                       |            |              |                |
+| `11-3.md`   | [juliotorrest]        | Sep 11     |              |                |
 | `12.md`     | [je-santos]           | Sep 9      |                |
 | `12-1.md`   | [je-santos]           | Sep 9      |              |                |
 | `12-2.md`   |                       |            |              |                |
@@ -146,7 +146,7 @@ Jacobian matrix | matriz Jacobiana / Jacobiano
 Jupyter Notebook | *Jupyter Notebook*
 lane tracking |
 logistic regression | regresión logística
-loss function | función de costo
+loss function | función de pérdida
 Mean Average Precision | Precisión Promedio de la Media
 Nash equilibrium | equilibrio de Nash
 natural language understanding | comprensión del lenguaje natural
