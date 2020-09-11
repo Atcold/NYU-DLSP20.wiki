@@ -50,9 +50,9 @@
 | `11-1.md`   | [alceballosa]         | Sep 9      |              |                |
 | `11-2.md`   | [alceballosa]         | Sep 9      |              |                |
 | `11-3.md`   | [juliotorrest]        | Sep 11     |              |                |
-| `12.md`     | [je-santos]           | Sep 9      |                |
+| `12.md`     | [je-santos]           | Sep 9      |              |                |
 | `12-1.md`   | [je-santos]           | Sep 9      |              |                |
-| `12-2.md`   |                       |            |              |                |
+| `12-2.md`   | [GastonMazzei]        | sep 11     |              |                |
 | `12-3.md`   |                       |            |              |                |
 | `13.md`     |                       |            |              |                |
 | `13-1.md`   |                       |            |              |                |
@@ -85,6 +85,7 @@ Translator links: use "[username]: link" format to keep the readability of the t
 [tiagogiraldo]:https://github.com/tiagogiraldo
 [juliotorrest]:https://github.com/juliotorrest
 [alceballosa]:https://github.com/alceballosa
+[GastonMazzei]:https://github.com/GastonMazzei
 # Terminology conventions
 
 ## Rules
