@@ -18,10 +18,10 @@ En çok kullanılan kelimeler ve uygun Türkçe karşılıkları buraya eklenebi
 |`03-1.md`  | [Meva]              |June 12     |  June 12     | [Emir]     |#345  |reviewed (#401)       |    
 |`03-2.md`  | [Onur]              |July 19     |  July 19     | [Yavuz]    |      |       |                    
 |`03-3.md`  | [Onur]              |            |              | [Yavuz]    |      |       |       
-|`04.md`    | [Yavuz]             |June 15     |  June 16     |            |#355  |merged |
-|`04-1.md`  | [Yavuz]             |June 15     |  June 16     |            |#355  |merged |
-|`05.md`    | [Melike]            |June 15     |  July 18     |            |#409  |merged |
-|`05-1.md`  | [Melike]            |June 15     |  July 18     |            |#409  |merged |
+|`04.md`    | [Yavuz]             |June 15     |  June 16     | [Meva]     |#355  |reviewed (#533) |
+|`04-1.md`  | [Yavuz]             |June 15     |  June 16     | [Meva]     |#355  |reviewed (#533) |
+|`05.md`    | [Melike]            |June 15     |  July 18     | [Meva]     |#409  |reviewed (#533) |
+|`05-1.md`  | [Melike]            |June 15     |  July 18     | [Meva]     |#409  |reviewed (#533) |
 |`05-2.md`  | [Melike]            |June 16     |              |            |      |       |
 |`05-3.md`  | [Melike]            |June 16     |              |            |      |       |
 |`06.md`    | [İrem]              |June 23     |June 23       |[Meva]      |#381  |reviewed (#485) |
