@@ -34,6 +34,8 @@
 |`05-2.md` |    [Mohammed Almakki]     | August 24  |              |            |  |       |
 |`05-3.md` |    [Mohammed Almakki]     | August 24  |              |            |  |       |
 |`07.md` |[Abdullah Alahmad]      | August 31  |              |            |      |       |
+|`06.md` |  [AliEl-01]       | September 1  | september 9  |            | #530 |       |
+|`06-1.md`|  [AliEl-01]      | September 1  | september 9  |            | #530 |       |
 |`06-2.md`|  [AliEl-01]      | September 9  |              |            |      |       |
 
 <!--
