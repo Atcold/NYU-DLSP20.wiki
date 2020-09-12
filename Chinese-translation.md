@@ -168,7 +168,7 @@ divergence | 发散
 convergence | 收敛
 latent space | 潜在空间
 forward pass | 前向度过
-Attention | 注意力模型
+Attention | 注意力机制
 Graph Transformer Net | 图形式变压器网路
 Energy-Based factor graph | 能量基础因素图形
 forward algorithm | 前向式算法
