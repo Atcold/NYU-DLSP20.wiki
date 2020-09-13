@@ -36,7 +36,7 @@
 |`07.md` |[Abdullah Alahmad]      | August 31  |              |            |      |       |
 |`06.md` |  [AliEl-01]       | September 1  | september 9  |            | #530 |       |
 |`06-1.md`|  [AliEl-01]      | September 1  | september 9  |            | #530 |       |
-|`06-2.md`|  [AliEl-01]      | September 9  |              |            | #534 |       |
+|`06-2.md`|  [AliEl-01]      | September 9  |              |            |  |       |
 
 <!--
 Translator links: use "[username]: link" format to keep the readability of the table above.
