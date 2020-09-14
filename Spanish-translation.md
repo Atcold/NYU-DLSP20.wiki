@@ -54,8 +54,8 @@
 | `12-1.md`   | [je-santos]           | Sep 9      |              |                |
 | `12-2.md`   | [GastonMazzei]        | Sep 11     |              |                |
 | `12-3.md`   |                       |            |              |                |
-| `13.md`     |                       |            |              |                |
-| `13-1.md`   |                       |            |              |                |
+| `13.md`     | [JonathanVSV]         | Sep 13     |              |                |
+| `13-1.md`   | [JonathanVSV]         | Sep 13     |              |                |
 | `13-2.md`   |                       |            |              |                |
 | `13-3.md`   |                       |            |              |                |
 | `14.md`     |  [lcipolina]          | Sep 11    |              |                |
