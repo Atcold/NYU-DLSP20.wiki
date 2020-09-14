@@ -172,6 +172,7 @@ Attention | 注意力机制
 Graph Transformer Net | 图形式变压器网路
 Energy-Based factor graph | 能量基础因素图形
 forward algorithm | 前向式算法
+Vanilla | 基础型
 
 ## Names of people
 
