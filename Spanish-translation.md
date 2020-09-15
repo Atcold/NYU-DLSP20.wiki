@@ -56,7 +56,7 @@
 | `12-3.md`   | [zxul767]             | Sep 14     |              |                |
 | `13.md`     | [JonathanVSV]         | Sep 13     |              |                |
 | `13-1.md`   | [JonathanVSV]         | Sep 13     |              |                |
-| `13-2.md`   |                       |            |              |                |
+| `13-2.md`   | [eugeniaft]           | Sep 15     |              |                |
 | `13-3.md`   |                       |            |              |                |
 | `14.md`     |  [lcipolina]          | Sep 11     |              |                |
 | `14-1.md`   |  [lcipolina]          | Sep 11     |              |                |
@@ -88,6 +88,7 @@ Translator links: use "[username]: link" format to keep the readability of the t
 [GastonMazzei]:https://github.com/GastonMazzei
 [lcipolina]:https://github.com/lcipolina
 [zxul767]:https://github.com/zxul767
+[eugeniaft]:https://github.com/eugeniaft
 
 # Terminology conventions
 
