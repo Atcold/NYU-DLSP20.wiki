@@ -7,7 +7,7 @@
 | File name   | Translator            | Start date | Publish date | Reviewers      |
 | :---------- | :-------------------- | :--------- | :----------- | :------------- |
 | `README.md` | [LecJackS]            | March 23   | March 23     | [victorsergio] |
-| `index.md`  | [LecJackS]            | March 23   | March 23     | Pending        |
+| `index.md`  | [LecJackS]            | March 23   | March 23     |        |
 | `01.md`     | [LecJackS]            | March 24   | March 24     | [victorsergio] |
 | `01-1.md`   | [LecJackS]            | March 24   | March 24     | [victorsergio] |
 | `01-2.md`   | [victorsergio]        | March 24   | March 27     | [LecJackS]     |
@@ -17,22 +17,22 @@
 | `01-3.md`   | [JuanMartinez]        | March 24   |              | [LecJackS]     |
 | `02.md`     | [JuanMartinez]        | March 24   |              | [JonathanVSV]  |
 | `02-1.md`   | [JuanMartinez]        | March 24   |              | [JonathanVSV]  |
-| `02-2.md`   | [AndresCastro]        | March 24   | March 27     | Pending        |
-| `02-3.md`   | [AndresCastro]        | March 24   | April 03     | Pending        |
-| `03.md`     | [je-santos]           | March 24   |              | Pending        |
-| `03-1.md`   | [je-santos]           | March 24   |              | Pending        |
-| `03-2.md`   | [LecJackS]            | April 02   | April 03     | Pending        |
-| `03-3.md`   | [LecJackS]            | April 02   | April 03     | Pending        |
-| `04.md`     | [Manuel Piñar-Molina] | March 25   |              | Pending        |
-| `04-1.md`   | [Manuel Piñar-Molina] | March 25   |              | Pending        |
-| `05.md`     | [LecJackS]            | March 25   | March 25     | Pending        |
-| `05-1.md`   | [LecJackS]            | March 25   | March 25     | Pending        |
-| `05-2.md`   | [Mauricio Oliveto]    | March 25   |              | Pending        |
-| `05-3.md`   | [Mauricio Oliveto]    | March 25   |              | Pending        |
-| `06.md`     | [victorsergio]        | April 13   | April 14     | Pending        |
-| `06-1.md`   | [victorsergio]        | May 10     | July 5       | Pending        |
-| `06-2.md`   | [victorsergio]        | April 13   | May 10       | Pending        |
-| `06-3.md`   | [LecJackS]            | April 19   | May 2        | Pending        |
+| `02-2.md`   | [AndresCastro]        | March 24   | March 27     |        |
+| `02-3.md`   | [AndresCastro]        | March 24   | April 03     |        |
+| `03.md`     | [je-santos]           | March 24   |              |        |
+| `03-1.md`   | [je-santos]           | March 24   |              |        |
+| `03-2.md`   | [LecJackS]            | April 02   | April 03     |        |
+| `03-3.md`   | [LecJackS]            | April 02   | April 03     |        |
+| `04.md`     | [Manuel Piñar-Molina] | March 25   |              |        |
+| `04-1.md`   | [Manuel Piñar-Molina] | March 25   |              |        |
+| `05.md`     | [LecJackS]            | March 25   | March 25     |        |
+| `05-1.md`   | [LecJackS]            | March 25   | March 25     |        |
+| `05-2.md`   | [Mauricio Oliveto]    | March 25   |              |        |
+| `05-3.md`   | [Mauricio Oliveto]    | March 25   |              |        |
+| `06.md`     | [victorsergio]        | April 13   | April 14     |        |
+| `06-1.md`   | [victorsergio]        | May 10     | July 5       |        |
+| `06-2.md`   | [victorsergio]        | April 13   | May 10       |        |
+| `06-3.md`   | [LecJackS]            | April 19   | May 2        |        |
 | `07.md`     | [dbparedes]           | July 26    |              |                |
 | `07-1.md`   | [dbparedes]           | July 26    |              |                |
 | `07-2.md`   | [dbparedes]           | July 26    |              |                |
@@ -50,7 +50,7 @@
 | `10-2.md`   | [tiagogiraldo]        | Sep 5      |              |                |
 | `10-3.md`   | [ccaballeroh]         | Sep 6      |              |                |
 | `11.md`     | [juliotorrest]        | Sep 6      |              |                |
-| `11-1.md`   | [alceballosa]         | Sep 9      |    Sep 13    | Pending        |
+| `11-1.md`   | [alceballosa]         | Sep 9      |    Sep 13    |        |
 | `11-2.md`   | [alceballosa]         | Sep 9      |              |                |
 | `11-3.md`   | [juliotorrest]        | Sep 11     |              |                |
 | `12.md`     | [je-santos]           | Sep 9      |              |                |
