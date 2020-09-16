@@ -53,8 +53,8 @@ En çok kullanılan kelimeler ve uygun Türkçe karşılıkları buraya eklenebi
 |`12-2.md`  | [yigit]             |September 5            |              |            |      |       |
 |`12-3.md`  | [Meva]              |August 9    |September 2   |[Emir]      |      |       |
 |`13.md`    | [Murat]             |September 4 |September 5   |            |#491  |       |
-|`13-1.md`  | [Emir]              |August 15   |August 24     |            |      |       |
-|`13-2.md`  | [Emir]              |August 24   |August 30     |            |      |       |
+|`13-1.md`  | [Emir]              |August 15   |August 24     |[Ugurkan]          |      |       |
+|`13-2.md`  | [Emir]              |August 24   |August 30     |[Ugurkan]            |      |       |
 |`13-3.md`  | [Emir]              |August 15   |August 22     |            |#468  |       |
 |`14.md`    | [Murat]             |September 4 |September 5   |[Serim]     |#491  |       |
 |`14-1.md`  | [Emir]              |August 22   |August 23     |[Serim]     |#475  |       |
@@ -82,6 +82,7 @@ Translator links: use "[username]: link" format to keep the readability of the t
 [Onur]: https://github.com/onuralg
 [Tuğba]: https://github.com/tugbatumer
 [Serim]: https://github.com/HandeTarcan
+[Ugurkan]: https://github.com/ugurkanates
 # Terminology conventions 
 
 ## Rules / Kurallar 
