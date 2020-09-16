@@ -11,6 +11,9 @@
 | `01.md`     | [LecJackS]            | March 24   | March 24     | [victorsergio] |
 | `01-1.md`   | [LecJackS]            | March 24   | March 24     | [victorsergio] |
 | `01-2.md`   | [victorsergio]        | March 24   | March 27     | [LecJackS]     |
+| `lecture01.sbv`   | [alceballosa]   | Sep 16     |              |                |
+| `practicum01.sbv` | [alceballosa]   | Sep 16     |              |                |
+| `01-2.md`   | [victorsergio]        | March 24   | March 27     | [LecJackS]     |
 | `01-3.md`   | [JuanMartinez]        | March 24   |              | [LecJackS]     |
 | `02.md`     | [JuanMartinez]        | March 24   |              | [JonathanVSV]  |
 | `02-1.md`   | [JuanMartinez]        | March 24   |              | [JonathanVSV]  |
