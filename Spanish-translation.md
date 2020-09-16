@@ -58,10 +58,10 @@
 | `13-1.md`   | [JonathanVSV]         | Sep 13     |              |                |
 | `13-2.md`   | [eugeniaft]           | Sep 15     |              |                |
 | `13-3.md`   |                       |            |              |                |
-| `14.md`     |  [lcipolina]          | Sep 11     |              |                |
-| `14-1.md`   |  [lcipolina]          | Sep 11     |              |                |
-| `14-2.md`   |  [lcipolina]          | Sep 11     |              |                |
-| `14-3.md`   |  [lcipolina]          | Sep 11     |              |                |
+| `14.md`     |  [lcipolina]          | Sep 11     |   Sep 15     |                |
+| `14-1.md`   |  [lcipolina]          | Sep 11     |   Sep 15     |                |
+| `14-2.md`   |  [lcipolina]          | Sep 11     |   Sep 15     |                |
+| `14-3.md`   |  [lcipolina]          | Sep 11     |   Sep 15     |                |
 
 <!--
 Translator links: use "[username]: link" format to keep the readability of the table above.
