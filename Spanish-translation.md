@@ -2,69 +2,75 @@
 1. Please keep forms in alphabetical order.
 -->
 
+### Guidelines for reviewers:
+
+- Try to pick up *all* of the files from the same week. Most of the time, EN files from the same week are homogeneous in writers, topics, and style. We wish to keep the structure consistent also in the ES files. Especially if the ES translations are authored by different people, try to keep the translation of terms, particularly the technical and mathematical ones, consistent throughout the files.
+- Try to keep the translation of terms consistent with the #Terms table below. If you're unsure about a translation, ask on Slack, have no fear :)
+- After having completed the review, create another Pull Request. Write the PR number in the *Notes* column of the workload distribution, like so "*Reviewed (#000)*". When the PR is approved, write **Review approved** in the same column.
+
 # Workload distribution
 
-| File name   | Translator            | Start date | Publish date | Reviewers      |
-| :---------- | :-------------------- | :--------- | :----------- | :------------- |
-| `README.md` | [LecJackS]            | March 23   | March 23     | [victorsergio] |
-| `index.md`  | [LecJackS]            | March 23   | March 23     |        |
-| `01.md`     | [LecJackS]            | March 24   | March 24     | [victorsergio] |
-| `01-1.md`   | [LecJackS]            | March 24   | March 24     | [victorsergio] |
-| `01-2.md`   | [victorsergio]        | March 24   | March 27     | [LecJackS]     |
-| `lecture01.sbv`   | [alceballosa]   | Sep 16     |              |                |
-| `practicum01.sbv` | [alceballosa]   | Sep 16     |              |                |
-| `01-2.md`   | [victorsergio]        | March 24   | March 27     | [LecJackS]     |
-| `01-3.md`   | [JuanMartinez]        | March 24   |              | [LecJackS]     |
-| `02.md`     | [JuanMartinez]        | March 24   |              | [JonathanVSV]  |
-| `02-1.md`   | [JuanMartinez]        | March 24   |              | [JonathanVSV]  |
-| `02-2.md`   | [AndresCastro]        | March 24   | March 27     |        |
-| `02-3.md`   | [AndresCastro]        | March 24   | April 03     |        |
-| `03.md`     | [je-santos]           | March 24   |              |        |
-| `03-1.md`   | [je-santos]           | March 24   |              |        |
-| `03-2.md`   | [LecJackS]            | April 02   | April 03     |        |
-| `03-3.md`   | [LecJackS]            | April 02   | April 03     |        |
-| `04.md`     | [Manuel Piñar-Molina] | March 25   |              |        |
-| `04-1.md`   | [Manuel Piñar-Molina] | March 25   |              |        |
-| `05.md`     | [LecJackS]            | March 25   | March 25     |        |
-| `05-1.md`   | [LecJackS]            | March 25   | March 25     |        |
-| `05-2.md`   | [Mauricio Oliveto]    | March 25   |              |        |
-| `05-3.md`   | [Mauricio Oliveto]    | March 25   |              |        |
-| `06.md`     | [victorsergio]        | April 13   | April 14     |        |
-| `06-1.md`   | [victorsergio]        | May 10     | July 5       |        |
-| `06-2.md`   | [victorsergio]        | April 13   | May 10       |        |
-| `06-3.md`   | [LecJackS]            | April 19   | May 2        |        |
-| `07.md`     | [dbparedes]           | July 26    |              |                |
-| `07-1.md`   | [dbparedes]           | July 26    |              |                |
-| `07-2.md`   | [dbparedes]           | July 26    |              |                |
-| `07-3.md`   | [dbparedes]           | July 26    |              |                |
-| `08.md`     | [victorsergio]        | July 17    |              |                |
-| `08-1.md`   | [LecJackS]            | Augs 08    |              |                |
-| `08-2.md`   | [mvortizr]            | Aug 17     | Sep 6        |                |
-| `08-3.md`   | [victorsergio]        | July 17    |              |                |
-| `09.md`     | [mvortizr]            | Aug 17     |              |                |
-| `09-1.md`   | [mvortizr]            | Aug 17     |              |                |
-| `09-2.md`   | [mvortizr]            | Aug 17     |              |                |
-| `09-3.md`   | [ricalanis]           | Sep 3      |              |                |
-| `10.md`     | [ccaballeroh]         | Sep 3      |              |                |
-| `10-1.md`   | [jcremona]            | Sep 3      |              |                |
-| `10-2.md`   | [tiagogiraldo]        | Sep 5      |              |                |
-| `10-3.md`   | [ccaballeroh]         | Sep 6      |              |                |
-| `11.md`     | [juliotorrest]        | Sep 6      |              |                |
-| `11-1.md`   | [alceballosa]         | Sep 9      |    Sep 13    |        |
-| `11-2.md`   | [alceballosa]         | Sep 9      |              |                |
-| `11-3.md`   | [juliotorrest]        | Sep 11     |              |                |
-| `12.md`     | [je-santos]           | Sep 9      |              |                |
-| `12-1.md`   | [je-santos]           | Sep 9      |              |                |
-| `12-2.md`   | [GastonMazzei]        | Sep 11     |              |                |
-| `12-3.md`   | [zxul767]             | Sep 14     |              |                |
-| `13.md`     | [JonathanVSV]         | Sep 13     |              |                |
-| `13-1.md`   | [JonathanVSV]         | Sep 13     |              |                |
-| `13-2.md`   | [eugeniaft]           | Sep 15     |              |                |
-| `13-3.md`   | [xcastilla]           | Sep 16     |              |                |
-| `14.md`     |  [lcipolina]          | Sep 11     |   Sep 15     |                |
-| `14-1.md`   |  [lcipolina]          | Sep 11     |   Sep 15     |                |
-| `14-2.md`   |  [lcipolina]          | Sep 11     |   Sep 15     |                |
-| `14-3.md`   |  [lcipolina]          | Sep 11     |   Sep 15     |                |
+| File name   | Translator            | Start date | Publish date | Reviewers      | PR   | Notes |
+| :---------- | :-------------------- | :--------- | :----------- | :------------- |:---- |:----- |
+| `README.md` | [LecJackS]            | March 23   | March 23     | [victorsergio] |      |       |
+| `index.md`  | [LecJackS]            | March 23   | March 23     |                |      |       |
+| `01.md`     | [LecJackS]            | March 24   | March 24     | [victorsergio] |      |       |
+| `01-1.md`   | [LecJackS]            | March 24   | March 24     | [victorsergio] |      |       |
+| `01-2.md`   | [victorsergio]        | March 24   | March 27     | [LecJackS]     |      |       |
+| `lecture01.sbv`   | [alceballosa]   | Sep 16     |              |                |      |       |
+| `practicum01.sbv` | [alceballosa]   | Sep 16     |              |                |      |       |
+| `01-2.md`   | [victorsergio]        | March 24   | March 27     | [LecJackS]     |      |       |
+| `01-3.md`   | [JuanMartinez]        | March 24   |              | [LecJackS]     |      |       |
+| `02.md`     | [JuanMartinez]        | March 24   |              | [JonathanVSV]  |      |       |
+| `02-1.md`   | [JuanMartinez]        | March 24   |              | [JonathanVSV]  |      |       |
+| `02-2.md`   | [AndresCastro]        | March 24   | March 27     |                |      |       |
+| `02-3.md`   | [AndresCastro]        | March 24   | April 03     |                |      |       |
+| `03.md`     | [je-santos]           | March 24   |              |                |      |       |
+| `03-1.md`   | [je-santos]           | March 24   |              |                |      |       |
+| `03-2.md`   | [LecJackS]            | April 02   | April 03     |                |      |       |
+| `03-3.md`   | [LecJackS]            | April 02   | April 03     |                |      |       |
+| `04.md`     | [Manuel Piñar-Molina] | March 25   |              |                |      |       |
+| `04-1.md`   | [Manuel Piñar-Molina] | March 25   |              |                |      |       |
+| `05.md`     | [LecJackS]            | March 25   | March 25     |                |      |       |
+| `05-1.md`   | [LecJackS]            | March 25   | March 25     |                |      |       |
+| `05-2.md`   | [Mauricio Oliveto]    | March 25   |              |                |      |       |
+| `05-3.md`   | [Mauricio Oliveto]    | March 25   |              |                |      |       |
+| `06.md`     | [victorsergio]        | April 13   | April 14     |                |      |       |
+| `06-1.md`   | [victorsergio]        | May 10     | July 5       |                |      |       |
+| `06-2.md`   | [victorsergio]        | April 13   | May 10       |                |      |       |
+| `06-3.md`   | [LecJackS]            | April 19   | May 2        |                |      |       |
+| `07.md`     | [dbparedes]           | July 26    |              |                |      |       |
+| `07-1.md`   | [dbparedes]           | July 26    |              |                |      |       |
+| `07-2.md`   | [dbparedes]           | July 26    |              |                |      |       |
+| `07-3.md`   | [dbparedes]           | July 26    |              |                |      |       |
+| `08.md`     | [victorsergio]        | July 17    |              |                |      |       |
+| `08-1.md`   | [LecJackS]            | Augs 08    |              |                |      |       |
+| `08-2.md`   | [mvortizr]            | Aug 17     | Sep 6        |                |      |       |
+| `08-3.md`   | [victorsergio]        | July 17    |              |                |      |       |
+| `09.md`     | [mvortizr]            | Aug 17     |              |                |      |       |
+| `09-1.md`   | [mvortizr]            | Aug 17     |              |                |      |       |
+| `09-2.md`   | [mvortizr]            | Aug 17     |              |                |      |       |
+| `09-3.md`   | [ricalanis]           | Sep 3      |              |                |      |       |
+| `10.md`     | [ccaballeroh]         | Sep 3      |              |                |      |       |
+| `10-1.md`   | [jcremona]            | Sep 3      |              |                |      |       |
+| `10-2.md`   | [tiagogiraldo]        | Sep 5      |              |                |      |       |
+| `10-3.md`   | [ccaballeroh]         | Sep 6      |              |                |      |       |
+| `11.md`     | [juliotorrest]        | Sep 6      |              |                |      |       |
+| `11-1.md`   | [alceballosa]         | Sep 9      |    Sep 13    |                |      |       |
+| `11-2.md`   | [alceballosa]         | Sep 9      |              |                |      |       |
+| `11-3.md`   | [juliotorrest]        | Sep 11     |              |                |      |       |
+| `12.md`     | [je-santos]           | Sep 9      |              |                |      |       |
+| `12-1.md`   | [je-santos]           | Sep 9      |              |                |      |       |
+| `12-2.md`   | [GastonMazzei]        | Sep 11     |              |                |      |       |
+| `12-3.md`   | [zxul767]             | Sep 14     |              |                |      |       |
+| `13.md`     | [JonathanVSV]         | Sep 13     |              |                |      |       |
+| `13-1.md`   | [JonathanVSV]         | Sep 13     |              |                |      |       |
+| `13-2.md`   | [eugeniaft]           | Sep 15     |              |                |      |       |
+| `13-3.md`   | [xcastilla]           | Sep 16     |              |                |      |       |
+| `14.md`     |  [lcipolina]          | Sep 11     |   Sep 15     |                |      |       |
+| `14-1.md`   |  [lcipolina]          | Sep 11     |   Sep 15     |                |      |       |
+| `14-2.md`   |  [lcipolina]          | Sep 11     |   Sep 15     |                |      |       |
+| `14-3.md`   |  [lcipolina]          | Sep 11     |   Sep 15     |                |      |       |
 
 <!--
 Translator links: use "[username]: link" format to keep the readability of the table above.
