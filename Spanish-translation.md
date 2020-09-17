@@ -46,13 +46,13 @@
 | `06-1.md`   | [victorsergio]        | May 10     | July 5       |                |      |       |
 | `06-2.md`   | [victorsergio]        | April 13   | May 10       |                |      |       |
 | `06-3.md`   | [LecJackS]            | April 19   | May 2        |                |      |       |
-| `07.md`     | [dbparedes]           | July 26    |              |                |      |       |
-| `07-1.md`   | [dbparedes]           | July 26    |              |                |      |       |
-| `07-2.md`   | [dbparedes]           | July 26    |              |                |      |       |
-| `07-3.md`   | [dbparedes]           | July 26    |              |                |      |       |
-| `08.md`     | [victorsergio]        | July 17    |              |                |      |       |
-| `08-1.md`   | [LecJackS]            | Augs 08    |              |                |      |       |
-| `08-2.md`   | [mvortizr]            | Aug 17     | Sep 6        |                |      |       |
+| `07.md`     | [dbparedes]           | July 26    | Sep 10       |                |      |       |
+| `07-1.md`   | [dbparedes]           | July 26    | Sep 10       |                |      |       |
+| `07-2.md`   | [dbparedes]           | July 26    | Sep 10       |                |      |       |
+| `07-3.md`   | [dbparedes]           | July 26    | Sep 10       |                |      |       |
+| `08.md`     | [LecJackS]            | July 17    | Aug 13       |                |      |       |
+| `08-1.md`   | [LecJackS]            | Augs 08    | Aug 13       |                |      |       |
+| `08-2.md`   | [mvortizr]            | Aug 17     | Sep 10       |                |      |       |
 | `08-3.md`   | [victorsergio]        | July 17    |              |                |      |       |
 | `09.md`     | [mvortizr]            | Aug 17     | Sep 16       |                |      |       |
 | `09-1.md`   | [mvortizr]            | Aug 17     | Sep 16       |                |      |       |
