@@ -52,7 +52,7 @@
 | `08.md`     | [LecJackS]            | July 17    | Aug 13       |                |      |       |
 | `08-1.md`   | [LecJackS]            | Augs 08    | Aug 13       |                |      |       |
 | `08-2.md`   | [mvortizr]            | Aug 17     | Sep 10       |                |      |       |
-| `08-3.md`   | [victorsergio]        | July 17    | ??????       |                |      |       |
+| `08-3.md`   |         |     |        |                |      |       |
 | `09.md`     | [mvortizr]            | Aug 17     | Sep 16       |                |      |       |
 | `09-1.md`   | [mvortizr]            | Aug 17     | Sep 16       |                |      |       |
 | `09-2.md`   | [mvortizr]            | Aug 17     | Sep 16       |                |      |       |
