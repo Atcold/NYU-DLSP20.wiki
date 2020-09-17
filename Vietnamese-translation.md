@@ -11,7 +11,7 @@
 
 # Workload distribution
 
-| File name    | Translator                                               | Start Date        | Publish Date | Reviewers  | PR   | Notes |
-|:----------   |:-----------                                              |:-----------       |:-----------  |:-------    |:---- |:----- |
-|`README.md`   | [Huynh Nguyen](https://github.com/JohnsonNguyen1820)     | Sept 16, 2020     |:-----------  |:-------    |:---- |:----- |
-|`overview.md` | [Huynh Nguyen](https://github.com/JohnsonNguyen1820)     | Sept 16, 2020     |:-----------  |:-------    |:---- |:----- |
+| File name    | Translator                                               | Start Date        | Publish Date   | Reviewers  | PR   | Notes |
+|:----------   |:-----------                                              |:-----------       |:-----------    |:-------    |:---- |:----- |
+|`README.md`   | [Huynh Nguyen](https://github.com/JohnsonNguyen1820)     | Sept 16, 2020     |:-----------    |:-------    |:---- |:----- |
+|[overview.md](https://github.com/JohnsonNguyen1820/pytorch-Deep-Learning/blob/JohnsonNguyen1820-patch-1/vi/overvew.md) | [Huynh Nguyen](https://github.com/JohnsonNguyen1820)     | Sept 16, 2020     | Sept 16, 2020  |:-------    |:---- |:----- |
