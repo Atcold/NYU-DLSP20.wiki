@@ -43,18 +43,18 @@
 |`08-1.md`  | [Marco]             | May        | May 17       | [Francesca]|      | Review Approved |
 |`08-2.md`  | [Marco]             | May        | May 17       | [Francesca]|      | Review Approved |
 |`08-3.md`  | [Marco]             | May        | May 17       | [Francesca]|      | Review Approved |
-|`09.md`    | [Marco]             | May 24     | June 12      | [Francesca]|      |*Review in progress*|
-|`09-1.md`  | [Marco]             | May 24     | June 12      | [Francesca]|      |*Review in progress*|
-|`09-2.md`  | [Marco]             | June 24    | June 29      | [Francesca]|      |*Review in progress*|
-|`09-3.md`  | [Marco]             | June 24    | June 29      | [Francesca]|      |*Review in progress*|
+|`09.md`    | [Marco]             | May 24     | June 12      | [Francesca]| #567 |*Reviewed*|
+|`09-1.md`  | [Marco]             | May 24     | June 12      | [Francesca]| #567 |*Reviewed*|
+|`09-2.md`  | [Marco]             | June 24    | June 29      | [Francesca]| #567 |*Reviewed*|
+|`09-3.md`  | [Marco]             | June 24    | June 29      | [Francesca]| #567 |*Reviewed*|
 |`10.md`    | [Marco]             | July 10    |              |            |      |       |
 |`10-1.md`  | [Marco]             | August 1   |              |            |      |       |
 |`10-2.md`  | [Marco]             | August 1   |              |            |      |       |
 |`10-3.md`  | [Marco]             | August 1   | Sept. 6 (exp)|            |      |       |
-|`11.md`    | [Francesca]         | August 15  | Sept. 4      |            |      |*reviewable*|
-|`11-1.md`  | [Francesca]         | August 15  | Sept. 4      |            |      |*reviewable*|
-|`11-2.md`  | [Francesca]         | Sept. 4    | Sept. 16     |            |      |*reviewable*|
-|`11-3.md`  | [Francesca]         | Sept. 4    | Sept. 13     |            |      |*reviewable*|
+|`11.md`    | [Francesca]         | August 15  | Sept. 4      |            |      |*Reviewable*|
+|`11-1.md`  | [Francesca]         | August 15  | Sept. 4      |            |      |*Reviewable*|
+|`11-2.md`  | [Francesca]         | Sept. 4    | Sept. 16     |            |      |*Reviewable*|
+|`11-3.md`  | [Francesca]         | Sept. 4    | Sept. 13     |            |      |*Reviewable*|
 |`12.md`    | [Francesca]         |            |              |            |      |       |
 |`12-1.md`  | [Francesca]         |            |              |            |      |       |
 |`12-2.md`  | [Francesca]         |            |              |            |      |       |
