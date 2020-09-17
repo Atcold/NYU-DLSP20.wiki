@@ -14,7 +14,7 @@
 |:----------|:-----------          |:-----------|:-----------  |:-------    |:---- |:----- |
 |`README.md`|  [Anass Elhoud]      | August 20  | August 28             |       |   #499     |       |
 |`index.md` |    [Anass Elhoud]                | August  20   |  August 28     |          |   #499     |       |
-|`01.md` | [Anass Elhoud]          | August 20  |          August  20       |            |      |    #499   |
+|`01.md` | [Anass Elhoud]          | August 20  |          August  20       |            | #499     |       |
 |`01-1.md` | [Haya Alsharif]       | August 20  |              |            |      |       |
 |`01-2.md` |    [Ahmed Shahin]     | August 20  |  August 20   |            | #463 |       |
 |`01-3.md` | [Reem AlYami]         | August 20  |              |            |      |       |
