@@ -54,9 +54,9 @@
 | `08-1.md`   | [LecJackS]            | Augs 08    |              |                |      |       |
 | `08-2.md`   | [mvortizr]            | Aug 17     | Sep 6        |                |      |       |
 | `08-3.md`   | [victorsergio]        | July 17    |              |                |      |       |
-| `09.md`     | [mvortizr]            | Aug 17     |              |                |      |       |
-| `09-1.md`   | [mvortizr]            | Aug 17     |              |                |      |       |
-| `09-2.md`   | [mvortizr]            | Aug 17     |              |                |      |       |
+| `09.md`     | [mvortizr]            | Aug 17     | Sep 16       |                |      |       |
+| `09-1.md`   | [mvortizr]            | Aug 17     | Sep 16       |                |      |       |
+| `09-2.md`   | [mvortizr]            | Aug 17     | Sep 16       |                |      |       |
 | `09-3.md`   | [ricalanis]           | Sep 3      |              |                |      |       |
 | `10.md`     | [ccaballeroh]         | Sep 3      |              |                |      |       |
 | `10-1.md`   | [jcremona]            | Sep 3      |              |                |      |       |
