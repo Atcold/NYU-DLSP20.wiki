@@ -67,14 +67,14 @@
 | `11-3.md`   | [juliotorrest]        | Sep 11     |              |                |      |       |
 | `12.md`     | [je-santos]           | Sep 9      |              |                |      |       |
 | `12-1.md`   | [je-santos]           | Sep 9      |              |                |      |       |
-| `12-2.md`   | [GastonMazzei]        | Sep 11     |              |                |      |       |
+| `12-2.md`   | [GastonMazzei]        | Sep 11     |              | [zxul767]      |      |       |
 | `12-3.md`   | [zxul767]             | Sep 14     |              | [xcastilla]    | 555  |       |
 | `13.md`     | [JonathanVSV]         | Sep 13     | Sep 13       |                |      |       |
 | `13-1.md`   | [JonathanVSV]         | Sep 13     | Sep 13       |                |      |       |
 | `13-2.md`   | [eugeniaft]           | Sep 15     |              |                |      |       |
 | `13-3.md`   | [xcastilla]           | Sep 16     |              |                |      |       |
 | `14.md`     |  [lcipolina]          | Sep 11     |   Sep 15     |                |      |       |
-| `14-1.md`   |  [lcipolina]          | Sep 11     |   Sep 15     |                |      |       |
+| `14-1.md`   |  [lcipolina]          | Sep 11     |   Sep 15     | [zxul767]      |      |       |
 | `14-2.md`   |  [lcipolina]          | Sep 11     |   Sep 15     |                |      |       |
 | `14-3.md`   |  [lcipolina]          | Sep 11     |   Sep 15     |                |      |       |
 
