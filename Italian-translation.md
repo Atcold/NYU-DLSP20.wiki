@@ -51,10 +51,10 @@
 |`10-1.md`  | [Marco]             | August 1   |              |            |      |       |
 |`10-2.md`  | [Marco]             | August 1   |              |            |      |       |
 |`10-3.md`  | [Marco]             | August 1   | Sept. 6 (exp)|            |      |       |
-|`11.md`    | [Francesca]         | August 15  | Sept. 4      |            | #496 |*reviewable*|
-|`11-1.md`  | [Francesca]         | August 15  | Sept. 4      |            | #496 |*reviewable*|
-|`11-2.md`  | [Francesca]         | Sept. 4    | Sept. 16     |            | #554 |*reviewable*|
-|`11-3.md`  | [Francesca]         | Sept. 4    | Sept. 13     |            | #554 |*reviewable*|
+|`11.md`    | [Francesca]         | August 15  | Sept. 4      |            |      |*reviewable*|
+|`11-1.md`  | [Francesca]         | August 15  | Sept. 4      |            |      |*reviewable*|
+|`11-2.md`  | [Francesca]         | Sept. 4    | Sept. 16     |            |      |*reviewable*|
+|`11-3.md`  | [Francesca]         | Sept. 4    | Sept. 13     |            |      |*reviewable*|
 |`12.md`    | [Francesca]         |            |              |            |      |       |
 |`12-1.md`  | [Francesca]         |            |              |            |      |       |
 |`12-2.md`  | [Francesca]         |            |              |            |      |       |
