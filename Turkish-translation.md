@@ -10,20 +10,30 @@ En çok kullanılan kelimeler ve uygun Türkçe karşılıkları buraya eklenebi
 |`01-1.md`  | [yigit]             |June 12     |              | [M.Selim]  | #364 |       |
 |`01-2.md`  | [Tuğba]             |September 9 |September 11  | [yigit]    |      |       |
 |`01-3.md`  | [Tuğba]             |September 9 |              | [yigit]    |      |       |
+|`lec01.sbv`|                     |            |              |            |      |       |
+|`pra01.sbv`|                     |            |              |            |      |       |
 |`02.md`    | [İrem]              |            |              |            |      |       |
 |`02-1.md`  | [İrem]              |            |              |            |      |       |             
 |`02-2.md`  | [M.Selim]           |June 13     |              |            |      |       |
 |`02-3.md`  | [M.Selim]           |June 14     |              |            |      |       |
+|`lec02.sbv`|                     |            |              |            |      |       |
+|`pra02.sbv`|                     |            |              |            |      |       |
 |`03.md`    | [Meva]              |June 12     |  June 12     | [Emir]     |#345  |reviewed (#366)  |
 |`03-1.md`  | [Meva]              |June 12     |  June 12     | [Emir]     |#345  |reviewed (#401)       |    
 |`03-2.md`  | [Onur]              |July 19     |  July 19     |            |      |       |                    
 |`03-3.md`  | [Onur]              |            |              |            |      |       |       
+|`lec03.sbv`|                     |            |              |            |      |       |
+|`pra03.sbv`|                     |            |              |            |      |       |
 |`04.md`    | [Yavuz]             |June 15     |  June 16     | [Meva]     |#355  |reviewed (#533) |
 |`04-1.md`  | [Yavuz]             |June 15     |  June 16     | [Meva]     |#355  |reviewed (#533) |
+|`lec04.sbv`|                     |            |              |            |      |       |
+|`pra04.sbv`|                     |            |              |            |      |       |
 |`05.md`    | [Melike]            |June 15     |  July 18     | [Meva]     |#409  |reviewed (#533) |
 |`05-1.md`  | [Melike]            |June 15     |  July 18     | [Meva]     |#409  |reviewed (#533) |
 |`05-2.md`  | [Melike]            |June 16     |              |            |      |       |
 |`05-3.md`  | [Melike]            |June 16     |              |            |      |       |
+|`lec05.sbv`|                     |            |              |            |      |       |
+|`pra05.sbv`|                     |            |              |            |      |       |
 |`06.md`    | [İrem]              |June 23     |June 23       |[Meva]      |#381  |reviewed (#485) |
 |`06-1.md`  | [İrem]              |June 23     |June 23       |[Meva]      |#381  |reviewed (#485)|
 |`06-2.md`  | [İrem]              |June 17     |June 17       |[Meva]      |#365  |reviewed (#485)|
