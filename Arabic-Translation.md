@@ -49,7 +49,7 @@
 |`lecture06.sbv`  |||||||
 |`practicum06.sbv`|||||||
 |`07.md` |[Abdullah Alahmad] | August 31  |              |            |      |       |
-|`07-1.md`|[[Raghad Alnouri](https://github.com/RaghadAlnouri)]| Sep 18|||||
+|`07-1.md`|[Raghad Alnouri(https://github.com/RaghadAlnouri)]| Sep 18|||||
 |`07-2.md`|||||||
 |`07-2.md`|||||||
 |`08.md`  |||||||
