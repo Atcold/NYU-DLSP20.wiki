@@ -144,6 +144,7 @@ Dampening Factor | عامل اخماد
 Self Supervised Learning | التعلم بالإشراف الذاتي
 Supervised Learning | التعلم بالإشراف
 Unsupervised Learning | التعلم بدون إشراف
+Regularization Methods | أساليب التنظيم
 
 Term| Explanation
 --- | ---
