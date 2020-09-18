@@ -156,7 +156,7 @@ dropout | *dropout*
 embedding | *embedding* / incrustación
 ensemble | 
 explicit | explícito
-frame | *frame*
+frame | *frame* / recuadro
 fully connected layer | capa totalmente conectada
 gradient descent| descenso de gradiente
 hierarchical representation | representación jerárquica
