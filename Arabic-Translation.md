@@ -50,8 +50,8 @@
 |`practicum06.sbv`|||||||
 |`07.md` |[Abdullah Alahmad] | August 31  |              |            |      |       |
 |`07-1.md`|[Raghad Alnouri]| Sep 18|||||
-|`07-2.md`|||||||
-|`07-2.md`|||||||
+|`07-2.md`|[Mahmoud Elnaggar]|Sep 18|||||
+|`07-3.md`|[Mahmoud Elnaggar]|Sep 18|||||
 |`08.md`  |||||||
 |`08-1.md`|||||||
 |`08-2.md`|||||||
