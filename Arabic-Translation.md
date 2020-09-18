@@ -18,26 +18,68 @@
 |`01-1.md` | [Haya Alsharif]       | August 20  |              |            |      |       |
 |`01-2.md` |    [Ahmed Shahin]     | August 20  |  August 20   |            | #463 |       |
 |`01-3.md` | [Reem AlYami]         | August 20  |              |            |      |       |
+|`lecture01.sbv`  |||||||
+|`practicum01.sbv`|||||||
 |`02.md` | [Muhammed Abogazia]         | August 20  |              |            | #467 |       |
 |`02-1.md` | [Jafar Albadarneh]         | August 21  |              |            |      |       |
 |`02-2.md` |    [Ahmed Shahin]     | August 21  |              |            |      |       |
+|`lecture02.sbv`  |||||||
+|`practicum02.sbv`|||||||
 |`03.md` | [Aissam Out]| August 22  |  September 3 |            | #469 |       |
 |`03-1.md` | [Ebtesam J. Alqahtani]| August 21  |              |            |      |       |
 |`03-2.md` |[Mohamed Adel Musallam]| August 20  |              |        |     #476  |       |
 |`03-3.md` |[Mohamed Adel Musallam]| August 27  |              |        |       |       |
+|`lecture03.sbv`  |||||||
+|`practicum03.sbv`|||||||
 |`04.md` |[Ahmed Alhassan]| August 20  |  August 22  |            | #470 |       |
 |`04-1.md` |[Ahmed Alhassan]| August 20  | August 22  |            | #470 |       |
-|`05-1.md` |[Wejdan AlOtaibi](https://github.com/WejdanAlOtaibi)      | August 21  |              |            |      |       |
-|`06.md` |[Abdo]| August 21  |              |            |      |       |
-|`06-1.md` |[Abdo]| August 21  |              |            |      |       |
+|`practicum04.sbv`|||||||
 |`05.md` |    [Ala Alsanabani]     | August 22  |              |            | #471 |       |
 |`05-2.md` |    [Mohammed Almakki]     | August 24  |              |            |  |       |
 |`05-3.md` |    [Mohammed Almakki]     | August 24  |              |            |  |       |
-|`07.md` |[Abdullah Alahmad] | August 31  |              |            |      |       |
+|`05-1.md` |[Wejdan AlOtaibi](https://github.com/WejdanAlOtaibi)      | August 21  |              |            |      |       |
+|`lecture05.sbv`  |||||||
+|`practicum05.sbv`|||||||
+|`06.md` |[Abdo]| August 21  |              |            |      |       |
+|`06-1.md` |[Abdo]| August 21  |              |            |      |       |
 |`06.md` |  [AliEl-01]       | Sep 1  | Sep 9  |            | #530 |       |
 |`06-1.md`|  [AliEl-01]      | Sep 1  | Sep 9  |            | #530 |       |
 |`06-2.md`|  [AliEl-01]      | Sep 9  | Sep 17 |            |      |       |
 |`06-3.md`|  [AliEl-01]      | Sep 13 | Sep 17 |            |      |       |
+|`lecture06.sbv`  |||||||
+|`practicum06.sbv`|||||||
+|`07.md` |[Abdullah Alahmad] | August 31  |              |            |      |       |
+|`07-1.md`|||||||
+|`07-2.md`|||||||
+|`07-2.md`|||||||
+|`08.md`  |||||||
+|`08-1.md`|||||||
+|`08-2.md`|||||||
+|`08-2.md`|||||||
+|`09.md`  |||||||
+|`09-1.md`|||||||
+|`09-2.md`|||||||
+|`09-2.md`|||||||
+|`10.md`  |||||||
+|`10-1.md`|||||||
+|`10-2.md`|||||||
+|`10-2.md`|||||||
+|`11.md`  |||||||
+|`11-1.md`|||||||
+|`11-2.md`|||||||
+|`11-2.md`|||||||
+|`12.md`  |||||||
+|`12-1.md`|||||||
+|`12-2.md`|||||||
+|`12-2.md`|||||||
+|`13.md`  |||||||
+|`13-1.md`|||||||
+|`13-2.md`|||||||
+|`13-2.md`|||||||
+|`14.md`  |||||||
+|`14-1.md`|||||||
+|`14-2.md`|||||||
+|`14-2.md`|||||||
 
 
 <!--
