@@ -153,9 +153,10 @@ clustering | agrupamiento
 cybernetic | cibernética
 deep-learning | aprendizaje profundo
 dropout | *dropout*
-embedding | *embedding*
+embedding | *embedding* / incrustación
 ensemble | 
 explicit | explícito
+frame ! *frame*
 fully connected layer | capa totalmente conectada
 gradient descent| descenso de gradiente
 hierarchical representation | representación jerárquica
