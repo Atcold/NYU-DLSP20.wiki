@@ -174,12 +174,15 @@ Energy-Based factor graph | 能量基础因素图形
 forward algorithm | 前向式算法
 Vanilla | 基础型
 Receptive Field | 接收视野
+parameters(programming) | 形参
+argument(programming) | 实参
 
 ## Names of people
 
 Term| Targeted Chinese
 --- | ---
 Kunihiko Fukishima | 福岛邦彦
+
 
 ## Do not translate
 
