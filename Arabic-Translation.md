@@ -146,6 +146,7 @@ Supervised Learning | التعلم بالإشراف
 Unsupervised Learning | التعلم بدون إشراف
 Regularization Methods | أساليب التنظيم
 Contrastive Methods | أساليب التباين
+Normalized Probability Density | كثافة احتمالية مسوّاه
 
 Term| Explanation
 --- | ---
