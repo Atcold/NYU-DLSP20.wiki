@@ -150,7 +150,6 @@ cost function | función de costo
 cluster | clúster
 ClusterFit | ClusterFit
 clustering | agrupamiento
-Contrastive Learning | Aprendizaje contrastivo
 cybernetic | cibernética
 deep-learning | aprendizaje profundo
 dropout | *dropout*
