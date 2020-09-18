@@ -159,6 +159,7 @@ explicit | explícito
 fully connected layer | capa totalmente conectada
 gradient descent| descenso de gradiente
 hierarchical representation | representación jerárquica
+Jigsaw Pretraining | Preentrenamiento del Rompecabezas
 image classification | clasificación de imágenes
 image segmentation | segmentación de imágenes
 implicit | implícito
@@ -168,7 +169,7 @@ Jupyter Notebook | *Jupyter Notebook*
 lane tracking |
 logistic regression | regresión logística
 loss function | función de pérdida
-Mean Average Precision | Precisión Promedio de la Media
+Mean Average Precision | Media de Precisión Promedio
 Nash equilibrium | equilibrio de Nash
 natural language understanding | comprensión del lenguaje natural
 natural language processing | procesamiento del lenguaje natural
@@ -202,6 +203,7 @@ Term| Explanation
 --- | ---
 actor critic | Actor Critic
 CNN | Convolutional Neural Network 
+Jigsaw Pretraining | It's the pretraining of a network using the jigsaw puzzle proxy task. 
 GAN | Generative Adversarial Network 
 GPU | Graphic Processing Unit
 ReLU | Rectified linear unit
