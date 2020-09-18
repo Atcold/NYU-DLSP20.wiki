@@ -58,7 +58,7 @@
 |`10-3.md`  | [Elizabeth Zhao] | 2020-06-25 | 2020-07-02 |
 |`11.md`  |[titusjgr] | 2020-09-03 | 2020-09-04|
 |`11-1.md`  |  [Jonathan Sum] | 2020-07-01 | 2020-07-06 |
-|`11-2.md`  |
+|`11-2.md`  |  [Che Wang] | 2020-09-18 |  |
 |`11-3.md`  |  [Jonathan Sum] | 2020-07-05 | 2020-07-10 |
 |`12.md`  |[Jonathan Sum]| 2020-09-02 | 2020-09-04 |
 |`12-1.md`  | [eric] | 2020-06-27 | |
@@ -93,6 +93,7 @@ Translator links: use "[username]: link" format to keep the readability of the t
 [Elizabeth Zhao]: https://github.com/lizruonan
 [Zeping Zhan]: https://github.com/zepingz
 [Jonathan Sum]: https://github.com/JonathanSum
+[Che Wang]: https://github.com/watchernyu
 
 # Terminology conventions
 
