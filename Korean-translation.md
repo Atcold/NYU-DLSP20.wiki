@@ -12,24 +12,35 @@
 |`01-1.md`  |[Gio]                | March 23   | March 25     |[atcold]    |
 |`01-2.md`  |[Gio]                | March 25   | March 27     |[atcold]    |
 |`01-3.md`  |[Ryan]               | March 27   | April 4      |[Gio]       |
+|`lecture01.sbv`  |||||
+|`practicum01.sbv`|||||
 |`02.md`    |[Chanseok]           | March 24   | March 25     |[Gio]       |
 |`02-1.md`  |[Chanseok]           | March 30   | April 1      |[Gio]       |
 |`02-2.md`  |[SeungHeon]          | March 27   | April 1      |[Chanseok], [Gio]  |
 |`02-3.md`  |[Yujin]              | April 4    | April 6      |[SeungHeon] |
+|`lecture02.sbv`  |||||
+|`practicum02.sbv`|||||
 |`03.md`    | [Jinwoo]            | March 27   | April 3      |[Gio]       |
 |`03-1.md`  | [Jinwoo]            | March 27   | April 3      |[Gio]       |
 |`03-2.md`  | [Wonseon]           | March 27   | March 30     |[Gio]       |
 |`03-3.md`  | [Seok Hoan]         | March 27   | April 8      |[Yujin]     |
+|`lecture03.sbv`  |||||
+|`practicum03.sbv`|||||
 |`04.md`    |[Choong Hee]         | March 25   | March 30     |[atcold]    |
 |`04-1.md`  |[Choong Hee]         | March 27   | March 30     |[atcold]    |
+|`practicum04.sbv`|||||
 |`05.md`    |[Ryan]               | April 3    | April 4      |[Yujin]     |
 |`05-1.md`  |[Jieun]              | March 31   | April 6      |[Yujin]     |
 |`05-2.md`  |[Jieun]              | April 1    | April 6      |[Yujin]     |
 |`05-3.md`  |[Choong Hee]         | March 30   | April 6      |[Yujin]     |
+|`lecture05.sbv`  |||||
+|`practicum05.sbv`|||||
 |`06.md`    |[Yujin]              | April 17   | April 20     |[Gio]       |
 |`06-1.md`  |[Yujin]              | April 17   | April 26     |[Gio]       |
 |`06-2.md`  |[Junha]              | April 19   | May 8        |[Gio]       |
 |`06-3.md`  |[Seok Hoan]          | May 3      | May 8        |[Chanseok]  |
+|`lecture06.sbv`  |||||
+|`practicum06.sbv`|||||
 |`07.md`    |[Seok Hoan]          | June 25    | August 5     |[Gio]       |
 |`07-1.md`  |[Seok Hoan]          | June 25    | August 5     |[Gio]       |
 |`07-2.md`  |[Yujin]              | July 4     | July 17      |[Gio]       |
