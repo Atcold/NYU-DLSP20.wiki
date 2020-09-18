@@ -145,6 +145,7 @@ chain rule | regla de la cadena
 computer vision | visión por computadora
 contrast normalization | normalización de contraste
 contrastive learning | aprendizaje contrastivo
+CPC: Contrastive Predictive Coding | CPC: Codificación Predictiva Contrastiva
 convolution | convolución
 cost function | función de costo
 cluster | clúster
