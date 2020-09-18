@@ -26,10 +26,10 @@
 | `02-3.md`   | [AndresCastro]        | March 24   | April 03     |                |      |       |
 | `lecture02.sbv`   | [xcastilla]     | Sep 16     |              |                |      |       |
 | `practicum02.sbv` | [xcastilla]     | Sep 16     |              |                |      |       |
-| `03.md`     | [je-santos]           | March 24   | Apr 3        |                |      |       |
-| `03-1.md`   | [je-santos]           | March 24   | Mar 24       |                |      |       |
-| `03-2.md`   | [LecJackS]            | April 02   | April 03     |                |      |       |
-| `03-3.md`   | [LecJackS]            | April 02   | April 03     |                |      |       |
+| `03.md`     | [je-santos]           | March 24   | Apr 3        | [ccaballeroh]  |      |       |
+| `03-1.md`   | [je-santos]           | March 24   | Mar 24       | [ccaballeroh]  |      |       |
+| `03-2.md`   | [LecJackS]            | April 02   | April 03     | [ccaballeroh]  |      |       |
+| `03-3.md`   | [LecJackS]            | April 02   | April 03     | [ccaballeroh]  |      |       |
 | `lecture03.sbv`   |                 |            |              |                |      |       |
 | `practicum03.sbv` |                 |            |              |                |      |       |
 | `04.md`     | [Manuel Piñar-Molina] | March 25   | Mar 26       |                |      |       |
