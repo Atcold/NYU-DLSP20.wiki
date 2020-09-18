@@ -101,6 +101,7 @@ Translator links: use "[username]: link" format to keep the readability of the t
 [Abdullah Alahmad]: https://github.com/abdullah852
 [AliEl-01]: https://github.com/AliEl-01
 [Raghad Alnouri]: https://github.com/RaghadAlnouri
+[Mahmoud Elnaggar]: https://github.com/mraafat89
 # Terminology conventions
 
 ## Rules
