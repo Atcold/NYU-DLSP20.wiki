@@ -162,6 +162,7 @@ sequential model | 序列模型
 shearing | 错切
 stochastic gradient descent | 随机梯度下降法
 supervised learning|监督学习
+TDNN | 时延神经网络
 tensor | 张量
 translation | 平移
 trajectory | 轨迹
