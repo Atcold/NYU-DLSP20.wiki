@@ -145,6 +145,7 @@ Self Supervised Learning | التعلم بالإشراف الذاتي
 Supervised Learning | التعلم بالإشراف
 Unsupervised Learning | التعلم بدون إشراف
 Regularization Methods | أساليب التنظيم
+Contrastive Methods | أساليب التباين
 
 Term| Explanation
 --- | ---
