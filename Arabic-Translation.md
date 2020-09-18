@@ -49,7 +49,7 @@
 |`lecture06.sbv`  |||||||
 |`practicum06.sbv`|||||||
 |`07.md` |[Abdullah Alahmad] | August 31  |              |            |      |       |
-|`07-1.md`|[Raghad Alnouri](https://github.com/RaghadAlnouri)| Sep 18|||||
+|`07-1.md`|[Raghad Alnouri]| Sep 18|||||
 |`07-2.md`|||||||
 |`07-2.md`|||||||
 |`08.md`  |||||||
@@ -100,6 +100,7 @@ Translator links: use "[username]: link" format to keep the readability of the t
 [Mohammed Almakki]: https://github.com/MohamedAlmaki
 [Abdullah Alahmad]: https://github.com/abdullah852
 [AliEl-01]: https://github.com/AliEl-01
+[Raghad Alnouri]: https://github.com/RaghadAlnouri
 # Terminology conventions
 
 ## Rules
