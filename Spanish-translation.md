@@ -144,7 +144,7 @@ bias | sesgo
 chain rule | regla de la cadena
 computer vision | visión por computadora
 contrast normalization | normalización de contraste
-Contrastive Learning | Aprendizaje Contrastivo
+contrastive learning | aprendizaje contrastivo
 convolution | convolución
 cost function | función de costo
 cluster | clúster
@@ -186,7 +186,8 @@ scaling | escalamiento
 self-supervised learning | aprendizaje auto-supervisado
 scalar | escalar
 semantic segmentation | segmentación semántica
-shearing | 
+shearing |
+Siamese Network | Red Siamesa 
 speech recognition | reconocimiento del habla
 stochastic gradient descent | descenso de gradiente estocástico (SGD)
 supervised learning | aprendizaje supervisado
