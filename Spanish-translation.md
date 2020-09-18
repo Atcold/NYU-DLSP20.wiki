@@ -159,12 +159,12 @@ explicit | explícito
 fully connected layer | capa totalmente conectada
 gradient descent| descenso de gradiente
 hierarchical representation | representación jerárquica
-Jigsaw Pretraining | Preentrenamiento del Rompecabezas
 image classification | clasificación de imágenes
 image segmentation | segmentación de imágenes
 implicit | implícito
 inference | inferencia
 Jacobian matrix | matriz Jacobiana / Jacobiano
+Jigsaw Pretraining | Preentrenamiento del Rompecabezas
 Jupyter Notebook | *Jupyter Notebook*
 lane tracking |
 logistic regression | regresión logística
