@@ -141,6 +141,7 @@ mini-batching | التحزيم الصغير
 Stochastic Gradient Ascent | صعود تدريجي عشوائي
 Stochastic Gradient Descent | نزول تدريجي عشوائي
 Dampening Factor | عامل اخماد
+Self Supervised Learning | التعلم تحت الإشراف الذاتي
 
 Term| Explanation
 --- | ---
