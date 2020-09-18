@@ -144,6 +144,7 @@ bias | sesgo
 chain rule | regla de la cadena
 computer vision | visión por computadora
 contrast normalization | normalización de contraste
+Contrastive Learning | Aprendizaje Contrastivo
 convolution | convolución
 cost function | función de costo
 cluster | clúster
