@@ -52,10 +52,10 @@
 |`07-1.md`|[Raghad Alnouri]| Sep 18|||||
 |`07-2.md`|[Mahmoud Elnaggar]|Sep 18|||||
 |`07-3.md`|[Mahmoud Elnaggar]|Sep 18|||||
-|`08.md`  |||||||
-|`08-1.md`|||||||
-|`08-2.md`|||||||
-|`08-2.md`|||||||
+|`08.md`  |[Mohamed AboTaleb]|Sep 18|||||
+|`08-1.md`|[Mohamed AboTaleb]|Sep 18|||||
+|`08-2.md`|[Mohamed AboTaleb]|Sep 18|||||
+|`08-2.md`|[Mohamed AboTaleb]|Sep 18|||||
 |`09.md`  |||||||
 |`09-1.md`|||||||
 |`09-2.md`|||||||
@@ -102,6 +102,7 @@ Translator links: use "[username]: link" format to keep the readability of the t
 [AliEl-01]: https://github.com/AliEl-01
 [Raghad Alnouri]: https://github.com/RaghadAlnouri
 [Mahmoud Elnaggar]: https://github.com/mraafat89
+[Mohamed AboTaleb]: https://github.com/Mohamed-AboTaleb
 # Terminology conventions
 
 ## Rules
