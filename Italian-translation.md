@@ -18,24 +18,35 @@
 |`01-1.md`  | [Nantas]            | Apr 1      | Apr 1        | [Marco]    |      | Review approved |
 |`01-2.md`  | [Stefano]           | March 27   | March 29     | [Marco]    |      | Review approved |
 |`01-3.md`  | [Edoardo]           | March      | March 29     | [Marco]    |      | Review approved |
+|`lecture01.sbv`  |||||||
+|`practicum01.sbv`|||||||
 |`02.md`    | [Edoardo]           | March      | March 29     | [Marco]    |      | Review approved |
 |`02-1.md`  | [Edoardo]           | March      | Jun 27       | [Marco]    |      | Review approved |
 |`02-2.md`  | [Yuri]              | March 30   | April 14     | [Marco]    |      | Review approved |
 |`02-3.md`  | [Yuri]              | April 06   | April 14     | [Marco]    |      | Review approved |
+|`lecture02.sbv`  |||||||
+|`practicum02.sbv`|||||||
 |`03.md`    | [Marco]             | March 30   | April 2      | [Francesca]|      | Review approved |
 |`03-1.md`  | [Marco]             | March 31   | April 2      | [Francesca]|      | Review approved |
 |`03-2.md`  | [Francesca]         | April 6    | April 27     | [Marco]    |      | Review approved |
 |`03-3.md`  | [Francesca]         | April 17   | April 27     | [Marco]    |      | Review approved |
+|`lecture03.sbv`  |||||||
+|`practicum03.sbv`|||||||
 |`04.md`    | [Marco]             | April 3    | April 6      | [Francesca]|      | Review approved |
 |`04-1.md`  | [Marco]             | April 3    | April 6      | [Francesca]|      | Review approved |
+|`practicum04.sbv`|||||||
 |`05.md`    | [Marco]             | April 7    | April 10     | [Francesca]|      | Review approved |
 |`05-1.md`  | [Marco]             | April 8    | April 10     | [Francesca]|      | Review approved |
 |`05-2.md`  | [Marco]             | April 11   | April 19     | [Francesca]|      | Review approved |
 |`05-3.md`  | [Marco]             | April 12   | April 19     | [Francesca]|      | Review approved |
+|`lecture05.sbv`  |||||||
+|`practicum05.sbv`|||||||
 |`06.md`    | [Francesca]         | April 21   | April 21     |            |      |*reviewable*|
 |`06-1.md`  | [Alessio]           | April 25   | May 8th      | [Francesca]|      |*Reviewed*|
 |`06-2.md`  | [Alessio]           | April 25   | August 3th   | [Francesca]| #438 |*reviewable*|
 |`06-3.md`  | [Alessio]           | April 25   | August 9th   | [Francesca]| #438 |*reviewable*|
+|`lecture06.sbv`  |||||||
+|`practicum06.sbv`|||||||
 |`07.md`    | [Michela]           | April      | May 13       | [Francesca]|      | Review Approved |
 |`07-1.md`  | [Michela]           | April      | May 22       | [Francesca]|      | Review Approved |
 |`07-2.md`  | [Marco]             | April      | May 05       | [Francesca]|      | Review Approved |
