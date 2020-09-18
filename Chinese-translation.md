@@ -12,20 +12,29 @@
 |`01-1.md`  |[lejinghu], [Mingyang]||[x]|[zhounan]   |
 |`01-2.md`  |[jiqihumanR]         ||[x]|[lejinghu]  |
 |`01-3.md`  |[titusjgr]           ||[x]|[Lin]       |
+|`lecture01.sbv`  |||||
+|`practicum01.sbv`|||||
 |`02.md`    |[Matt]               ||[x]|[Yusu]      |
 |`02-1.md`  |[eric]               ||[x]|[Mingyang]  |
 |`02-2.md`  |[titusjgr]           ||[x]|[Shengkun Tang]|
 |`02-3.md`  |[titusjgr]           ||[x]|[Shengkun Tang]|
+|`lecture02.sbv`  |||||
+|`practicum02.sbv`|||||
 |`03.md`    |[jiqihumanR]         |            |[x]| [Mingyang] ⌛ |
 |`03-1.md`  |[jiqihumanR]         |            |[x]| [Mingyang] ⌛ |
 |`03-2.md`  |[Mingyang]           |            |[x]| |
 |`03-3.md`  |[Matt]               |            |[x]| [Mingyang] ⌛ |
+|`lecture03.sbv`  |||||
+|`practicum03.sbv`|||||
 |`04.md`    |[jiqihumanR]         |            |[x]||
 |`04-1.md`  |[jiqihumanR]         |            |[x]||
+|`practicum04.sbv`|||||
 |`05.md`    |[Shengkun Tang]      |            |[x]||
 |`05-1.md`  |[Shengkun Tang]      |            |[x]||
 |`05-2.md`  |[Harry Yang]         |            |[x]||
 |`05-3.md`  |[titusjgr]           |2020-04-04|2020-04-13||
+|`lecture05.sbv`  |||||
+|`practicum05.sbv`|||||
 |`06.md`    |[jiqihumanR]         |2020-04-17|[x]||
 |`06-1.md`  |[jiqihumanR]        |2020-04-17|  ||
 |`06-2.md`  |  [Jonathan Sum] | 2020-06-10 | 2020-06-20 |
