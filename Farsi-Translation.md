@@ -83,6 +83,7 @@ Translator links: use "[username]: link" format to keep the readability of the t
 e.g.
 -->
 [xcastilla]:https://github.com/xcastilla
+[KooroshMoslemi]:https://github.com/KooroshMoslemi
 
 
 # Terminology conventions
