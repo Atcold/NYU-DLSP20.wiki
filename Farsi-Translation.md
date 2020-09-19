@@ -22,8 +22,8 @@
 | `practicum01.sbv` | [Arya Varaste Nezhad]|            |              |                |      |       |
 | `02.md`     | [Nahal Mirzaie](https://github.com/mirzanahal)                      | 19 September            |              |                |      |       |
 | `02-1.md`   | [Nahal Mirzaie](https://github.com/mirzanahal)                      | 19 September           |              |                |      |       |
-| `02-2.md`   |                       |            |              |                |      |       |
-| `02-3.md`   | [Hamed RahmaniKhezri]                      |            |              |                |      |       |
+| `02-2.md`   |[Zahra Hosseini](https://github.com/zahrahosseini99)                       |            |              |                |      |       |
+| `02-3.md`   |  [Zahra Hosseini](https://github.com/zahrahosseini99)                      |            |              |                |      |       |
 | `lecture02.sbv`   |                 |            |              |                |      |       |
 | `practicum02.sbv` |                 |            |              |                |      |       |
 | `03.md`     |   [Puria Azadi]       |       25 Sept. 2020     |              |                |      |       |
@@ -41,10 +41,10 @@
 | `05-3.md`   | [Reza Tavasoli] | 21 Sept. 2020 |              |                |      |       |
 | `lecture05.sbv`   |                 |            |              |                |      |       |
 | `practicum05.sbv` |                 |            |              |                |      |       |
-| `06.md`     | [Alireza Moradi] | 23 Sept. 2020 |              |                |      |       |
-| `06-1.md`   | [Alireza Moradi] | 23 Sept. 2020 |              |                |      |       |
-| `06-2.md`   | [Alireza Moradi] | 23 Sept. 2020 |              |                |      |       |
-| `06-3.md`   | [Alireza Moradi] | 23 Sept. 2020 |              |                |      |       |
+| `06.md`     | [Alireza Moradi] | 22 September |              |                |      |       |
+| `06-1.md`   | [Alireza Moradi] | 22 September |              |                |      |       |
+| `06-2.md`   | [Alireza Moradi] | 22 September |              |                |      |       |
+| `06-3.md`   | [Alireza Moradi] | 22 September |              |                |      |       |
 | `07.md`     |                       |            |              |                |      |       |
 | `07-1.md`   |                       |            |              |                |      |       |
 | `07-2.md`   |                       |            |              |                |      |       |
@@ -89,7 +89,6 @@ e.g.
 [Arya Varaste Nezhad]:https://github.com/varaste
 [Alireza Moradi]:https://github.com/alireza1044
 [Puria Azadi]:https://github.com/pazadimo
-[Hamed RahmaniKhezri](https://github.com/hamedsteiner)
 # Terminology conventions
 
 ## Rules
