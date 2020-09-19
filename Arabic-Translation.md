@@ -138,6 +138,7 @@ Entropy | مقدار الاضطراب
 Feature | خاصية
 Features | خواص
 Features representations | تمثيلات الخصائص
+Generalization | التعميم
 Gradients | الانحدارات
 Gradient descent algorithm | خوارزمية الإنحدار التدريجي
 Inference | استدلال
