@@ -120,20 +120,20 @@ Term| Translation
 --- | ---
 activation | فعال سازی
 activation function | تابع فعالساز
-affine transformation |
+affine transformation | انتقال آفین
 (artificial) neural network | شبکه عصبی مصنوعی
-autoencoder |
+autoencoder | کد کننده خودکار
 autonomous vehicles | ماشین های خودران
-backpropagation | 
-batch normalization |
-bias |
+backpropagation | پس انتشار
+batch normalization | 
+bias | خطا
 chain rule | قاعده ی زنجیره ای 
 computer vision | بینایی ماشین
 contrast normalization |
 contrastive learning |
 contrastive loss |
 CPC: Contrastive Predictive Coding |
-convolution |پیچش 
+convolution | کانولوشن 
 cost function | تابع هزینه
 cluster | خوشه
 ClusterFit |
@@ -156,20 +156,20 @@ Jacobian matrix | ماتریس ژاکوبی
 Jigsaw Pretraining |
 Jupyter Notebook | Jupyter Notebook
 lane tracking |
-logistic regression |
-loss function | 
+logistic regression | رگرسوین لاجیستیک
+loss function | تابع خطا
 Mean Average Precision | 
 Nash equilibrium | تعادل نش
-natural language understanding |
+natural language understanding | فهم زبان‌های طبیعی
 natural language processing | پردازش زبان طبیعی
 nearest neighbor | نزدیک ترین همسایه
-object detection | 
-one-hot |
+object detection | شناسایی شی
+one-hot | one-hot
 pattern recognition | تشخیص الگو
-PIRL: Self-supervised learning of Pre-text Invariant Representations |
+PIRL: Self-supervised learning of Pre-text Invariant Representations | 
 pooling | سرکشی
 reflection | بازتاب
-regularization |
+regularization | قانونمند سازی
 rotation | چرخش
 scaling | 
 self-supervised learning | یادگیری خود نظارتی
@@ -178,13 +178,13 @@ semantic segmentation |
 shearing |
 Siamese Network |
 speech recognition | تشخیص گفتار
-stochastic gradient descent |
+stochastic gradient descent | گرادیان کاهشی تصادفی
 supervised learning | یادگیری با نظارت
 tensor |
 translation | ترجمه
 trajectory |
 unsupervised learning | یادگیری بدون نظارت
-visual cortex |
+visual cortex | کرتکس بینایی
 weight | وزن
 weighted sum | جمع وزن دار
 
