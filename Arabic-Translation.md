@@ -78,8 +78,8 @@
 |`13-3.md`|||||||
 |`14.md`  |[AliEl-01]|Sep 18|||||
 |`14-1.md`|[Anass Elhoud]||||||
-|`14-2.md`|||||||
-|`14-3.md`|||||||
+|`14-2.md`|[Mahmoud Elnaggar]||||||
+|`14-3.md`|[Mahmoud Elnaggar]||||||
 
 
 <!--
