@@ -12,7 +12,7 @@ Page to organize video captions and subtitles contributions
 | [Practicum 1] |              |            |              |           |
 | [Lecture 2]   |Jake Browning |            |              |           |
 | [Practicum 2] |              |            |              |           |
-| [Lecture 3]   |              |            |              |           |
+| [Lecture 3]   | [zxul767]    |  Sep 19    |              |           |
 | [Practicum 3] |              |            |              |           |
 | _Lecture 4_   | ------------ |            |              |           |
 | [Practicum 4] |              |            |              |           |
@@ -42,7 +42,7 @@ Editor links: please use "[username]: link" format to keep the readability of th
 
 [LecJackS]: https://github.com/lecjacks
 [Mahtab Sarvmaili]: https://github.com/MahtabSarvmaili
-
+[zxul767]: https://github.com/zxul767
 
 <!-- Video links -->
 [Lecture 1]: https://www.youtube.com/watch?v=0bMe_vCZo30
