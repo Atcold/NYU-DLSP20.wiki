@@ -212,3 +212,4 @@ Jigsaw Pretraining | It's the pretraining of a network using the jigsaw puzzle p
 GAN | Generative Adversarial Network 
 GPU | Graphic Processing Unit
 ReLU | Rectified linear unit
+SIFT | Scale-invariant feature transform 
