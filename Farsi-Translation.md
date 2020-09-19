@@ -27,7 +27,7 @@
 | `lecture02.sbv`   |                 |            |              |                |      |       |
 | `practicum02.sbv` |                 |            |              |                |      |       |
 | `03.md`     |   [Puria Azadi]       |       25 Sept. 2020     |              |                |      |       |
-| `03-1.md`   |    [Hamed RahmaniKhezri]      |           |              |                |      |       |
+| `03-1.md`   |    [Hamed RahmaniKhezri]      |  26 Sept. 2020          |              |                |      |       |
 | `03-2.md`   |   [Puria Azadi]       |     25 Sept. 2020        |              |                |      |       |
 | `03-3.md`   |   [Ali Abedi](https://github.com/madensit/)    | 19 Sep 2020           |              |                |      |       |
 | `lecture03.sbv`   |                 |            |              |                |      |       |
