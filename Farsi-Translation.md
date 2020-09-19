@@ -17,7 +17,7 @@
 | `01.md`     | [Arya Varaste Nezhad] |            |              |                |      |       |
 | `01-1.md`   | [Arya Varaste Nezhad] |            |              |                |      |       |
 | `01-2.md`   | [Arya Varaste Nezhad] |            |              |                |      |       |
-| `01-3.md`   | [Arya Varaste Nezhad] |            |              |                |      |       |
+| `01-3.md`   | [Soroush Majd] |            |              |                |      |       |
 | `lecture01.sbv`   | [Arya Varaste Nezhad]|            |              |                |      |       |
 | `practicum01.sbv` | [Arya Varaste Nezhad]|            |              |                |      |       |
 | `02.md`     | [Nahal Mirzaie](https://github.com/mirzanahal)                      | 19 September            |              |                |      |       |
