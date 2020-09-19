@@ -156,7 +156,7 @@ Jacobian matrix | ماتریس ژاکوبی
 Jigsaw Pretraining |
 Jupyter Notebook | Jupyter Notebook
 lane tracking |
-logistic regression | رگرسوین لاجیستیک
+logistic regression | رگرسیون لاجیستیک
 loss function | تابع خطا
 Mean Average Precision | 
 Nash equilibrium | تعادل نش
