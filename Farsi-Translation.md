@@ -133,11 +133,11 @@ contrastive loss |
 CPC: Contrastive Predictive Coding |
 convolution |
 cost function |
-cluster |
+cluster | خوشه
 ClusterFit |
 clustering |
 cybernetic |
-deep-learning |
+deep-learning | یادگیری عمیق
 dropout |
 embedding |
 ensemble | 
@@ -145,21 +145,21 @@ explicit |
 frame |
 fully connected layer |
 gradient descent|
-hierarchical representation |
-image classification |
+hierarchical representation | نمایش طبقاتی
+image classification | 
 image segmentation |
 implicit |
 inference |
-Jacobian matrix |
+Jacobian matrix | 
 Jigsaw Pretraining |
-Jupyter Notebook |
+Jupyter Notebook | Jupyter Notebook
 lane tracking |
 logistic regression |
 loss function | 
 Mean Average Precision |
 Nash equilibrium | 
 natural language understanding |
-natural language processing |
+natural language processing | 
 nearest neighbor |
 object detection |
 one-hot |
@@ -183,7 +183,7 @@ translation |
 trajectory |
 unsupervised learning |
 visual cortex |
-weight |
+weight | وزن
 weighted sum |
 
 
