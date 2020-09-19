@@ -121,7 +121,7 @@ activation function |
 affine transformation |
 (artificial) neural network |
 autoencoder |
-autonomous vehicles |
+autonomous vehicles | ماشین های خودران
 backpropagation |
 batch normalization |
 bias |
