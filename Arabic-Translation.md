@@ -171,6 +171,7 @@ Threshold | الحد الأدنى
 Weighted sum | مجموع موزون
 Weight matrix | مصفوفة الأوزان
 Visual cortex |   القشرة البصرية \ اللحاء البصري
+Vectors | متجهات
 Underfitting | التقصير في التلاؤم
 Unsupervised learning | التعلم بدون إشراف
 Objective function | دالة الهدف
