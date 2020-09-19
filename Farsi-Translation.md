@@ -73,10 +73,10 @@
 | `13-1.md`   | [Zhabiz Gharibshah](https://github.com/Zhabizgit)                      | 21 Sep 2020           |              |                |      |       |
 | `13-2.md`   |                       |            |              |                |      |       |
 | `13-3.md`   |                       |            |              |                |      |       |
-| `14.md`     |                       |            |              |                |      |       |
-| `14-1.md`   |                       |            |              |                |      |       |
-| `14-2.md`   |                       |            |              |                |      |       |
-| `14-3.md`   |                       |            |              |                |      |       |
+| `14.md`     | [Nikan Doosti Lakhani] | 23 Sept. 2020 |              |                |      |       |
+| `14-1.md`   | [Nikan Doosti Lakhani] | 23 Sept. 2020 |              |                |      |       |
+| `14-2.md`   | [Nikan Doosti Lakhani] | 23 Sept. 2020 |              |                |      |       |
+| `14-3.md`   | [Nikan Doosti Lakhani] | 23 Sept. 2020 |              |                |      |       |
 
 <!--
 Translator links: use "[username]: link" format to keep the readability of the table above.
@@ -92,6 +92,8 @@ e.g.
 [Hamed RahmaniKhezri]:https://github.com/hamedsteiner
 [Zhabiz Gharibshah]:https://github.com/Zhabizgit
 [Isaac Kargar]:https://github.com/kargarisaac
+[Nikan Doosti Lakhani]:https://github.com/Nikronic
+
 # Terminology conventions
 
 ## Rules
