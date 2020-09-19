@@ -135,7 +135,7 @@ Entropy | مقدار الاضطراب
 Feature | خاصية
 Features | خواص
 Features representations | تمثيلات الخصائص
-Gradients | الانحدارات
+Gradients | الاشتقاقات
 Gradient descent Algorithm | خوارزمية الإنحدار التدريجي
 Inference | استدلال
 Layer | طبقة
