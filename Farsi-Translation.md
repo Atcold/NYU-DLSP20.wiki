@@ -32,8 +32,8 @@
 | `03-3.md`   |                       |            |              |                |      |       |
 | `lecture03.sbv`   |                 |            |              |                |      |       |
 | `practicum03.sbv` |                 |            |              |                |      |       |
-| `04.md`     |                       |            |              |                |      |       |
-| `04-1.md`   |                       |            |              |                |      |       |
+| `04.md`     | [Erfan Miahi]         |  22 Sept. 2020 |              |                |      |       |
+| `04-1.md`   | [Erfan Miahi]         |  22 Sept. 2020 |              |                |      |       |
 | `practicum04.sbv` |                 |            |              |                |      |       |
 | `05.md`     | [Reza Tavasoli] | 21 Sept. 2020 |              |                |      |       |
 | `05-1.md`   | [Reza Tavasoli] | 21 Sept. 2020 |              |                |      |       |
@@ -85,6 +85,7 @@ e.g.
 [xcastilla]:https://github.com/xcastilla
 [KooroshMoslemi]:https://github.com/KooroshMoslemi
 [Reza Tavasoli]:https://github.com/tavasolireza
+[Erfan Miahi]:https://github.com/erfanMhi
 
 
 # Terminology conventions
