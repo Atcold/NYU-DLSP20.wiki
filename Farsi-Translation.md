@@ -97,7 +97,7 @@ e.g.
 [Atousa Mehregan]:https://github.com/Atousa-mhr
 [Maryam Khakpour]:https://github.com/jemappelleMarie
 [Arman Malekzadeh]:https://github.com/arm-on
-[Soroush Majd] :https://github.com/soroushmajd
+[Soroush Majd]:https://github.com/soroushmajd
 # Terminology conventions
 
 ## Rules
