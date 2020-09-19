@@ -125,7 +125,7 @@ Term| Translation
 Activation | التفعيل
 Autoencoder | المشفر الذاتي
 Backpropagation | الانتشار الخلفي
-Backpropagation | الانتشار الرَّجعيّ للأخطاء
+<!-- Backpropagation | الانتشار الرَّجعيّ للأخطاء -->
 Convolution neural nets | الشبكات العصبية الالتفافية
 Contrastive Methods | أساليب التباين
 Cross entropy Loss | خسارة مقدار الاضطراب البيني
