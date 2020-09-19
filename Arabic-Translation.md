@@ -10,7 +10,7 @@
 
 # Workload distribution
 
-| File name | Translate            | Start Date | Publish Date | Reviewers  | PR   | Notes |
+| File name | Translate            | Start Date | Publish Date| Reviewers  | PR   | Notes |
 |:----------|:-----------          |:-----------|:-----------  |:-------    |:---- |:----- |
 |`README.md`|  [Anass Elhoud]      | Aug 20  | Aug 28             |       |   #499     |       |
 |`index.md` |    [Anass Elhoud]                | Aug  20   |  Aug 28     |          |   #499     |       |
