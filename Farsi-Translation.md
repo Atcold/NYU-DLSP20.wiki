@@ -23,7 +23,7 @@
 | `02.md`     | [Nahal Mirzaie](https://github.com/mirzanahal)                      | 19 September            |              |                |      |       |
 | `02-1.md`   | [Nahal Mirzaie](https://github.com/mirzanahal)                      | 19 September           |              |                |      |       |
 | `02-2.md`   |                       |            |              |                |      |       |
-| `02-3.md`   |                       |            |              |                |      |       |
+| `02-3.md`   | [Hamed RahmaniKhezri]                      |            |              |                |      |       |
 | `lecture02.sbv`   |                 |            |              |                |      |       |
 | `practicum02.sbv` |                 |            |              |                |      |       |
 | `03.md`     |   [Puria Azadi]       |       25 Sept. 2020     |              |                |      |       |
@@ -89,6 +89,7 @@ e.g.
 [Arya Varaste Nezhad]:https://github.com/varaste
 [Alireza Moradi]:https://github.com/alireza1044
 [Puria Azadi]:https://github.com/pazadimo
+[Hamed RahmaniKhezri](https://github.com/hamedsteiner)
 # Terminology conventions
 
 ## Rules
