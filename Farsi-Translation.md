@@ -24,7 +24,7 @@
 | `02-1.md`   | [Nahal Mirzaie](https://github.com/mirzanahal)                      | 19 September           |              |                |      |       |
 | `02-2.md`   |[Zahra Hosseini](https://github.com/zahrahosseini99)                       |            |              |                |      |       |
 | `02-3.md`   |  [Zahra Hosseini](https://github.com/zahrahosseini99)                      |            |              |                |      |       |
-| `lecture02.sbv`   | [Saeed Kermanshahi] (https://github.com/gunebakhan)                |            |              |                |      |       |
+| `lecture02.sbv`   |                 |            |              |                |      |       |
 | `practicum02.sbv` |                 |            |              |                |      |       |
 | `03.md`     |   [Puria Azadi]       |       25 Sept. 2020     |              |                |      |       |
 | `03-1.md`   |    [Hamed RahmaniKhezri]      |  26 Sept. 2020          |              |                |      |       |
@@ -61,10 +61,10 @@
 | `10-1.md`   |                       |            |              |                |      |       |
 | `10-2.md`   |                       |            |              |                |      |       |
 | `10-3.md`   |                       |            |              |                |      |       |
-| `11.md`     |  [Fatemeh Ghoochani](https://github.com/fatemeh-gh)                              |            |              |                |      |       |
-| `11-1.md`   |  [Fatemeh Ghoochani](https://github.com/fatemeh-gh)                              |            |              |                |      |       |
-| `11-2.md`   | [Fatemeh Ghoochani](https://github.com/fatemeh-gh)                               |            |              |                |      |       |
-| `11-3.md`   |  [Fatemeh Ghoochani](https://github.com/fatemeh-gh)                              |            |              |                |      |       |
+| `11.md`     |  [Fatemeh Ghoochani](https://github.com/fatemeh-gh) | 23 September |              |                |      |       |
+| `11-1.md`   |  [Fatemeh Ghoochani](https://github.com/fatemeh-gh) | 23 September |              |                |      |       |
+| `11-2.md`   |  [Fatemeh Ghoochani](https://github.com/fatemeh-gh) | 23 September |              |                |      |       |
+| `11-3.md`   |  [Fatemeh Ghoochani](https://github.com/fatemeh-gh) | 23 September |              |                |      |       |
 | `12.md`     | [Ali Abedi](https://github.com/madensit/)   | 21 Sep 2020            |              |                |      |       |
 | `12-1.md`   | [Ali Abedi](https://github.com/madensit/)   | 21 Sep 2020        |              |                |      |       |
 | `12-2.md`   | [Ali Abedi](https://github.com/madensit/)   | 22 Sep 2020           |              |                |      |       |
@@ -90,7 +90,6 @@ e.g.
 [Alireza Moradi]:https://github.com/alireza1044
 [Puria Azadi]:https://github.com/pazadimo
 [Hamed RahmaniKhezri]:https://github.com/hamedsteiner
-
 # Terminology conventions
 
 ## Rules
