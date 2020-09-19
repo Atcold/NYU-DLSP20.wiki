@@ -139,6 +139,7 @@ Gradient descent Algorithm | خوارزمية الإنحدارالتدريجي
 Layer | طبقة
 Learning rate | معدل التعلم 
 Linear Interpolation | الإستيفاء الخطي
+Linear transformations | التحويلات الخطية
 Mini-batching | التحزيم الصغير 
 Normalized Probability Density | كثافة احتمالية مسوّاه
 Optimization | التحسين الأقصى
