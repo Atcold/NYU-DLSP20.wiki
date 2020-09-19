@@ -96,7 +96,7 @@ e.g.
 [Seyed Mohammad Mousavi]:https://github.com/SMMousaviSP
 [Atousa Mehregan]:https://github.com/Atousa-mhr
 [Maryam Khakpour]:https://github.com/jemappelleMarie
-
+[Arman Malekzadeh]:https://github.com/arm-on
 # Terminology conventions
 
 ## Rules
