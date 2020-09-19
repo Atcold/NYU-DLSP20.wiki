@@ -16,13 +16,13 @@ Page to organize video captions and subtitles contributions
 | [Practicum 3] |              |            |              |           |
 | _Lecture 4_   | ------------ |            |              |           |
 | [Practicum 4] |              |            |              |           |
-| [Lecture 5]   |              |            |              |           |
+| [Lecture 5]   |              |            |              | [Mahtab Sarvmaili]          |
 | [Practicum 5] |              |            |              |           |
 | [Lecture 6]   |              |            |              |           |
 | [Practicum 6] |              |            |              |           |
-| [Lecture 7]   |              |            |              |           |
+| [Lecture 7]   |              |            |              | [Mahtab Sarvmaili]          |
 | [Practicum 7] |              |            |              |           |
-| [Lecture 8]   |              |            |              |           |
+| [Lecture 8]   |              |            |              | [Mahtab Sarvmaili]          |
 | [Practicum 8] |              |            |              |           |
 | [Lecture 9]   |              |            |              |           |
 | [Practicum 9] |              |            |              |           |
@@ -30,9 +30,9 @@ Page to organize video captions and subtitles contributions
 | [Practicum 10] |              |            |              |           |
 | [Lecture 11]   |              |            |              |           |
 | [Practicum 11] |              |            |              |           |
-| [Lecture 12]   |              |            |              |           |
+| [Lecture 12]   |              |            |              | [Mahtab Sarvmaili]          |
 | [Practicum 12] |              |            |              |           |
-| [Lecture 13]   |              |            |              |           |
+| [Lecture 13]   |              |            |              | [Mahtab Sarvmaili]          |
 | [Practicum 13] |              |            |              |           |
 | [Lecture 14]   |              |            |              |           |
 
