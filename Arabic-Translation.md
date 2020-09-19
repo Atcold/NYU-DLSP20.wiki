@@ -181,10 +181,10 @@ Unsupervised learning | التعلم بدون إشراف
 Objective function | دالة الهدف
 Outputs | مخرجات
 
-Term| Explanation
+Term| Explanation | First defined
 --- | ---
-RNN | Recurrent Neural Network
-CNN | Convolutional Neural Network
+RNN | Recurrent Neural Network | `06-2.md`
+CNN | Convolutional Neural Network | `01-2.md`
 GPU | Graphics Processing Unit
 SVM | Support Vector Machines
 SGA | Stochastic Gradient Ascent
