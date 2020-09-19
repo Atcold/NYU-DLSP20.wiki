@@ -30,7 +30,7 @@
 | `03-1.md`   | [je-santos]           | March 24   | Mar 24       | [ccaballeroh]  | #585 |       |
 | `03-2.md`   | [LecJackS]            | April 02   | April 03     | [ccaballeroh]  | #585 |       |
 | `03-3.md`   | [LecJackS]            | April 02   | April 03     | [ccaballeroh]  | #585 |       |
-| `lecture03.sbv`   |                 |            |              |                |      |       |
+| `lecture03.sbv`   | [zxul767]       | Sep 19     |              |                |      |       |
 | `practicum03.sbv` |                 |            |              |                |      |       |
 | `04.md`     | [Manuel Piñar-Molina] | March 25   | Mar 26       |                |      |       |
 | `04-1.md`   | [Manuel Piñar-Molina] | March 25   | Mar 26       |                |      |       |
@@ -68,7 +68,7 @@
 | `12.md`     | [je-santos]           | Sep 9      |              |                |      |       |
 | `12-1.md`   | [je-santos]           | Sep 9      |              |                |      |       |
 | `12-2.md`   | [GastonMazzei]        | Sep 11     |              | [zxul767]      |      |       |
-| `12-3.md`   | [zxul767]             | Sep 14     |              | [xcastilla]    | 555  |       |
+| `12-3.md`   | [zxul767]             | Sep 14     | Sep 19       | [xcastilla]    | 555  |       |
 | `13.md`     | [JonathanVSV]         | Sep 13     | Sep 13       |                |      |       |
 | `13-1.md`   | [JonathanVSV]         | Sep 13     | Sep 13       |                |      |       |
 | `13-2.md`   | [eugeniaft]           | Sep 15     |              |                |      |       |
