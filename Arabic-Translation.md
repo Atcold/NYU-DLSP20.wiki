@@ -155,6 +155,8 @@ Features representations | تمثيلات الخصائص
 Entropy | مقدار الاضطراب
 Cross entropy Loss | خسارة مقدار الاضطراب البيني
 Optimization | التحسين الأقصى
+Overfitting | تلاؤم أكثر من اللازم
+Underfitting | تلاؤم أقل من اللازم
 
 Term| Explanation
 --- | ---
