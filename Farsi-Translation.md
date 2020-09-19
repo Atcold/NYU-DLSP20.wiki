@@ -49,10 +49,10 @@
 | `07-1.md`   |  [Anis Zahedifard](https://github.com/Rezvious)    |   21 Sept. 2020        |              |                |      |       |
 | `07-2.md`   |  [Anis Zahedifard](https://github.com/Rezvious)    |   21 Sept. 2020        |              |                |      |       |
 | `07-3.md`   |  [Anis Zahedifard](https://github.com/Rezvious)    |   21 Sept. 2020        |              |                |      |       |
-| `08.md`     | [Isaac Kargar / Mariiie (https://github.com/jemappelleMarie)]| 20 sept. 2020           |              |                |      |       |
-| `08-1.md`   | [Isaac Kargar] | 20 sept. 2020           |              |                |      |       |
-| `08-2.md`   | [Isaac Kargar] | 20 sept. 2020           |              |                |      |       |
-| `08-3.md`   | [Isaac Kargar] | 20 sept. 2020           |              |                |      |       |
+| `08.md`     | [Isaac Kargar / Maryam Khakpour]| 20 sept. 2020           |              |                |      |       |
+| `08-1.md`   | [Isaac Kargar / Maryam Khakpour] | 20 sept. 2020           |              |                |      |       |
+| `08-2.md`   | [Isaac Kargar / Maryam Khakpour] | 20 sept. 2020           |              |                |      |       |
+| `08-3.md`   | [Isaac Kargar / Maryam Khakpour] | 20 sept. 2020           |              |                |      |       |
 | `09.md`     | [Seyed Mohammad Mousavi] | September 19  |              |                |      |       |
 | `09-1.md`   | [Seyed Mohammad Mousavi] | September 19  |              |                |      |       |
 | `09-2.md`   | [Seyed Mohammad Mousavi] | September 19  |              |                |      |       |
@@ -95,6 +95,7 @@ e.g.
 [Nikan Doosti Lakhani]:https://github.com/Nikronic
 [Seyed Mohammad Mousavi]:https://github.com/SMMousaviSP
 [Atousa Mehregan]:https://github.com/Atousa-mhr
+[Maryam Khakpour]:https://github.com/jemappelleMarie
 
 # Terminology conventions
 
