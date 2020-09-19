@@ -45,10 +45,10 @@
 | `06-1.md`   | [Alireza Moradi] | 23 Sept. 2020 |              |                |      |       |
 | `06-2.md`   | [Alireza Moradi] | 23 Sept. 2020 |              |                |      |       |
 | `06-3.md`   | [Alireza Moradi] | 23 Sept. 2020 |              |                |      |       |
-| `07.md`     |                       |            |              |                |      |       |
-| `07-1.md`   |                       |            |              |                |      |       |
-| `07-2.md`   |                       |            |              |                |      |       |
-| `07-3.md`   |                       |            |              |                |      |       |
+| `07.md`     |  [Anis Zahedifard](https://github.com/Rezvious)    |   21 Sept. 2020        |              |                |      |       |
+| `07-1.md`   |  [Anis Zahedifard](https://github.com/Rezvious)    |   21 Sept. 2020        |              |                |      |       |
+| `07-2.md`   |  [Anis Zahedifard](https://github.com/Rezvious)    |   21 Sept. 2020        |              |                |      |       |
+| `07-3.md`   |  [Anis Zahedifard](https://github.com/Rezvious)    |   21 Sept. 2020        |              |                |      |       |
 | `08.md`     | [Isaac Kargar] | 20 sept. 2020           |              |                |      |       |
 | `08-1.md`   | [Isaac Kargar] | 20 sept. 2020           |              |                |      |       |
 | `08-2.md`   | [Isaac Kargar] | 20 sept. 2020           |              |                |      |       |
