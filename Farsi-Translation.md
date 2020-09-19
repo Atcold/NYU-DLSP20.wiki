@@ -24,8 +24,8 @@
 | `02-1.md`   | [Nahal Mirzaie](https://github.com/mirzanahal)                      | 19 September           |              |                |      |       |
 | `02-2.md`   |[Zahra Hosseini](https://github.com/zahrahosseini99)                       |            |              |                |      |       |
 | `02-3.md`   |  [Zahra Hosseini](https://github.com/zahrahosseini99)                      |            |              |                |      |       |
-| `lecture02.sbv`   |                 |            |              |                |      |       |
-| `practicum02.sbv` |                 |            |              |                |      |       |
+| `lecture02.sbv`   | [Atousa Mehregan](https://github.com/Atousa-mhr) | 21 Sept. 2020 |              |                |      |       |
+| `practicum02.sbv` | [Atousa Mehregan](https://github.com/Atousa-mhr) | 21 Sept. 2020 |              |                |      |       |
 | `03.md`     |   [Puria Azadi]       |       25 Sept. 2020     |              |                |      |       |
 | `03-1.md`   |    [Hamed RahmaniKhezri]      |  26 Sept. 2020          |              |                |      |       |
 | `03-2.md`   |   [Puria Azadi]       |     25 Sept. 2020        |              |                |      |       |
@@ -94,6 +94,7 @@ e.g.
 [Isaac Kargar]:https://github.com/kargarisaac
 [Nikan Doosti Lakhani]:https://github.com/Nikronic
 [Seyed Mohammad Mousavi]:https://github.com/SMMousaviSP
+[Atousa Mehregan]:https://github.com/Atousa-mhr
 
 # Terminology conventions
 
