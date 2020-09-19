@@ -39,8 +39,8 @@
 | `05-1.md`   | [Reza Tavasoli] | 21 Sept. 2020 |              |                |      |       |
 | `05-2.md`   | [Reza Tavasoli] | 21 Sept. 2020 |              |                |      |       |
 | `05-3.md`   | [Reza Tavasoli] | 21 Sept. 2020 |              |                |      |       |
-| `lecture05.sbv`   | [Arman Malekzadeh](https://github.com/arm-on) | 20 Sep 2020           |              |                |      |       |
-| `practicum05.sbv` | [Arman Malekzadeh](https://github.com/arm-on) | 20 Sep 2020           |              |                |      |       |
+| `lecture05.sbv`   | [Arman Malekzadeh] | 20 Sep 2020           |              |                |      |       |
+| `practicum05.sbv` | [Arman Malekzadeh] | 20 Sep 2020           |              |                |      |       |
 | `06.md`     | [Alireza Moradi] | 23 Sept. 2020 |              |                |      |       |
 | `06-1.md`   | [Alireza Moradi] | 23 Sept. 2020 |              |                |      |       |
 | `06-2.md`   | [Alireza Moradi] | 23 Sept. 2020 |              |                |      |       |
@@ -71,8 +71,8 @@
 | `12-3.md`   | [Ali Abedi](https://github.com/madensit/)   | 23 Sep 2020          |              |                |      |       |
 | `13.md`     | [Zhabiz Gharibshah](https://github.com/Zhabizgit)                      |  21 Sep 2020          |              |                |      |       |
 | `13-1.md`   | [Zhabiz Gharibshah](https://github.com/Zhabizgit)                      | 21 Sep 2020           |              |                |      |       |
-| `13-2.md`   | [Arman Malekzadeh](https://github.com/arm-on) | 19 Sep 2020           |              |                |      |       |
-| `13-3.md`   | [Arman Malekzadeh](https://github.com/arm-on) | 19 Sep 2020           |              |                |      |       |
+| `13-2.md`   | [Arman Malekzadeh] | 19 Sep 2020           |              |                |      |       |
+| `13-3.md`   | [Arman Malekzadeh] | 19 Sep 2020           |              |                |      |       |
 | `14.md`     | [Nikan Doosti Lakhani] | 23 Sept. 2020 |              |                |      |       |
 | `14-1.md`   | [Nikan Doosti Lakhani] | 23 Sept. 2020 |              |                |      |       |
 | `14-2.md`   | [Nikan Doosti Lakhani] | 23 Sept. 2020 |              |                |      |       |
