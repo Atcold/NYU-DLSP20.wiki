@@ -17,21 +17,30 @@
 |`01-1.md`  | [shohei]    |            |              |            |
 |`01-2.md`  |             |            |              |            |
 |`01-3.md`  |             |            |              |            |
+| `lecture01.sbv`   |     |            |              |            |
+| `practicum01.sbv` |     |            |              |            |
 |`02.md`    |[ysaito]     |04.Aug.2020 |              |            |
 |`02-1.md`  |             |            |              |            |
 |`02-2.md`  |             |            |              |            |
 |`02-3.md`  |             |            |              |            |
+| `lecture02.sbv`   |     |            |              |            |
+| `practicum02.sbv` |     |            |              |            |
 |`03.md`    | [tshino]    | 2020/09/12 |              |            |
 |`03-1.md`  | [tshino]    | 2020/08/12 |              |            |
 |`03-2.md`  | [tshino]    | 2020/09/12 |              |            |
 |`03-3.md`  | [tshino]    | 2020/09/12 |              |            |
+| `lecture03.sbv`   |     |            |              |            |
+| `practicum03.sbv` |     |            |              |            |
 |`04.md`    |             |            |              |            |
 |`04-1.md`  |             |            |              |            |
+| `practicum04.sbv` |     |            |              |            |
 |`05.md`    |             |            |              |            |
 |`05-1.md`  |             |            |              |            |
 |`05-2.md`  |             |            |              |            |
 |`05-3.md`  |             |            |              |            |
-|`06.md`    | [Mari](https://github.com/mt2324)       | 2020/08/13           |              |            |
+| `lecture05.sbv`   |     |            |              |            |
+| `practicum05.sbv` |     |            |              |            |
+|`06.md`    | [Mari]      | 2020/08/13 |              |            |
 |`06-1.md`  |             |            |              |            |
 |`06-2.md`  |             |            |              |            |
 |`06-3.md`  |             |            |              |            |
@@ -80,6 +89,7 @@ Translator links: use "[username]: link" format to keep the readability of the t
 [Xiao]: https://github.com/zuoanqh
 [shiro]: https://github.com/t46
 [tshino]: https://github.com/t-shinozaki
+[Mari]: https://github.com/mt2324
 
 # Terminology conventions
 
