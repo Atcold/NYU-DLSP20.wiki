@@ -12,7 +12,7 @@
 
 | File name   | Translator            | Start date | Publish date | Reviewers      | PR   | Notes |
 | :---------- | :-------------------- | :--------- | :----------- | :------------- |:---- |:----- |
-| `README.md` |                       |            |              |                |      |       |
+| `README.md` | Koorosh Moslemi                      |            |              |                |      |       |
 | `index.md`  |                       |            |              |                |      |       |
 | `01.md`     |                       |            |              |                |      |       |
 | `01-1.md`   |                       |            |              |                |      |       |
