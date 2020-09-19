@@ -123,6 +123,7 @@ Recurrent neural nets -> الشبكات العصبيه التكرارية(RNN, R
 Term| Translation
 --- | ---
 Activation | التفعيل
+Adaline | Adaline
 Architectures | نماذج
 Autoencoder | المشفر الذاتي
 Backpropagation | الانتشار الخلفي | الانتشار الرَّجعيّ للأخطاء
