@@ -26,9 +26,9 @@
 | `02-3.md`   |                       |            |              |                |      |       |
 | `lecture02.sbv`   |                 |            |              |                |      |       |
 | `practicum02.sbv` |                 |            |              |                |      |       |
-| `03.md`     |                       |            |              |                |      |       |
-| `03-1.md`   |                       |            |              |                |      |       |
-| `03-2.md`   |                       |            |              |                |      |       |
+| `03.md`     |   [Puria Azadi]       |       25 Sept. 2020     |              |                |      |       |
+| `03-1.md`   |                       |           |              |                |      |       |
+| `03-2.md`   |   [Puria Azadi]       |     25 Sept. 2020        |              |                |      |       |
 | `03-3.md`   |                       |            |              |                |      |       |
 | `lecture03.sbv`   |                 |            |              |                |      |       |
 | `practicum03.sbv` |                 |            |              |                |      |       |
@@ -88,7 +88,7 @@ e.g.
 [Erfan Miahi]:https://github.com/erfanMhi
 [Arya Varaste Nezhad]:https://github.com/varaste
 [Alireza Moradi]:https://github.com/alireza1044
-
+[Puria Azadi]:https://github.com/pazadimo
 # Terminology conventions
 
 ## Rules
