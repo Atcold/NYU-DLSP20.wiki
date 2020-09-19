@@ -10,7 +10,7 @@ Page to organize video captions and subtitles contributions
 | :------------ | :----------- | :--------- | :----------- | :-------- |
 | [Lecture 1]   |    Joe L.    |   3/25     |              | [Mahtab Sarvmaili]          |
 | [Practicum 1] |              |            |              |           |
-| [Lecture 2]   |Jake Browning |            |              |           |
+| [Lecture 2]   |Jake Browning |            |              | [Koorosh Moslemi]          |
 | [Practicum 2] |              |            |              |           |
 | [Lecture 3]   |              |  Sep 19    |              | [zxul767] |
 | [Practicum 3] |              |            |              |           |
@@ -43,6 +43,7 @@ Editor links: please use "[username]: link" format to keep the readability of th
 [LecJackS]: https://github.com/lecjacks
 [Mahtab Sarvmaili]: https://github.com/MahtabSarvmaili
 [zxul767]: https://github.com/zxul767
+[Koorosh Moslemi]: https://github.com/KooroshMoslemi
 
 <!-- Video links -->
 [Lecture 1]: https://www.youtube.com/watch?v=0bMe_vCZo30
