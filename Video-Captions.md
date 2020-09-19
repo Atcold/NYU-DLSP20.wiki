@@ -44,13 +44,12 @@ Editor links: please use "[username]: link" format to keep the readability of th
 [Practicum 4]: https://www.youtube.com/watch?v=OrBEon3VlQg
 [Lecture 5]: https://www.youtube.com/watch?v=--NZb480zlg
 [Practicum 5]: https://www.youtube.com/watch?v=eEzCZnOFU1w
-<!-- [Lecture 6]: 
-[Practicum 6]: 
-[Lecture 7]: 
-[Practicum 7]: 
-[Lecture 8]: 
-[Practicum 8]: 
--->
+[Lecture 6]: https://www.youtube.com/watch?v=ycbMGyCPzvE
+[Practicum 6]: https://www.youtube.com/watch?v=8cAffg2jaT0
+[Lecture 7]: https://www.youtube.com/watch?v=tVwV14YkbYs
+[Practicum 7]: https://www.youtube.com/watch?v=bggWQ14DD9M
+[Lecture 8]: https://www.youtube.com/watch?v=ZaVP2SY23nc
+[Practicum 8]: https://www.youtube.com/watch?v=7Rb4s9wNOmc
 
 # Terminology conventions
 
