@@ -90,6 +90,7 @@ e.g.
 [Alireza Moradi]:https://github.com/alireza1044
 [Puria Azadi]:https://github.com/pazadimo
 [Hamed RahmaniKhezri]:https://github.com/hamedsteiner
+[Zhabiz Gharibshah]:https://github.com/Zhabizgit
 # Terminology conventions
 
 ## Rules
