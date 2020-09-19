@@ -154,6 +154,7 @@ Linear Interpolation | الإستيفاء الخطي
 Features representations | تمثيلات الخصائص
 Entropy | مقدار الاضطراب
 Cross entropy Loss | خسارة مقدار الاضطراب البيني
+Optimization | التحسين الأقصى
 
 Term| Explanation
 --- | ---
