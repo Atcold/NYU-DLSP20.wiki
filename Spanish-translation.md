@@ -39,8 +39,8 @@
 | `05-1.md`   | [LecJackS]            | March 25   | Mar 25       |                |      |       |
 | `05-2.md`   | [Mauricio Oliveto]    | March 25   | Mar 27       |                |      |       |
 | `05-3.md`   | [Mauricio Oliveto]    | March 25   | Mar 31       |                |      |       |
-| `lecture05.sbv`   |                 |            |              |                |      |       |
-| `practicum05.sbv` |                 |            |              |                |      |       |
+| `lecture05.sbv`   | [mvcaro]        |            |              |                |      |       |
+| `practicum05.sbv` | [mvcaro]        |            |              |                |      |       |
 | `06.md`     | [victorsergio]        | April 13   | April 14     |                |      |       |
 | `06-1.md`   | [victorsergio]        | May 10     | July 5       |                |      |       |
 | `06-2.md`   | [victorsergio]        | April 13   | May 10       |                |      |       |
