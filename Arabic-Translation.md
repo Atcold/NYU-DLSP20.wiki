@@ -150,6 +150,7 @@ Unsupervised Learning | التعلم بدون إشراف
 Regularization Methods | أساليب التنظيم
 Contrastive Methods | أساليب التباين
 Normalized Probability Density | كثافة احتمالية مسوّاه
+Linear Interpolation | الإستيفاء الخطي
 
 Term| Explanation
 --- | ---
