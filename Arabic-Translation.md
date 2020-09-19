@@ -182,10 +182,10 @@ Objective function | دالة الهدف
 Outputs | مخرجات
 
 Term| Explanation | First defined
---- | ---
+--- | --- | ---
 RNN | Recurrent Neural Network | `06-2.md`
 CNN | Convolutional Neural Network | `01-2.md`
 GPU | Graphics Processing Unit |
 SVM | Support Vector Machines |
 SGA | Stochastic Gradient Ascent |
-SGD | Stochastic Gradient Descent |
+SGD | Stochastic Gradient Descent | `01-1.md`
