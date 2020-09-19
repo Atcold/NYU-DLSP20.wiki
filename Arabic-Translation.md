@@ -145,6 +145,7 @@ Layer | طبقة
 Learning rate | معدل التعلم 
 Linear Interpolation | الإستيفاء الخطي
 Linear transformations | التحويلات الخطية
+Loss | مقدار الخسارة
 Mini-batching | التحزيم الصغير 
 Normalized probability density | كثافة احتمالية مسوّاه
 Nonlinear | غير خطية
