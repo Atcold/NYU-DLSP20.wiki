@@ -49,10 +49,10 @@
 | `07-1.md`   |                       |            |              |                |      |       |
 | `07-2.md`   |                       |            |              |                |      |       |
 | `07-3.md`   |                       |            |              |                |      |       |
-| `08.md`     |                       |            |              |                |      |       |
-| `08-1.md`   |                       |            |              |                |      |       |
-| `08-2.md`   |                       |            |              |                |      |       |
-| `08-3.md`   |                       |            |              |                |      |       |
+| `08.md`     |  [Isaac Kargar](https://github.com/kargarisaac)      |            |              |                |      |       |
+| `08-1.md`   |  [Isaac Kargar](https://github.com/kargarisaac)      |            |              |                |      |       |
+| `08-2.md`   |  [Isaac Kargar](https://github.com/kargarisaac)      |            |              |                |      |       |
+| `08-3.md`   |  [Isaac Kargar](https://github.com/kargarisaac)      |            |              |                |      |       |
 | `09.md`     |                       |            |              |                |      |       |
 | `09-1.md`   |                       |            |              |                |      |       |
 | `09-2.md`   |                       |            |              |                |      |       |
