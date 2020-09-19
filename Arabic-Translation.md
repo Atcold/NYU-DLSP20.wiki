@@ -130,6 +130,7 @@ Backpropagation | الانتشار الخلفي | الانتشار الرَّج�
 Classifier | مصنف
 Convolution neural nets | الشبكات العصبية الالتفافية
 Contrastive methods | أساليب التباين
+Cost function | دالة الخسارة
 Cross entropy Loss | خسارة مقدار الاضطراب البيني
 Dropout | الإسقاط
 Dampening Factor | عامل اخماد
