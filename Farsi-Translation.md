@@ -13,7 +13,7 @@
 | File name   | Translator            | Start date | Publish date | Reviewers      | PR   | Notes |
 | :---------- | :-------------------- | :--------- | :----------- | :------------- |:---- |:----- |
 | `README.md` | Koorosh Moslemi                      |            |              |                |      |       |
-| `index.md`  |                       |            |              |                |      |       |
+| `index.md`  | [Ali Abedi]:https://github.com/madensit  |20 September            |              |                |      |       |
 | `01.md`     |                       |            |              |                |      |       |
 | `01-1.md`   |                       |            |              |                |      |       |
 | `01-2.md`   |                       |            |              |                |      |       |
@@ -83,7 +83,6 @@ Translator links: use "[username]: link" format to keep the readability of the t
 e.g.
 -->
 [xcastilla]:https://github.com/xcastilla
-[KooroshMoslemi]:https://github.com/KooroshMoslemi
 
 
 # Terminology conventions
