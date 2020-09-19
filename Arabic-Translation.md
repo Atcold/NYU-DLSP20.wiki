@@ -48,7 +48,7 @@
 |`06-3.md`|  [AliEl-01]      | Sep 13 | Sep 17 |            |      |       |
 |`lecture06.sbv`  |||||||
 |`practicum06.sbv`|||||||
-|`07.md` |[Abdullah Alahmad] | August 31  |              |            |      |       |
+|`07.md` |[AliEl-01] | Sep 19  |              |            |  #587 |       |
 |`07-1.md`|[Raghad Alnouri]| Sep 18|||||
 |`07-2.md`|[Mahmoud Elnaggar]|Sep 18|||||
 |`07-3.md`|[Mahmoud Elnaggar]|Sep 18|||||
