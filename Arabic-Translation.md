@@ -146,6 +146,7 @@ Linear Interpolation | الإستيفاء الخطي
 Linear transformations | التحويلات الخطية
 Mini-batching | التحزيم الصغير 
 Normalized Probability Density | كثافة احتمالية مسوّاه
+Nonlinear | غير خطية
 Optimization | التحسين الأقصى
 Overfitting | الإفراط في التلاؤم
 Overfitting | فرط التخصيص
