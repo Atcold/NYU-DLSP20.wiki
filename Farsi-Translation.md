@@ -12,7 +12,7 @@
 
 | File name   | Translator            | Start date | Publish date | Reviewers      | PR   | Notes |
 | :---------- | :-------------------- | :--------- | :----------- | :------------- |:---- |:----- |
-| `README.md` | [KooroshMoslemi](https://github.com/KooroshMoslemi)                      |20 September            |              |                |      |       |
+| `README.md` | [Koorosh Moslemi](https://github.com/KooroshMoslemi)                      |20 September            |              |                |      |       |
 | `index.md`  | [Ali Abedi](https://github.com/madensit)          |20 September            |              |                |      |       |
 | `01.md`     |                       |            |              |                |      |       |
 | `01-1.md`   |                       |            |              |                |      |       |
