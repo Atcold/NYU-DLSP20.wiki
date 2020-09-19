@@ -156,6 +156,7 @@ Stochastic Gradient Ascent | صعود تدريجي عشوائي
 Stochastic Gradient Descent | نزول تدريجي عشوائي
 Supervised Learning | التعلم بالإشراف
 Support Vector Machines | المتجهات المتوازية
+Weighted sum | مجموع موزون
 Visual cortex |   القشرة البصرية \ اللحاء البصري
 Underfitting | التقصير في التلاؤم
 Unsupervised Learning | التعلم بدون إشراف
