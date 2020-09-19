@@ -127,6 +127,7 @@ Adaline | Adaline
 Architectures | نماذج
 Autoencoder | المشفر الذاتي
 Backpropagation | الانتشار الخلفي | الانتشار الرَّجعيّ للأخطاء
+Classifier | مصنف
 Convolution neural nets | الشبكات العصبية الالتفافية
 Contrastive Methods | أساليب التباين
 Cross entropy Loss | خسارة مقدار الاضطراب البيني
