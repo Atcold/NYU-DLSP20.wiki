@@ -89,6 +89,7 @@ e.g.
 [Arya Varaste Nezhad]:https://github.com/varaste
 [Alireza Moradi]:https://github.com/alireza1044
 [Puria Azadi]:https://github.com/pazadimo
+[Hamed RahmaniKhezri]:https://github.com/hamedsteiner
 # Terminology conventions
 
 ## Rules
