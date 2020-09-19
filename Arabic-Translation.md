@@ -170,6 +170,7 @@ Weight matrix | مصفوفة الأوزان
 Visual cortex |   القشرة البصرية \ اللحاء البصري
 Underfitting | التقصير في التلاؤم
 Unsupervised Learning | التعلم بدون إشراف
+Outputs | مخرجات
 
 Term| Explanation
 --- | ---
