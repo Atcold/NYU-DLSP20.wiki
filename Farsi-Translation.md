@@ -41,10 +41,10 @@
 | `05-3.md`   | [Reza Tavasoli] | 21 Sept. 2020 |              |                |      |       |
 | `lecture05.sbv`   |                 |            |              |                |      |       |
 | `practicum05.sbv` |                 |            |              |                |      |       |
-| `06.md`     |                       |            |              |                |      |       |
-| `06-1.md`   |                       |            |              |                |      |       |
-| `06-2.md`   |                       |            |              |                |      |       |
-| `06-3.md`   |                       |            |              |                |      |       |
+| `06.md`     | [Alireza Moradi] | 22 Sept. 2020 |              |                |      |       |
+| `06-1.md`   | [Alireza Moradi] | 22 Sept. 2020 |              |                |      |       |
+| `06-2.md`   | [Alireza Moradi] | 22 Sept. 2020 |              |                |      |       |
+| `06-3.md`   | [Alireza Moradi] | 22 Sept. 2020 |              |                |      |       |
 | `07.md`     |                       |            |              |                |      |       |
 | `07-1.md`   |                       |            |              |                |      |       |
 | `07-2.md`   |                       |            |              |                |      |       |
@@ -87,6 +87,7 @@ e.g.
 [Reza Tavasoli]:https://github.com/tavasolireza
 [Erfan Miahi]:https://github.com/erfanMhi
 [Arya Varaste Nezhad]:https://github.com/varaste
+[Alireza Moradi]:https://github.com/alireza1044
 
 # Terminology conventions
 
