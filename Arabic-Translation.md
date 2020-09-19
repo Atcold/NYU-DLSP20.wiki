@@ -25,7 +25,7 @@
 |`02-2.md` |    [Ahmed Shahin]     | August 21  |              |            |      |       |
 |`lecture02.sbv`  |||||||
 |`practicum02.sbv`|||||||
-|`03.md` | [Aissam Out]| August 22  |  September 3 |            | #469 |       |
+|`03.md` | [Aissam Out]            | August 22  |  September 3 |[Redouane Lguensat]  | #469 |       |
 |`03-1.md` | [Ebtesam J. Alqahtani]| August 21  |              |            |      |       |
 |`03-2.md` |[Mohamed Adel Musallam]| August 20  |              |        |     #476  |       |
 |`03-3.md` |[Mohamed Adel Musallam]| August 27  |              |        |       |       |
@@ -105,6 +105,7 @@ Translator links: use "[username]: link" format to keep the readability of the t
 [Mohamed AboTaleb]: https://github.com/Mohamed-AboTaleb
 [NabilMak]: https://github.com/NabilMak
 [Abderrahmane]: https://github.com/arahiche
+[Redouane Lguensat]: https://github.com/redouanelg
 # Terminology conventions
 
 ## Rules
