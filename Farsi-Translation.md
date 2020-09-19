@@ -118,10 +118,10 @@ Practicum |
 ### Technical
 Term| Translation
 --- | ---
-activation | 
+activation | فعال سازی
 activation function | تابع فعالساز
 affine transformation |
-(artificial) neural network | 
+(artificial) neural network | شبکه عصبی مصنوعی
 autoencoder |
 autonomous vehicles | ماشین های خودران
 backpropagation | 
@@ -133,7 +133,7 @@ contrast normalization |
 contrastive learning |
 contrastive loss |
 CPC: Contrastive Predictive Coding |
-convolution |
+convolution |پیچش 
 cost function | تابع هزینه
 cluster | خوشه
 ClusterFit |
@@ -141,18 +141,18 @@ clustering | خوشه بندی
 cybernetic |
 deep-learning | یادگیری عمیق
 dropout |
-embedding |
+embedding | نهان سازی
 ensemble | 
-explicit |
-frame |
+explicit | صریح
+frame | قاب
 fully connected layer | لایه تماما متصل
 gradient descent| گرادیان کاهشی
 hierarchical representation | نمایش طبقاتی
-image classification | 
-image segmentation |
-implicit |
-inference | 
-Jacobian matrix | 
+image classification | گروه بندی تصویر
+image segmentation | بخش بندی تصویر
+implicit | ضمنی
+inference | استنتاج
+Jacobian matrix | ماتریس ژاکوبی
 Jigsaw Pretraining |
 Jupyter Notebook | Jupyter Notebook
 lane tracking |
@@ -167,32 +167,32 @@ object detection |
 one-hot |
 pattern recognition | تشخیص الگو
 PIRL: Self-supervised learning of Pre-text Invariant Representations |
-pooling | 
-reflection |
+pooling | سرکشی
+reflection | بازتاب
 regularization |
-rotation |
-scaling |
-self-supervised learning |
-scalar |
+rotation | چرخش
+scaling | 
+self-supervised learning | یادگیری خود نظارتی
+scalar | عددی
 semantic segmentation |
 shearing |
 Siamese Network |
-speech recognition |
+speech recognition | تشخیص گفتار
 stochastic gradient descent |
-supervised learning |
+supervised learning | یادگیری با نظارت
 tensor |
-translation |
+translation | ترجمه
 trajectory |
-unsupervised learning |
+unsupervised learning | یادگیری بدون نظارت
 visual cortex |
 weight | وزن
-weighted sum |
+weighted sum | جمع وزن دار
 
 
 Term| Explanation
 --- | ---
 actor critic |
-CNN |
+CNN | شبکه عصبی مصنوعی
 Jigsaw Pretraining | 
 GAN |
 GPU |
