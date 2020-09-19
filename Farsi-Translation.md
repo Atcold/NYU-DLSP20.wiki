@@ -48,7 +48,7 @@
 | `07.md`     |                       |            |              |                |      |       |
 | `07-1.md`   |                       |            |              |                |      |       |
 | `07-2.md`   |                       |            |              |                |      |       |
-| `07-3.md`   | [Fatemeh Ghoochani](https://github.com/fatemeh-gh)         |   22 september         |              |                |      |       |
+| `07-3.md`   |                       |            |              |                |      |       |
 | `08.md`     |                       |            |              |                |      |       |
 | `08-1.md`   |                       |            |              |                |      |       |
 | `08-2.md`   |                       |            |              |                |      |       |
@@ -61,16 +61,16 @@
 | `10-1.md`   |                       |            |              |                |      |       |
 | `10-2.md`   |                       |            |              |                |      |       |
 | `10-3.md`   |                       |            |              |                |      |       |
-| `11.md`     |                       |            |              |                |      |       |
-| `11-1.md`   |                       |            |              |                |      |       |
-| `11-2.md`   |                       |            |              |                |      |       |
-| `11-3.md`   |                       |            |              |                |      |       |
+| `11.md`     |  [Fatemeh Ghoochani](https://github.com/fatemeh-gh)                              |            |              |                |      |       |
+| `11-1.md`   |  [Fatemeh Ghoochani](https://github.com/fatemeh-gh)                              |            |              |                |      |       |
+| `11-2.md`   | [Fatemeh Ghoochani](https://github.com/fatemeh-gh)                               |            |              |                |      |       |
+| `11-3.md`   |  [Fatemeh Ghoochani](https://github.com/fatemeh-gh)                              |            |              |                |      |       |
 | `12.md`     | [Ali Abedi](https://github.com/madensit/)   | 21 Sep 2020            |              |                |      |       |
 | `12-1.md`   | [Ali Abedi](https://github.com/madensit/)   | 21 Sep 2020        |              |                |      |       |
 | `12-2.md`   | [Ali Abedi](https://github.com/madensit/)   | 22 Sep 2020           |              |                |      |       |
 | `12-3.md`   | [Ali Abedi](https://github.com/madensit/)   | 23 Sep 2020          |              |                |      |       |
 | `13.md`     | [Zhabiz Gharibshah](https://github.com/Zhabizgit)                      |  21 Sep 2020          |              |                |      |       |
-| `13-1.md`   |                       |            |              |                |      |       |
+| `13-1.md`   | [Zhabiz Gharibshah](https://github.com/Zhabizgit)                      | 21 Sep 2020           |              |                |      |       |
 | `13-2.md`   |                       |            |              |                |      |       |
 | `13-3.md`   |                       |            |              |                |      |       |
 | `14.md`     |                       |            |              |                |      |       |
@@ -163,9 +163,9 @@ natural language processing |
 nearest neighbor |
 object detection |
 one-hot |
-pattern recognition | شناسایی الگو
+pattern recognition |
 PIRL: Self-supervised learning of Pre-text Invariant Representations |
-pooling | ادغام
+pooling | 
 reflection |
 regularization |
 rotation |
