@@ -19,7 +19,7 @@
 |`01-2.md` |    [Ahmed Shahin]     | August 20  |  August 20   |   [Haya Alsharif]   | #463 |       |
 |`01-3.md` | [Reem AlYami]         | August 20  |              |   [Haya Alsharif]   |      |       |
 |`lecture01.sbv`  | [Haya Alsharif] | |||||
-|`practicum01.sbv`|||||||
+|`practicum01.sbv`| [Haya Alsharif] ||||||
 |`02.md` | [Muhammed Abogazia]         | August 20  |              |            | #467 |       |
 |`02-1.md` | [Jafar Albadarneh]         | August 21  |              |            |      |       |
 |`02-2.md` |    [Ahmed Shahin]     | August 21  |              |            |      |       |
