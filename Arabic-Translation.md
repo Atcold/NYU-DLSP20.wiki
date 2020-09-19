@@ -129,7 +129,7 @@ Autoencoder | المشفر الذاتي
 Backpropagation | الانتشار الخلفي | الانتشار الرَّجعيّ للأخطاء
 Classifier | مصنف
 Convolution neural nets | الشبكات العصبية الالتفافية
-Contrastive Methods | أساليب التباين
+Contrastive methods | أساليب التباين
 Cross entropy Loss | خسارة مقدار الاضطراب البيني
 Dropout | الإسقاط
 Dampening Factor | عامل اخماد
@@ -138,7 +138,7 @@ Feature | خاصية
 Features | خواص
 Features representations | تمثيلات الخصائص
 Gradients | الانحدارات
-Gradient descent Algorithm | خوارزمية الإنحدار التدريجي
+Gradient descent algorithm | خوارزمية الإنحدار التدريجي
 Inference | استدلال
 Inputs | مدخلات
 Layer | طبقة
@@ -146,7 +146,7 @@ Learning rate | معدل التعلم
 Linear Interpolation | الإستيفاء الخطي
 Linear transformations | التحويلات الخطية
 Mini-batching | التحزيم الصغير 
-Normalized Probability Density | كثافة احتمالية مسوّاه
+Normalized probability density | كثافة احتمالية مسوّاه
 Nonlinear | غير خطية
 Optimization | التحسين الأقصى
 Overfitting | الإفراط في التلاؤم
@@ -154,22 +154,23 @@ Overfitting | فرط التخصيص
 Parameter/s | معامل / معاملات
 Perceptron | Perceptron
 Pooling | تجميع
-Regularization Methods | أساليب التنظيم
-Self Supervised Learning | التعلم بالإشراف الذاتي
-Semantic Segmentation | التقسيم الدلالي
+Regularization methods | أساليب التنظيم
+Self supervised learning | التعلم بالإشراف الذاتي
+Semantic segmentation | التقسيم الدلالي
 Shift | إزاحة 
 Shift equivariance | إزاحة متساوية التغير
 Stride | خطوة انتقالية
-Stochastic Gradient Ascent | صعود تدريجي عشوائي
-Stochastic Gradient Descent | نزول تدريجي عشوائي
-Supervised Learning | التعلم بالإشراف
+Stochastic gradient ascent | صعود تدريجي عشوائي
+Stochastic gradient descent | نزول تدريجي عشوائي
+Supervised learning | التعلم بالإشراف
 Support Vector Machines | المتجهات المتوازية
 Threshold | الحد الأدنى
 Weighted sum | مجموع موزون
 Weight matrix | مصفوفة الأوزان
 Visual cortex |   القشرة البصرية \ اللحاء البصري
 Underfitting | التقصير في التلاؤم
-Unsupervised Learning | التعلم بدون إشراف
+Unsupervised learning | التعلم بدون إشراف
+Objective function | دالة الهدف
 Outputs | مخرجات
 
 Term| Explanation
