@@ -24,7 +24,7 @@
 | `02-1.md`   | [Nahal Mirzaie](https://github.com/mirzanahal)                      | 19 September           |              |                |      |       |
 | `02-2.md`   |[Zahra Hosseini](https://github.com/zahrahosseini99)                       |            |              |                |      |       |
 | `02-3.md`   |  [Zahra Hosseini](https://github.com/zahrahosseini99)                      |            |              |                |      |       |
-| `lecture02.sbv`   | [Saeed Kermanshahi](https://github.com/gunebakhan)                |            |              |                |      |       |
+| `lecture02.sbv`   | [Saeed Kermanshahi] (https://github.com/gunebakhan)                |            |              |                |      |       |
 | `practicum02.sbv` |                 |            |              |                |      |       |
 | `03.md`     |   [Puria Azadi]       |       25 Sept. 2020     |              |                |      |       |
 | `03-1.md`   |    [Hamed RahmaniKhezri]      |  26 Sept. 2020          |              |                |      |       |
@@ -90,7 +90,7 @@ e.g.
 [Alireza Moradi]:https://github.com/alireza1044
 [Puria Azadi]:https://github.com/pazadimo
 [Hamed RahmaniKhezri]:https://github.com/hamedsteiner
-[Zhabiz Gharibshah](https://github.com/Zhabizgit)
+
 # Terminology conventions
 
 ## Rules
