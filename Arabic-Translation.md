@@ -147,6 +147,7 @@ Normalized Probability Density | كثافة احتمالية مسوّاه
 Optimization | التحسين الأقصى
 Overfitting | الإفراط في التلاؤم
 Overfitting | فرط التخصيص
+Parameter | معاملات
 Perceptron | Perceptron
 Pooling | تجميع
 Regularization Methods | أساليب التنظيم
