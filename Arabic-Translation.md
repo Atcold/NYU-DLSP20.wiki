@@ -18,7 +18,7 @@
 |`01-1.md` | [Haya Alsharif]       | September 18 | September 19 |            |   #589   |       |
 |`01-2.md` |    [Ahmed Shahin]     | August 20  |  August 20   |            | #463 |       |
 |`01-3.md` | [Reem AlYami]         | August 20  |              |            |      |       |
-|`lecture01.sbv`  |||||||
+|`lecture01.sbv`  | [Haya Alsharif] | |||||
 |`practicum01.sbv`|||||||
 |`02.md` | [Muhammed Abogazia]         | August 20  |              |            | #467 |       |
 |`02-1.md` | [Jafar Albadarneh]         | August 21  |              |            |      |       |
