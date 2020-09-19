@@ -149,6 +149,7 @@ Linear Interpolation | الإستيفاء الخطي
 Linear transformations | التحويلات الخطية
 Loss | مقدار الخسارة
 Mini-batching | التحزيم الصغير 
+Neural network | الشبكات العصبية
 Normalized probability density | كثافة احتمالية مسوّاه
 Nonlinear | غير خطية
 Optimization | التحسين الأقصى
