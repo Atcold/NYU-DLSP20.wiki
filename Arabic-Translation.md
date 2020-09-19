@@ -163,7 +163,7 @@ Shift | إزاحة
 Shift equivariance | إزاحة متساوية التغير
 Stride | خطوة انتقالية
 Stochastic gradient ascent | صعود تدريجي عشوائي
-Stochastic gradient descent | نزول تدريجي عشوائي
+Stochastic gradient descent | الانحدار تدريجي عشوائي
 Supervised learning | التعلم بالإشراف
 Support Vector Machines | المتجهات المتوازية
 Threshold | الحد الأدنى
