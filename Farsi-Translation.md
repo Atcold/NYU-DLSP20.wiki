@@ -12,7 +12,7 @@
 
 | File name   | Translator            | Start date | Publish date | Reviewers      | PR   | Notes |
 | :---------- | :-------------------- | :--------- | :----------- | :------------- |:---- |:----- |
-| `README.md` | [Koorosh Moslemi](https://github.com/KooroshMoslemi)                      |20 September            |              |                |      |       |
+| `README.md` | [Koorosh Moslemi]                      |20 September            |              |                |      |       |
 | `index.md`  | [Ali Abedi](https://github.com/madensit)          |20 September            |              |                |      |       |
 | `01.md`     | [Arya Varaste Nezhad] |            |              |                |      |       |
 | `01-1.md`   | [Arya Varaste Nezhad] |            |              |                |      |       |
@@ -41,10 +41,10 @@
 | `05-3.md`   | [Reza Tavasoli] | 21 Sept. 2020 |              |                |      |       |
 | `lecture05.sbv`   | [Arman Malekzadeh] | 20 Sep 2020           |              |                |      |       |
 | `practicum05.sbv` | [Arman Malekzadeh] | 20 Sep 2020           |              |                |      |       |
-| `06.md`     | [Alireza Moradi] | 23 Sept. 2020 |              |                |      |       |
-| `06-1.md`   | [Alireza Moradi] | 23 Sept. 2020 |              |                |      |       |
-| `06-2.md`   | [Alireza Moradi] | 23 Sept. 2020 |              |                |      |       |
-| `06-3.md`   | [Alireza Moradi] | 23 Sept. 2020 |              |                |      |       |
+| `06.md`     | [Alireza Moradi] | 23 Sept. 2020 |              |  [Koorosh Moslemi]              |      |       |
+| `06-1.md`   | [Alireza Moradi] | 23 Sept. 2020 |              |  [Koorosh Moslemi]              |      |       |
+| `06-2.md`   | [Alireza Moradi] | 23 Sept. 2020 |              |  [Koorosh Moslemi]              |      |       |
+| `06-3.md`   | [Alireza Moradi] | 23 Sept. 2020 |              |  [Koorosh Moslemi]              |      |       |
 | `07.md`     |  [Anis Zahedifard](https://github.com/Rezvious)    |   21 Sept. 2020        |              |                |      |       |
 | `07-1.md`   |  [Anis Zahedifard](https://github.com/Rezvious)    |   21 Sept. 2020        |              |                |      |       |
 | `07-2.md`   |  [Anis Zahedifard](https://github.com/Rezvious)    |   21 Sept. 2020        |              |                |      |       |
@@ -83,7 +83,7 @@ Translator links: use "[username]: link" format to keep the readability of the t
 e.g.
 -->
 [xcastilla]:https://github.com/xcastilla
-[KooroshMoslemi]:https://github.com/KooroshMoslemi
+[Koorosh Moslemi]:https://github.com/KooroshMoslemi
 [Reza Tavasoli]:https://github.com/tavasolireza
 [Erfan Miahi]:https://github.com/erfanMhi
 [Arya Varaste Nezhad]:https://github.com/varaste
