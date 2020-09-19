@@ -24,7 +24,17 @@ Page to organize video captions and subtitles contributions
 | [Practicum 7] |              |            |              |           |
 | [Lecture 8]   |              |            |              |           |
 | [Practicum 8] |              |            |              |           |
-
+| [Lecture 9]   |              |            |              |           |
+| [Practicum 9] |              |            |              |           |
+| [Lecture 10]   |              |            |              |           |
+| [Practicum 10] |              |            |              |           |
+| [Lecture 11]   |              |            |              |           |
+| [Practicum 11] |              |            |              |           |
+| [Lecture 12]   |              |            |              |           |
+| [Practicum 12] |              |            |              |           |
+| [Lecture 13]   |              |            |              |           |
+| [Practicum 13] |              |            |              |           |
+| [Lecture 14]   |              |            |              |           |
 
 <!--
 Editor links: please use "[username]: link" format to keep the readability of the table above.
@@ -50,6 +60,18 @@ Editor links: please use "[username]: link" format to keep the readability of th
 [Practicum 7]: https://www.youtube.com/watch?v=bggWQ14DD9M
 [Lecture 8]: https://www.youtube.com/watch?v=ZaVP2SY23nc
 [Practicum 8]: https://www.youtube.com/watch?v=7Rb4s9wNOmc
+[Lecture 9]: https://www.youtube.com/watch?v=Pgct8PKV7iw
+[Practicum 9]: https://www.youtube.com/watch?v=xYc11zyZ26M
+[Lecture 10]: https://www.youtube.com/watch?v=0KeR6i1_56g
+[Practicum 10]: https://www.youtube.com/watch?v=A3klBqEWR-I
+[Lecture 11]: https://www.youtube.com/watch?v=bj1fh3BvqSU
+[Practicum 11]: https://www.youtube.com/watch?v=VcrCr-KNBHc
+[Lecture 12]: https://www.youtube.com/watch?v=6D4EWKJgNn0
+[Practicum 12]: https://www.youtube.com/watch?v=f01J0Dri-6k
+[Lecture 13]: https://www.youtube.com/watch?v=Iiv9R6BjxHM
+[Practicum 13]:https://www.youtube.com/watch?v=2aKXWqkbpWg
+[Lecture 14]: https://www.youtube.com/watch?v=gYayCG6YyO8
+<!-- [Practicum 14]: Not released yet -->
 
 # Terminology conventions
 
