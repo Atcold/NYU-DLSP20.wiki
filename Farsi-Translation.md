@@ -48,7 +48,7 @@
 | `07.md`     |                       |            |              |                |      |       |
 | `07-1.md`   |                       |            |              |                |      |       |
 | `07-2.md`   |                       |            |              |                |      |       |
-| `07-3.md`   | [Fatemeh Ghoochani] (https://github.com/fatemeh-gh)         |   22 september         |              |                |      |       |
+| `07-3.md`   | [Fatemeh Ghoochani](https://github.com/fatemeh-gh)         |   22 september         |              |                |      |       |
 | `08.md`     |                       |            |              |                |      |       |
 | `08-1.md`   |                       |            |              |                |      |       |
 | `08-2.md`   |                       |            |              |                |      |       |
