@@ -34,7 +34,7 @@
 | `practicum03.sbv` |                 |            |              |                |      |       |
 | `04.md`     | [Manuel Piñar-Molina] | March 25   | Mar 26       |                |      |       |
 | `04-1.md`   | [Manuel Piñar-Molina] | March 25   | Mar 26       |                |      |       |
-| `practicum04.sbv` |                 |            |              |                |      |       |
+| `practicum04.sbv` | [mvcaro]        | Sept 19    |              |                |      |       |
 | `05.md`     | [LecJackS]            | March 25   | Mar 25       |                |      |       |
 | `05-1.md`   | [LecJackS]            | March 25   | Mar 25       |                |      |       |
 | `05-2.md`   | [Mauricio Oliveto]    | March 25   | Mar 27       |                |      |       |
@@ -105,6 +105,7 @@ Translator links: use "[username]: link" format to keep the readability of the t
 [zxul767]:https://github.com/zxul767
 [eugeniaft]:https://github.com/eugeniaft
 [xcastilla]:https://github.com/xcastilla
+[mvcaro]:https://github.com/mvcaro
 
 # Terminology conventions
 
