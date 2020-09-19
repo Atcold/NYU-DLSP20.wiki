@@ -185,7 +185,7 @@ Term| Explanation | First defined
 --- | ---
 RNN | Recurrent Neural Network | `06-2.md`
 CNN | Convolutional Neural Network | `01-2.md`
-GPU | Graphics Processing Unit
-SVM | Support Vector Machines
-SGA | Stochastic Gradient Ascent
-SGD | Stochastic Gradient Descent
+GPU | Graphics Processing Unit |
+SVM | Support Vector Machines |
+SGA | Stochastic Gradient Ascent |
+SGD | Stochastic Gradient Descent |
