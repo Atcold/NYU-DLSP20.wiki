@@ -48,7 +48,7 @@
 | `07.md`     |                       |            |              |                |      |       |
 | `07-1.md`   |                       |            |              |                |      |       |
 | `07-2.md`   |                       |            |              |                |      |       |
-| `07-3.md`   |                       |            |              |                |      |       |
+| `07-3.md`   | [Fatemeh Ghoochani] (https://github.com/fatemeh-gh)         |   22 september         |              |                |      |       |
 | `08.md`     |                       |            |              |                |      |       |
 | `08-1.md`   |                       |            |              |                |      |       |
 | `08-2.md`   |                       |            |              |                |      |       |
@@ -89,7 +89,6 @@ e.g.
 [Arya Varaste Nezhad]:https://github.com/varaste
 [Alireza Moradi]:https://github.com/alireza1044
 [Puria Azadi]:https://github.com/pazadimo
-[Hamed RahmaniKhezri]:https://github.com/hamedsteiner
 # Terminology conventions
 
 ## Rules
