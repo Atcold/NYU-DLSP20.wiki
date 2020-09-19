@@ -81,8 +81,8 @@
 <!--
 Translator links: use "[username]: link" format to keep the readability of the table above.
 e.g.
-[xcastilla]:https://github.com/xcastilla
 -->
+[xcastilla]:https://github.com/xcastilla
 
 
 # Terminology conventions
