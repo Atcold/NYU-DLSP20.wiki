@@ -8,7 +8,7 @@ Page to organize video captions and subtitles contributions
 
 | File name     | Editor       | Start Date | Publish Date | Reviewers |
 | :------------ | :----------- | :--------- | :----------- | :-------- |
-| [Lecture 1]   |    Joe L.    |   3/25     |              |           |
+| [Lecture 1]   |    Joe L.    |   3/25     |              | [Mahtab Sarvmaili]          |
 | [Practicum 1] |              |            |              |           |
 | [Lecture 2]   |Jake Browning |            |              |           |
 | [Practicum 2] |              |            |              |           |
@@ -41,7 +41,7 @@ Editor links: please use "[username]: link" format to keep the readability of th
 -->
 
 [LecJackS]: https://github.com/lecjacks
-[MahtabSarvmaili]: https://github.com/MahtabSarvmaili
+[Mahtab Sarvmaili]: https://github.com/MahtabSarvmaili
 
 
 <!-- Video links -->
