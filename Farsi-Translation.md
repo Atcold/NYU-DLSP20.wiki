@@ -65,10 +65,10 @@
 | `11-1.md`   |                       |            |              |                |      |       |
 | `11-2.md`   |                       |            |              |                |      |       |
 | `11-3.md`   |                       |            |              |                |      |       |
-| `12.md`     |                       |            |              |                |      |       |
-| `12-1.md`   |                       |            |              |                |      |       |
-| `12-2.md`   |                       |            |              |                |      |       |
-| `12-3.md`   |                       |            |              |                |      |       |
+| `12.md`     | [Ali Abedi](https://github.com/madensit/)   | 21 Sep 2020            |              |                |      |       |
+| `12-1.md`   | [Ali Abedi](https://github.com/madensit/)   | 21 Sep 2020        |              |                |      |       |
+| `12-2.md`   | [Ali Abedi](https://github.com/madensit/)   | 22 Sep 2020           |              |                |      |       |
+| `12-3.md`   | [Ali Abedi](https://github.com/madensit/)   | 23 Sep 2020          |              |                |      |       |
 | `13.md`     |                       |            |              |                |      |       |
 | `13-1.md`   |                       |            |              |                |      |       |
 | `13-2.md`   |                       |            |              |                |      |       |
