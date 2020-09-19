@@ -136,6 +136,7 @@ Feature | خاصية
 Features | خواص
 Features representations | تمثيلات الخصائص
 Gradient descent Algorithm | خوارزمية الإنحدارالتدريجي
+Inference | استدلال
 Layer | طبقة
 Learning rate | معدل التعلم 
 Linear Interpolation | الإستيفاء الخطي
