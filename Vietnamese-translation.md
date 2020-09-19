@@ -13,5 +13,5 @@
 
 | File name    | Translator                                                  | Start Date        | Publish Date   | Reviewers  | PR   | Notes |
 |:----------   |:-----------                                                 |:-----------       |:-----------    |:-------    |:---- |:----- |
-|[README-VI.md](https://github.com/JohnsonNguyen1820/pytorch-Deep-Learning/blob/patch-1/docs/vi/README-VI.md)   | [Huynh Nguyen](https://github.com/JohnsonNguyen1820)     | Sept 16, 2020     |Sept 18,2020    |:-------    |:---- |:----- |
-|[overview.md](https://github.com/JohnsonNguyen1820/pytorch-Deep-Learning/blob/patch-1/docs/vi/index.md) | [Huynh Nguyen](https://github.com/JohnsonNguyen1820)     | Sept 16, 2020     | Sept 16, 2020  |:-------    |:---- |:----- |
+|[README-VI.md](https://github.com/JohnsonNguyen1820/pytorch-Deep-Learning/blob/patch-1/docs/vi/README-VI.md)   | [Huynh Nguyen](https://twitter.com/NguynTnHuynh1)     | Sept 16, 2020     |Sept 18,2020    |:-------    |:---- |:----- |
+|[overview.md](https://github.com/JohnsonNguyen1820/pytorch-Deep-Learning/blob/patch-1/docs/vi/index.md) | [Huynh Nguyen](https://twitter.com/NguynTnHuynh1)     | Sept 16, 2020     | Sept 16, 2020  |:-------    |:---- |:----- |
