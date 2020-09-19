@@ -123,40 +123,41 @@ Recurrent neural nets -> الشبكات العصبيه التكرارية(RNN, R
 Term| Translation
 --- | ---
 Activation | التفعيل
-Learning rate | معدل التعلم 
 Autoencoder | المشفر الذاتي
-Gradient descent Algorithm | خوارزمية الإنحدارالتدريجي
 Backpropagation | الانتشار الخلفي
 Backpropagation | الانتشار الرَّجعيّ للأخطاء
-Dropout | الإسقاط
-Feature | خاصية
 Convolution neural nets | الشبكات العصبية الالتفافية
-visual cortex |   القشرة البصرية \ اللحاء البصري
-Layer | طبقة
-Semantic Segmentation | التقسيم الدلالي
-Support Vector Machines | المتجهات المتوازية
-overfitting | فرط التخصيص
-pooling | تجميع
-Stride | خطوة انتقالية
-Shift | إزاحة 
-Shift equivariance | إزاحة متساوية التغير
-mini-batching | التحزيم الصغير 
-Stochastic Gradient Ascent | صعود تدريجي عشوائي
-Stochastic Gradient Descent | نزول تدريجي عشوائي
-Dampening Factor | عامل اخماد
-Self Supervised Learning | التعلم بالإشراف الذاتي
-Supervised Learning | التعلم بالإشراف
-Unsupervised Learning | التعلم بدون إشراف
-Regularization Methods | أساليب التنظيم
 Contrastive Methods | أساليب التباين
-Normalized Probability Density | كثافة احتمالية مسوّاه
-Linear Interpolation | الإستيفاء الخطي
-Features representations | تمثيلات الخصائص
-Entropy | مقدار الاضطراب
 Cross entropy Loss | خسارة مقدار الاضطراب البيني
+Dropout | الإسقاط
+Dampening Factor | عامل اخماد
+Entropy | مقدار الاضطراب
+Feature | خاصية
+Features | خواص
+Features representations | تمثيلات الخصائص
+Gradient descent Algorithm | خوارزمية الإنحدارالتدريجي
+Layer | طبقة
+Learning rate | معدل التعلم 
+Linear Interpolation | الإستيفاء الخطي
+Mini-batching | التحزيم الصغير 
+Normalized Probability Density | كثافة احتمالية مسوّاه
 Optimization | التحسين الأقصى
 Overfitting | الإفراط في التلاؤم
+Overfitting | فرط التخصيص
+Pooling | تجميع
+Regularization Methods | أساليب التنظيم
+Self Supervised Learning | التعلم بالإشراف الذاتي
+Semantic Segmentation | التقسيم الدلالي
+Shift | إزاحة 
+Shift equivariance | إزاحة متساوية التغير
+Stride | خطوة انتقالية
+Stochastic Gradient Ascent | صعود تدريجي عشوائي
+Stochastic Gradient Descent | نزول تدريجي عشوائي
+Supervised Learning | التعلم بالإشراف
+Support Vector Machines | المتجهات المتوازية
+Visual cortex |   القشرة البصرية \ اللحاء البصري
 Underfitting | التقصير في التلاؤم
+Unsupervised Learning | التعلم بدون إشراف
 
 Term| Explanation
 --- | ---
