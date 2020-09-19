@@ -14,12 +14,12 @@
 | :---------- | :-------------------- | :--------- | :----------- | :------------- |:---- |:----- |
 | `README.md` | [Koorosh Moslemi](https://github.com/KooroshMoslemi)                      |20 September            |              |                |      |       |
 | `index.md`  | [Ali Abedi](https://github.com/madensit)          |20 September            |              |                |      |       |
-| `01.md`     |                       |            |              |                |      |       |
-| `01-1.md`   |                       |            |              |                |      |       |
-| `01-2.md`   |                       |            |              |                |      |       |
-| `01-3.md`   |                       |            |              |                |      |       |
-| `lecture01.sbv`   |                 |            |              |                |      |       |
-| `practicum01.sbv` |                 |            |              |                |      |       |
+| `01.md`     | [Arya Varaste Nezhad] |            |              |                |      |       |
+| `01-1.md`   | [Arya Varaste Nezhad] |            |              |                |      |       |
+| `01-2.md`   | [Arya Varaste Nezhad] |            |              |                |      |       |
+| `01-3.md`   | [Arya Varaste Nezhad] |            |              |                |      |       |
+| `lecture01.sbv`   | [Arya Varaste Nezhad]|            |              |                |      |       |
+| `practicum01.sbv` | [Arya Varaste Nezhad]|            |              |                |      |       |
 | `02.md`     |                       |            |              |                |      |       |
 | `02-1.md`   |                       |            |              |                |      |       |
 | `02-2.md`   |                       |            |              |                |      |       |
@@ -86,7 +86,7 @@ e.g.
 [KooroshMoslemi]:https://github.com/KooroshMoslemi
 [Reza Tavasoli]:https://github.com/tavasolireza
 [Erfan Miahi]:https://github.com/erfanMhi
-
+[Arya Varaste Nezhad]:https://github.com/varaste
 
 # Terminology conventions
 
