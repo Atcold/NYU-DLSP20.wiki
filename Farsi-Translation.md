@@ -70,7 +70,7 @@
 | `12-2.md`   | [Ali Abedi](https://github.com/madensit/)   | 22 Sep 2020           |              |                |      |       |
 | `12-3.md`   | [Ali Abedi](https://github.com/madensit/)   | 23 Sep 2020          |              |                |      |       |
 | `13.md`     | [Zhabiz Gharibshah](https://github.com/Zhabizgit)                      |  21 Sep 2020          |              |                |      |       |
-| `13-1.md`   |                       |            |              |                |      |       |
+| `13-1.md`   | [Zhabiz Gharibshah](https://github.com/Zhabizgit)                      | 21 Sep 2020           |              |                |      |       |
 | `13-2.md`   |                       |            |              |                |      |       |
 | `13-3.md`   |                       |            |              |                |      |       |
 | `14.md`     |                       |            |              |                |      |       |
