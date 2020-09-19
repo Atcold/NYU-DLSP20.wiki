@@ -186,6 +186,7 @@ unsupervised learning |
 visual cortex |
 weight | وزن
 weighted sum |
+energy-based | مبتنی بر انرژی
 
 
 Term| Explanation
