@@ -12,7 +12,7 @@ Page to organize video captions and subtitles contributions
 | [Practicum 1] |              |            |              |           |
 | [Lecture 2]   |Jake Browning |            |              |           |
 | [Practicum 2] |              |            |              |           |
-| [Lecture 3]   | [zxul767]    |  Sep 19    |              |           |
+| [Lecture 3]   |              |  Sep 19    |              | [zxul767] |
 | [Practicum 3] |              |            |              |           |
 | _Lecture 4_   | ------------ |            |              |           |
 | [Practicum 4] |              |            |              |           |
