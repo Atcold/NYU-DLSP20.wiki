@@ -117,7 +117,7 @@ Practicum |
 Term| Translation
 --- | ---
 activation | 
-activation function |
+activation function | تابع فعالساز
 affine transformation |
 (artificial) neural network |
 autoencoder |
@@ -125,8 +125,8 @@ autonomous vehicles | ماشین های خودران
 backpropagation |
 batch normalization |
 bias |
-chain rule |
-computer vision |
+chain rule | قاعده ی زنجیره ای 
+computer vision | بینایی ماشین
 contrast normalization |
 contrastive learning |
 contrastive loss |
