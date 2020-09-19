@@ -37,7 +37,7 @@
 |`05.md` |    [Ala Alsanabani]     | August 22  |              |            | #471 |       |
 |`05-2.md` |    [Mohammed Almakki]     | August 24  |              |            |  |       |
 |`05-3.md` |    [Mohammed Almakki]     | August 24  |              |            |  |       |
-|`05-1.md` |[Wejdan AlOtaibi](https://github.com/WejdanAlOtaibi)      | August 21  |              |            |      |       |
+|`05-1.md` |[Wejdan AlOtaibi]     | August 21  |              |            |      |       |
 |`lecture05.sbv`  |||||||
 |`practicum05.sbv`|||||||
 |`06.md` |[Abdo]| August 21  |              |            |      |       |
@@ -106,6 +106,9 @@ Translator links: use "[username]: link" format to keep the readability of the t
 [NabilMak]: https://github.com/NabilMak
 [Abderrahmane]: https://github.com/arahiche
 [Redouane Lguensat]: https://github.com/redouanelg
+[Wejdan AlOtaibi]: https://github.com/WejdanAlOtaibi
+[RoaaAbuluka]: https://github.com/roaaAbuluka?tab=repositories
+
 # Terminology conventions
 
 ## Rules
