@@ -158,8 +158,8 @@ Jupyter Notebook | Jupyter Notebook
 lane tracking |
 logistic regression |
 loss function | 
-Mean Average Precision |
-Nash equilibrium | 
+Mean Average Precision | 
+Nash equilibrium | تعادل نش
 natural language understanding |
 natural language processing | پردازش زبان طبیعی
 nearest neighbor | نزدیک ترین همسایه
