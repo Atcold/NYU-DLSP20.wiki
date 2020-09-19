@@ -123,6 +123,7 @@ Recurrent neural nets -> الشبكات العصبيه التكرارية(RNN, R
 Term| Translation
 --- | ---
 Activation | التفعيل
+Architectures | نماذج
 Autoencoder | المشفر الذاتي
 Backpropagation | الانتشار الخلفي | الانتشار الرَّجعيّ للأخطاء
 Convolution neural nets | الشبكات العصبية الالتفافية
