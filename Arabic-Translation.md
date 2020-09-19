@@ -153,6 +153,7 @@ Normalized Probability Density | كثافة احتمالية مسوّاه
 Linear Interpolation | الإستيفاء الخطي
 Features representations | تمثيلات الخصائص
 Entropy | مقدار الاضطراب
+Cross entropy Loss | خسارة مقدار الاضطراب البيني
 
 Term| Explanation
 --- | ---
