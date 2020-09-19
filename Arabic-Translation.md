@@ -140,7 +140,7 @@ Features representations | تمثيلات الخصائص
 Gradients | الانحدارات
 Gradient descent Algorithm | خوارزمية الإنحدار التدريجي
 Inference | استدلال
-Input | مدخلات
+Inputs | مدخلات
 Layer | طبقة
 Learning rate | معدل التعلم 
 Linear Interpolation | الإستيفاء الخطي
