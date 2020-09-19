@@ -73,7 +73,7 @@
 |`12-2.md`|[NabilMak]||||||
 |`12-3.md`|[NabilMak]||||||
 |`13.md`  |[AliEl-01]|Sep 18|||||
-|`13-1.md`|||||||
+|`13-1.md`|[Abderrahmane]|Sep 19|||||
 |`13-2.md`|||||||
 |`13-3.md`|||||||
 |`14.md`  |[AliEl-01]|Sep 18|||||
@@ -104,6 +104,7 @@ Translator links: use "[username]: link" format to keep the readability of the t
 [Mahmoud Elnaggar]: https://github.com/mraafat89
 [Mohamed AboTaleb]: https://github.com/Mohamed-AboTaleb
 [NabilMak]: https://github.com/NabilMak
+[Abderrahmane]: https://github.com/arahiche
 # Terminology conventions
 
 ## Rules
@@ -113,7 +114,7 @@ Translator links: use "[username]: link" format to keep the readability of the t
 CNN -> CNN
 
 # أضف الأقواس عند إستخدام المصطلح لأول مره
-Recurrent neural nets -> الشبكات العصبيه الدوريه(RNN, Recurrent Neural Network)
+Recurrent neural nets -> الشبكات العصبيه التكرارية(RNN, Recurrent Neural Network)
 
 ```
 
@@ -123,7 +124,7 @@ Term| Translation
 --- | ---
 Activation | التفعيل
 Learning rate | معدل التعلم 
-Autoencoder | المشفر التلقائي
+Autoencoder | المشفر الذاتي
 Gradient descent Algorithm | خوارزمية الإنحدارالتدريجي
 Backpropagation | الانتشار الخلفي
 Backpropagation | الانتشار الرَّجعيّ للأخطاء
