@@ -17,7 +17,7 @@
 |`01.md` | [Anass Elhoud]          | Aug 20  |          Aug  30       |      [Haya Alsharif]      | #499     |       |
 |`01-1.md` | [Haya Alsharif]       | Sep 18 | Sep 19 |        [AliEl-01]    |   #589   |       |
 |`01-2.md` | [Ahmed Shahin]     | Aug 20  |  Aug 20   |   [Haya Alsharif]   | #463 |       |
-|`01-3.md` | [Reem AlYami]         | Aug 20  |              |   [Haya Alsharif]   |      |       |
+|`01-3.md` | [Reem AlYami]         | Aug 20  |              |      |      |       |
 |`lecture01.sbv`  | [Haya Alsharif] | |||||
 |`practicum01.sbv`| [Haya Alsharif] ||||||
 |`02.md` | [Muhammed Abogazia]         | Aug 20  |              |            | #467 |       |
