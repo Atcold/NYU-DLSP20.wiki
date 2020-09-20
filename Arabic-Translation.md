@@ -73,7 +73,7 @@
 |`12-2.md`|[NabilMak]|Sep 20|||||
 |`12-3.md`|[NabilMak]|Sep 20|||||
 |`13.md`  |[AliEl-01]|Sep 18|||#587||
-|`13-1.md`|[Abderrahmane]|Sep 19|||||
+|`13-1.md`|[Abderrahmane]|Sep 19| Sep 20||#600||
 |`13-2.md`|[Anass Elhoud]||||||
 |`13-3.md`|||||||
 |`14.md`  |[AliEl-01]|Sep 18|||#587||
