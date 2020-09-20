@@ -15,7 +15,7 @@
 |`README.md`|  [Anass Elhoud]      | Aug 20  | Aug 28             |       |   #499     |       |
 |`index.md` |    [Anass Elhoud]                | Aug  20   |  Aug 28     |          |   #499     |       |
 |`01.md` | [Anass Elhoud]          | Aug 20  |          Aug  30       |      [Haya Alsharif]      | #499     |       |
-|`01-1.md` | [Haya Alsharif]       | Sep 18 | Sep 19 |            |   #589   |       |
+|`01-1.md` | [Haya Alsharif]       | Sep 18 | Sep 19 |        [AliEl-01]    |   #589   |       |
 |`01-2.md` | [Ahmed Shahin]     | Aug 20  |  Aug 20   |   [Haya Alsharif]   | #463 |       |
 |`01-3.md` | [Reem AlYami]         | Aug 20  |              |   [Haya Alsharif]   |      |       |
 |`lecture01.sbv`  | [Haya Alsharif] | |||||
@@ -29,15 +29,15 @@
 |`03-1.md` | [Ebtesam J. Alqahtani]| Aug 21  |              |            |      |       |
 |`03-2.md` |[Mohamed Adel Musallam]| Aug 20  |              |        |     #476  |       |
 |`03-3.md` |[Mohamed Adel Musallam]| Aug 27  |              |        |       |       |
-|`lecture03.sbv`  |[AliEl-01]|Sep 20|||||
-|`practicum03.sbv`|||||||
+|`lecture03.sbv`  |||||||
+|`practicum03.sbv`|[AliEl-01]|Sep 20|||||
 |`04.md` |[Ahmed Alhassan]| Aug 20  |  Aug 22  |            | #470 |       |
 |`04-1.md` |[Ahmed Alhassan]| Aug 20  | Aug 22  |            | #470 |       |
 |`practicum04.sbv`|||||||
 |`05.md` |    [Ala Alsanabani]     | Aug 22  |              |            | #471 |       |
 |`05-2.md` |    [Mohammed Almakki]     | Aug 24  |              |            |  |       |
 |`05-3.md` |    [Mohammed Almakki]     | Aug 24  |              |            |  |       |
-|`05-1.md` |[Wejdan AlOtaibi]     | Aug 21  |              |            |      |       |
+|`05-1.md` |[Wejdan AlOtaibi]     | Aug 21  |              |   [AliEl-01]    |  #588    |       |
 |`lecture05.sbv`  |||||||
 |`practicum05.sbv`|||||||
 |`06.md` |[Abdo]| Aug 21  |              |            |      |       |
@@ -78,7 +78,7 @@
 |`13-3.md`|||||||
 |`14.md`  |[AliEl-01]|Sep 18|||||
 |`14-1.md`|[Mahmoud Elnaggar]||||||
-|`14-2.md`|[Anass Elhoud]|Sep 19|||#591||
+|`14-2.md`|[Anass Elhoud]|Sep 19||[AliEl-01]|#591||
 |`14-3.md`|[Mahmoud Elnaggar]||||||
 
 
