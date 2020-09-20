@@ -65,13 +65,13 @@
 |`10-2.md`|[roaaAbuluka]      |Sep 18|||||
 |`10-3.md`|[roaaAbuluka]      |Sep 18|||||
 |`11.md`  |[AliEl-01]|Sep 18|||#587||
-|`11-1.md`|[NabilMak]||||||
-|`11-2.md`|[NabilMak]||||||
-|`11-3.md`|[NabilMak]||||||
+|`11-1.md`|[NabilMak]|Sep 19|||||
+|`11-2.md`|[NabilMak]|Sep 19|||||
+|`11-3.md`|[NabilMak]|Sep 19|||||
 |`12.md`  |[AliEl-01]|Sep 18|||#587||
-|`12-1.md`|[NabilMak]||||||
-|`12-2.md`|[NabilMak]||||||
-|`12-3.md`|[NabilMak]||||||
+|`12-1.md`|[NabilMak]|Sep 20|||||
+|`12-2.md`|[NabilMak]|Sep 20|||||
+|`12-3.md`|[NabilMak]|Sep 20|||||
 |`13.md`  |[AliEl-01]|Sep 18|||#587||
 |`13-1.md`|[Abderrahmane]|Sep 19|||||
 |`13-2.md`|[Anass Elhoud]||||||
