@@ -156,7 +156,7 @@ Linear transformations | التحويلات الخطية
 Loss | مقدار الخسارة
 Mini-batching | التحزيم الصغير 
 Neural network | الشبكات العصبية
-normalization | مساواة
+Normalization | مساواة
 Normalized probability density | كثافة احتمالية مسوّاه
 Nonlinear | غير خطية
 Optimization | التحسين الأقصى
