@@ -26,7 +26,6 @@ En çok kullanılan kelimeler ve uygun Türkçe karşılıkları buraya eklenebi
 |`pra03.sbv`|                     |            |              |            |      |       |
 |`04.md`    | [Yavuz]             |June 15     |  June 16     | [Meva]     |#355  |reviewed (#533) |
 |`04-1.md`  | [Yavuz]             |June 15     |  June 16     | [Meva]     |#355  |reviewed (#533) |
-|`lec04.sbv`|                     |            |              |            |      |       |
 |`pra04.sbv`|                     |            |              |            |      |       |
 |`05.md`    | [Melike]            |June 15     |  July 18     | [Meva]     |#409  |reviewed (#533) |
 |`05-1.md`  | [Melike]            |June 15     |  July 18     | [Meva]     |#409  |reviewed (#533) |
