@@ -18,7 +18,7 @@ Page to organize video captions and subtitles contributions
 | [Practicum 4] |              |            |              |           |
 | [Lecture 5]   |[Amirreza Bagherzadeh]            |            |              | [Mahtab Sarvmaili]          |
 | [Practicum 5] |              |            |              |           |
-| [Lecture 6]   |              |            |              |   [telegraphroad]        |
+| [Lecture 6]   |              |            |              |   [Saba Amiri]        |
 | [Practicum 6] |              |            |              |           |
 | [Lecture 7]   |              |            |              | [Mahtab Sarvmaili]          |
 | [Practicum 7] |              |            |              |           |
@@ -42,6 +42,7 @@ Editor links: please use "[username]: link" format to keep the readability of th
 
 [LecJackS]: https://github.com/lecjacks
 [Mahtab Sarvmaili]: https://github.com/MahtabSarvmaili
+[Saba Amiri]: https://github.com/telegraphroad
 [zxul767]: https://github.com/zxul767
 [Koorosh Moslemi]: https://github.com/KooroshMoslemi
 [Amirreza Bagherzadeh]: https://github.com/ar-zadeh
