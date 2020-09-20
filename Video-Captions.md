@@ -18,7 +18,7 @@ Page to organize video captions and subtitles contributions
 | [Practicum 4] |              |            |              |           |
 | [Lecture 5]   |[Amirreza Bagherzadeh]            |            |              | [Mahtab Sarvmaili]          |
 | [Practicum 5] |              |            |              |           |
-| [Lecture 6]   |              |      Sep 20      |              |   [Saba Amiri]        |
+| [Lecture 6]   |              |      Sep 20      |     Sep 20         |   [Saba Amiri]        |
 | [Practicum 6] |              |            |              |           |
 | [Lecture 7]   |              |            |              | [Mahtab Sarvmaili]          |
 | [Practicum 7] |              |            |              |           |
