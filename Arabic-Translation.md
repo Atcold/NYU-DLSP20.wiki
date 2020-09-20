@@ -128,7 +128,8 @@ Term| Translation
 --- | ---
 Activation | التفعيل
 Adaline | Adaline
-Architectures | نماذج
+Architectures | معماريات
+Models | نماذج 
 Autoencoder | المشفر الذاتي
 Backpropagation | الانتشار الخلفي | الانتشار الرَّجعيّ للأخطاء
 Classifier | مصنف
