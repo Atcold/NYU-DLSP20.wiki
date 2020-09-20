@@ -29,7 +29,7 @@
 |`03-1.md` | [Ebtesam J. Alqahtani]| Aug 21  |              |            |      |       |
 |`03-2.md` |[Mohamed Adel Musallam]| Aug 20  |              |        |     #476  |       |
 |`03-3.md` |[Mohamed Adel Musallam]| Aug 27  |              |        |       |       |
-|`lecture03.sbv`  |||||||
+|`lecture03.sbv`  |[AliEl-01]|Sep 20|||||
 |`practicum03.sbv`|||||||
 |`04.md` |[Ahmed Alhassan]| Aug 20  |  Aug 22  |            | #470 |       |
 |`04-1.md` |[Ahmed Alhassan]| Aug 20  | Aug 22  |            | #470 |       |
