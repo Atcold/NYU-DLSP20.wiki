@@ -59,7 +59,7 @@
 | `09-3.md`   | [ricalanis]           | Sep 3      |              |                |      |       |
 | `10.md`     | [ccaballeroh]         | Sep 3      | Sep 3        |                |      |       |
 | `10-1.md`   | [jcremona]            | Sep 3      | Sep 6        |                |      |       |
-| `10-2.md`   | [tiagogiraldo]        | Sep 5      | Sep 20       |                |      |       |
+| `10-2.md`   | [tiagogiraldo]        | Sep 5      | Sep 20       | [xcastilla]    |[#597]|       |
 | `10-3.md`   | [ccaballeroh]         | Sep 6      | Sep 6        |                |      |       |
 | `11.md`     | [juliotorrest]        | Sep 6      | Sep 6        |                |      |       |
 | `11-1.md`   | [alceballosa]         | Sep 9      | Sep 13       |                |      |       |
@@ -110,6 +110,7 @@ Translator links: use "[username]: link" format to keep the readability of the t
 <!-- PR links -->
 
 [#595]: https://github.com/Atcold/pytorch-Deep-Learning/pull/595
+[#597]: https://github.com/Atcold/pytorch-Deep-Learning/pull/597
 
 # Terminology conventions
 
