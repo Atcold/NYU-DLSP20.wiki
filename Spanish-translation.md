@@ -64,7 +64,7 @@
 | `11.md`     | [juliotorrest]        | Sep 6      | Sep 6        |                |      |       |
 | `11-1.md`   | [alceballosa]         | Sep 9      | Sep 13       |                |      |       |
 | `11-2.md`   | [alceballosa]         | Sep 9      | Sep 15       |                |      |       |
-| `11-3.md`   | [juliotorrest]        | Sep 11     |              |                |      |       |
+| `11-3.md`   | [juliotorrest]        | Sep 11     | Sep 20       |                |      |       |
 | `12.md`     | [je-santos]           | Sep 9      |              |                |      |       |
 | `12-1.md`   | [je-santos]           | Sep 9      |              |                |      |       |
 | `12-2.md`   | [GastonMazzei]        | Sep 11     |              | [zxul767]      |      |       |
