@@ -16,7 +16,7 @@ Page to organize video captions and subtitles contributions
 | [Practicum 3] |              |            |              |           |
 | _Lecture 4_   | ------------ |            |              |           |
 | [Practicum 4] |              |            |              |           |
-| [Lecture 5]   |              |            |              | [Mahtab Sarvmaili]          |
+| [Lecture 5]   |[Amirreza Bagherzadeh]            |            |              | [Mahtab Sarvmaili]          |
 | [Practicum 5] |              |            |              |           |
 | [Lecture 6]   |              |            |              |           |
 | [Practicum 6] |              |            |              |           |
@@ -44,7 +44,7 @@ Editor links: please use "[username]: link" format to keep the readability of th
 [Mahtab Sarvmaili]: https://github.com/MahtabSarvmaili
 [zxul767]: https://github.com/zxul767
 [Koorosh Moslemi]: https://github.com/KooroshMoslemi
-
+[Amirreza Bagherzadeh]: https://github.com/ar-zadeh
 <!-- Video links -->
 [Lecture 1]: https://www.youtube.com/watch?v=0bMe_vCZo30
 [Practicum 1]: https://www.youtube.com/watch?v=5_qrxVq1kvc
