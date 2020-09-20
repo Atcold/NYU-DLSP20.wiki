@@ -66,9 +66,9 @@
 | `11-2.md`   |  [Fatemeh Ghoochani](https://github.com/fatemeh-gh) | 23 September |              |                |      |       |
 | `11-3.md`   |  [Fatemeh Ghoochani](https://github.com/fatemeh-gh) | 23 September |              |                |      |       |
 | `12.md`     | [Ali Abedi](https://github.com/madensit/)   | 21 Sep 2020            |              |                |      |       |
-| `12-1.md`   |    |       |              |                |      |       |
-| `12-2.md`   |   |           |              |                |      |       |
-| `12-3.md`   |   |          |              |                |      |       |
+| `12-1.md`   | [Tayeb Pourebrahim](https://github.com/thisistayeb)   | 21 September       |              |                |      |       |
+| `12-2.md`   | [Tayeb Pourebrahim](https://github.com/thisistayeb) | 21 September          |              |                |      |       |
+| `12-3.md`   | [Tayeb Pourebrahim](https://github.com/thisistayeb) | 21 September          |              |                |      |       |
 | `13.md`     | [Zhabiz Gharibshah](https://github.com/Zhabizgit)                      |  21 Sep 2020          |              |                |      |       |
 | `13-1.md`   | [Zhabiz Gharibshah](https://github.com/Zhabizgit)                      | 21 Sep 2020           |              |                |      |       |
 | `13-2.md`   | [Arman Malekzadeh] | 19 Sep 2020           |              |                |      |       |
