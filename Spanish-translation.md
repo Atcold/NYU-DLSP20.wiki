@@ -72,7 +72,7 @@
 | `13.md`     | [JonathanVSV]         | Sep 13     | Sep 13       |                |      |       |
 | `13-1.md`   | [JonathanVSV]         | Sep 13     | Sep 13       |                |      |       |
 | `13-2.md`   | [eugeniaft]           | Sep 15     |              |                |      |       |
-| `13-3.md`   | [xcastilla]           | Sep 16     |              |                |      |       |
+| `13-3.md`   | [xcastilla]           | Sep 16     | Sep 20       |                |[#595] |       |
 | `14.md`     |  [lcipolina]          | Sep 11     |   Sep 15     |                |      |       |
 | `14-1.md`   |  [lcipolina]          | Sep 11     |   Sep 15     | [zxul767]      |      |       |
 | `14-2.md`   |  [lcipolina]          | Sep 11     |   Sep 15     |                |      |       |
@@ -106,6 +106,10 @@ Translator links: use "[username]: link" format to keep the readability of the t
 [eugeniaft]:https://github.com/eugeniaft
 [xcastilla]:https://github.com/xcastilla
 [mvcaro]:https://github.com/mvcaro
+
+<!-- PR links -->
+
+[#595]: https://github.com/Atcold/pytorch-Deep-Learning/pull/595
 
 # Terminology conventions
 
