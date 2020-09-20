@@ -211,7 +211,8 @@ weighted sum | suma ponderada
 Term| Explanation
 --- | ---
 actor critic | Actor Critic
-CNN | Convolutional Neural Network 
+CNN | Convolutional Neural Network
+NCE | Noise Contrastive Estimator 
 Jigsaw Pretraining | It's the pretraining of a network using the jigsaw puzzle proxy task. 
 GAN | Generative Adversarial Network 
 GPU | Graphic Processing Unit
