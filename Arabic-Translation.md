@@ -25,7 +25,7 @@
 |`02-2.md` |    [Ahmed Shahin]     | Aug 21  |              |            |      |       |
 |`lecture02.sbv`  |||||||
 |`practicum02.sbv`|||||||
-|`03.md` | [Aissam Out]            | Aug 22  |  Sep 03 |[Redouane Lguensat]  | #469 |       |
+|`03.md` | [Aissam Out]            | Aug 22  |  Sep 03 |[Redouane Lguensat]  | #469 |Reviewed (#592)|
 |`03-1.md` | [Ebtesam J. Alqahtani]| Aug 21  |              |            |      |       |
 |`03-2.md` |[Mohamed Adel Musallam]| Aug 20  |              |        |     #476  |       |
 |`03-3.md` |[Mohamed Adel Musallam]| Aug 27  |              |        |       |       |
