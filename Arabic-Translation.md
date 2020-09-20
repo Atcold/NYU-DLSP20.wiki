@@ -170,6 +170,7 @@ Self supervised learning | التعلم بالإشراف الذاتي
 Semantic segmentation | التقسيم الدلالي
 Shift | إزاحة 
 Shift equivariance | إزاحة متساوية التغير
+Sparsity | التناثر
 Stride | خطوة انتقالية
 Stochastic gradient ascent | صعود تدريجي عشوائي
 Stochastic gradient descent | الانحدار تدريجي عشوائي
