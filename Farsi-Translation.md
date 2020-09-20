@@ -39,8 +39,8 @@
 | `05-1.md`   | [Reza Tavasoli] | 21 Sept. 2020 |              |                |      |       |
 | `05-2.md`   | [Reza Tavasoli] | 21 Sept. 2020 |              |                |      |       |
 | `05-3.md`   | [Reza Tavasoli] | 21 Sept. 2020 |              |                |      |       |
-| `lecture05.sbv`   | [Arman Malekzadeh] | 20 Sep 2020           |              |                |      |       |
-| `practicum05.sbv` | [Arman Malekzadeh] | 20 Sep 2020           |              |                |      |       |
+| `lecture05.sbv`   |  |       |              |                |      |       |
+| `practicum05.sbv` |  |       |              |                |      |       |
 | `06.md`     | [Alireza Moradi] | 23 Sept. 2020 |              |  [Koorosh Moslemi]              |      |       |
 | `06-1.md`   | [Alireza Moradi] | 23 Sept. 2020 |              |  [Koorosh Moslemi]              |      |       |
 | `06-2.md`   | [Alireza Moradi] | 23 Sept. 2020 |              |  [Koorosh Moslemi]              |      |       |
@@ -71,8 +71,8 @@
 | `12-3.md`   | [Tayeb Pourebrahim](https://github.com/thisistayeb) | 21 September          |              |                |      |       |
 | `13.md`     | [Zhabiz Gharibshah](https://github.com/Zhabizgit)                      |  21 Sep 2020          |              |                |      |       |
 | `13-1.md`   | [Zhabiz Gharibshah](https://github.com/Zhabizgit)                      | 21 Sep 2020           |              |                |      |       |
-| `13-2.md`   | [Arman Malekzadeh] | 19 Sep 2020           |              |                |      |       |
-| `13-3.md`   | [Arman Malekzadeh] | 19 Sep 2020           |              |                |      |       |
+| `13-2.md`   |  |        |              |                |      |       |
+| `13-3.md`   |  |       |              |                |      |       |
 | `14.md`     | [Nikan Doosti Lakhani] | 23 Sept. 2020 |              |                |      |       |
 | `14-1.md`   | [Nikan Doosti Lakhani] | 23 Sept. 2020 |              |                |      |       |
 | `14-2.md`   | [Nikan Doosti Lakhani] | 23 Sept. 2020 |              |                |      |       |
@@ -96,7 +96,6 @@ e.g.
 [Seyed Mohammad Mousavi]:https://github.com/SMMousaviSP
 [Atousa Mehregan]:https://github.com/Atousa-mhr
 [Maryam Khakpour]:https://github.com/jemappelleMarie
-[Arman Malekzadeh]:https://github.com/arm-on
 [Soroush Majd]:https://github.com/soroushmajd
 # Terminology conventions
 
