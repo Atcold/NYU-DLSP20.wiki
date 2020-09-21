@@ -54,10 +54,10 @@
 |`08-1.md`  | [Marco]             | May        | May 17       | [Francesca]|      | Review Approved |
 |`08-2.md`  | [Marco]             | May        | May 17       | [Francesca]|      | Review Approved |
 |`08-3.md`  | [Marco]             | May        | May 17       | [Francesca]|      | Review Approved |
-|`09.md`    | [Marco]             | May 24     | June 12      | [Francesca]| #567 |*Reviewed*|
-|`09-1.md`  | [Marco]             | May 24     | June 12      | [Francesca]| #567 |*Reviewed*|
-|`09-2.md`  | [Marco]             | June 24    | June 29      | [Francesca]| #567 |*Reviewed*|
-|`09-3.md`  | [Marco]             | June 24    | June 29      | [Francesca]| #567 |*Reviewed*|
+|`09.md`    | [Marco]             | May 24     | June 12      | [Francesca]|      | Review Approved |
+|`09-1.md`  | [Marco]             | May 24     | June 12      | [Francesca]|      | Review Approved |
+|`09-2.md`  | [Marco]             | June 24    | June 29      | [Francesca]|      | Review Approved |
+|`09-3.md`  | [Marco]             | June 24    | June 29      | [Francesca]|      | Review Approved |
 |`10.md`    | [Marco]             | July 10    |              |            |      |       |
 |`10-1.md`  | [Marco]             | August 1   |              |            |      |       |
 |`10-2.md`  | [Marco]             | August 1   |              |            |      |       |
