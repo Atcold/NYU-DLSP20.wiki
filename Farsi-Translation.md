@@ -133,7 +133,7 @@ autoencoder | کد کننده خودکار
 autonomous vehicles | ماشین های خودران
 backpropagation | پس انتشار
 batch normalization | 
-bias | خطا
+bias | بایاس
 chain rule | قاعده ی زنجیره ای 
 computer vision | بینایی ماشین
 contrast normalization |
