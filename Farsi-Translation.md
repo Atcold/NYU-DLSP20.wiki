@@ -26,8 +26,8 @@
 | `02-3.md`   |  [Zahra Hosseini](https://github.com/zahrahosseini99)                      |            |              |                |      |       |
 | `lecture02.sbv`   |  |  |              |                |      |       |
 | `practicum02.sbv` |  |  |              |                |      |       |
-| `03.md`     |   [Puria Azadi]       |       25 Sept. 2020     |              | [Azadeh Hashemi](https://github.com/hazadeh) |      |       |
-| `03-1.md`   |    [Hamed RahmaniKhezri]      |  26 Sept. 2020          |              | [Azadeh Hashemi](https://github.com/hazadeh) |      |       |
+| `03.md`     |   [Puria Azadi]       |       25 Sept. 2020     |              |                |      |       |
+| `03-1.md`   |    [Hamed RahmaniKhezri]      |  26 Sept. 2020          |              | [Azadeh Hashemi] |      |       |
 | `03-2.md`   |   [Puria Azadi]       |     25 Sept. 2020        |              |                |      |       |
 | `03-3.md`   |   [Ali Abedi](https://github.com/madensit/)    | 20 Sep 2020           |              |                |      |       |
 | `lecture03.sbv`   | [Soroush Majd] |            |              |                |      |       |
@@ -98,6 +98,7 @@ e.g.
 [Maryam Khakpour]:https://github.com/jemappelleMarie
 [Soroush Majd]:https://github.com/soroushmajd
 [Fatemeh Ghoochani]:https://github.com/fatemeh-gh
+[Azadeh Hashemi]:https://github.com/hazadeh
 # Terminology conventions
 
 ## Rules
