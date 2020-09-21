@@ -20,7 +20,7 @@ If you have questions, feel free to ask in the #general channel in Slack.
 | [Practicum 1] |              |            |              |[Maryam Khakpour]|
 | [Lecture 2]   |Jake Browning |            |              | [Koorosh Moslemi]          |
 | [Practicum 2] |              |            |              |           |
-| [Lecture 3]   |              |  Sep 19    | [zxul767]    |           |
+| [Lecture 3]   | [zxul767]    |  Sep 19    |              |           |
 | [Practicum 3] |              |            |              |           |
 | _Lecture 4_   | ------------ |            |              |           |
 | [Practicum 4] | [mvcaro]     |            |              |           |
