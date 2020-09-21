@@ -150,6 +150,8 @@ dropout |
 embedding | نهان سازی
 ensemble | 
 explicit | صریح
+face detection | تشخیص چهره
+face recognition | بازشناسی چهره
 frame | قاب
 fully connected layer | لایه تماما متصل
 gradient descent| گرادیان کاهشی
