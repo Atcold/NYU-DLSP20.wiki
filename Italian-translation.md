@@ -66,8 +66,8 @@
 |`11-1.md`  | [Francesca]         | August 15  | Sept. 4      |   [Stefano]|      |*In Review*|
 |`11-2.md`  | [Francesca]         | Sept. 4    | Sept. 16     |   [Stefano]|      |*In Review*|
 |`11-3.md`  | [Francesca]         | Sept. 4    | Sept. 13     |   [Stefano]|      |*In Review*|
-|`12.md`    | [Francesca]         |            |              |            |      |       |
-|`12-1.md`  | [Francesca]         |            |              |            |      |       |
+|`12.md`    |                     |            |              |[Francesca] |      |       |
+|`12-1.md`  |                     |            |              |[Francesca] |      |       |
 |`12-2.md`  | [Francesca]         |            |              |            |      |       |
 |`12-3.md`  | [Francesca]         |            |              |            |      |       |
 |`13.md`    | [Alessio]           |  Sept 3rd  |              |            |      |       |
