@@ -180,7 +180,7 @@ rotation | چرخش
 scaling | 
 self-supervised learning | یادگیری خود نظارتی
 scalar | عددی
-semantic segmentation |
+semantic segmentation | تقسیم‌بندی معنایی
 shearing |
 Siamese Network |
 speech recognition | تشخیص گفتار
