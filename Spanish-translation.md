@@ -32,8 +32,8 @@
 | `03-3.md`   | [LecJackS]            | April 02   | April 03     | [ccaballeroh]  | #585 |       |
 | `lecture03.sbv`   | [zxul767]       | Sep 19     |              |                |      |       |
 | `practicum03.sbv` |                 |            |              |                |      |       |
-| `04.md`     | [Manuel Piñar-Molina] | March 25   | Mar 26       |                |      |       |
-| `04-1.md`   | [Manuel Piñar-Molina] | March 25   | Mar 26       |                |      |       |
+| `04.md`     | [Manuel Piñar-Molina] | March 25   | Mar 26       | [ccaballeroh]  |      |       |
+| `04-1.md`   | [Manuel Piñar-Molina] | March 25   | Mar 26       | [ccaballeroh]  |      |       |
 | `practicum04.sbv` | [mvcaro]        | Sept 19    |              |                |      |       |
 | `05.md`     | [LecJackS]            | March 25   | Mar 25       |                |      |       |
 | `05-1.md`   | [LecJackS]            | March 25   | Mar 25       |                |      |       |
