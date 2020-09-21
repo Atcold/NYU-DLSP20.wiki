@@ -17,7 +17,7 @@ If you have questions, feel free to ask in the #general channel in Slack.
 | File name     | Editor       | Start Date | Publish Date | Reviewers |
 | :------------ | :----------- | :--------- | :----------- | :-------- |
 | [Lecture 1]   |    Joe L.    |   3/25     |              | [Mahtab Sarvmaili]          |
-| [Practicum 1] |[Maryam Khakpour]|            |              |           |
+| [Practicum 1] |              |            |              |[Maryam Khakpour]|
 | [Lecture 2]   |Jake Browning |            |              | [Koorosh Moslemi]          |
 | [Practicum 2] |              |            |              |           |
 | [Lecture 3]   |              |  Sep 19    |              | [zxul767] |
