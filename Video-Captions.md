@@ -20,13 +20,13 @@ If you have questions, feel free to ask in the #general channel in Slack.
 | [Practicum 1] |              |            |              |[Maryam Khakpour]|
 | [Lecture 2]   |Jake Browning |            |              | [Koorosh Moslemi]          |
 | [Practicum 2] |              |            |              |           |
-| [Lecture 3]   | [zxul767]    |  Sep 19    |              |           |
+| [Lecture 3]   |              |  Sep 19    |              | [zxul767] |
 | [Practicum 3] |              |            |              |           |
 | _Lecture 4_   | ------------ |            |              |           |
 | [Practicum 4] | [mvcaro]     |            |              |           |
 | [Lecture 5]   |[Amirreza Bagherzadeh]            |            |              | [Mahtab Sarvmaili]          |
 | [Practicum 5] |              |            |              |           |
-| [Lecture 6]   |      [Saba Amiri]        |      Sep 20      |     Sep 20         | [Azadeh Hashemi] |
+| [Lecture 6]   |      [Saba Amiri]        |      Sep 20      |     Sep 20         |           |
 | [Practicum 6] |              |            |              |           |
 | [Lecture 7]   |              |            |              | [Mahtab Sarvmaili]          |
 | [Practicum 7] |              |            |              |           |
@@ -56,7 +56,6 @@ Editor links: please use "[username]: link" format to keep the readability of th
 [Amirreza Bagherzadeh]: https://github.com/ar-zadeh
 [mvcaro]:https://github.com/mvcaro
 [Maryam Khakpour]: https://github.com/jemappelleMarie
-[Azadeh Hashemi]: https://github.com/hazadeh
 <!-- Video links -->
 [Lecture 1]: https://www.youtube.com/watch?v=0bMe_vCZo30
 [Practicum 1]: https://www.youtube.com/watch?v=5_qrxVq1kvc
