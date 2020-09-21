@@ -26,7 +26,7 @@ If you have questions, feel free to ask in the #general channel in Slack.
 | [Practicum 4] | [mvcaro]     |            |              |           |
 | [Lecture 5]   |[Amirreza Bagherzadeh]            |            |              | [Mahtab Sarvmaili]          |
 | [Practicum 5] |              |            |              |           |
-| [Lecture 6]   |              |      Sep 20      |     Sep 20         |   [Saba Amiri]        |
+| [Lecture 6]   |      [Saba Amiri]        |      Sep 20      |     Sep 20         |           |
 | [Practicum 6] |              |            |              |           |
 | [Lecture 7]   |              |            |              | [Mahtab Sarvmaili]          |
 | [Practicum 7] |              |            |              |           |
