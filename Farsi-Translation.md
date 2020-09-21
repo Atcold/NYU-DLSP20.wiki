@@ -24,8 +24,8 @@
 | `02-1.md`   | [Nahal Mirzaie](https://github.com/mirzanahal)                      | 19 September           |              |                |      |       |
 | `02-2.md`   |[Zahra Hosseini](https://github.com/zahrahosseini99)                       |            |              |                |      |       |
 | `02-3.md`   |  [Zahra Hosseini](https://github.com/zahrahosseini99)                      |            |              |                |      |       |
-| `lecture02.sbv`   | [Atousa Mehregan] | 21 Sept. 2020 |              |                |      |       |
-| `practicum02.sbv` | [Atousa Mehregan] | 21 Sept. 2020 |              |                |      |       |
+| `lecture02.sbv`   |  |  |              |                |      |       |
+| `practicum02.sbv` |  |  |              |                |      |       |
 | `03.md`     |   [Puria Azadi]       |       25 Sept. 2020     |              |                |      |       |
 | `03-1.md`   |    [Hamed RahmaniKhezri]      |  26 Sept. 2020          |              |                |      |       |
 | `03-2.md`   |   [Puria Azadi]       |     25 Sept. 2020        |              |                |      |       |
@@ -71,8 +71,8 @@
 | `12-3.md`   | [Tayeb Pourebrahim](https://github.com/thisistayeb) | 21 September          |              |                |      |       |
 | `13.md`     | [Zhabiz Gharibshah](https://github.com/Zhabizgit)                      |  21 Sep 2020          |              |                |      |       |
 | `13-1.md`   | [Zhabiz Gharibshah](https://github.com/Zhabizgit)                      | 21 Sep 2020           |              |                |      |       |
-| `13-2.md`   |  |        |              |                |      |       |
-| `13-3.md`   |  |       |              |                |      |       |
+| `13-2.md`   | [Atousa Mehregan] | 22 Sept. 2020   |              |                |      |       |
+| `13-3.md`   | [Atousa Mehregan] | 22 Sept. 2020   |              |                |      |       |
 | `14.md`     | [Nikan Doosti Lakhani] | 23 Sept. 2020 |              |                |      |       |
 | `14-1.md`   | [Nikan Doosti Lakhani] | 23 Sept. 2020 |              |                |      |       |
 | `14-2.md`   | [Nikan Doosti Lakhani] | 23 Sept. 2020 |              |                |      |       |
