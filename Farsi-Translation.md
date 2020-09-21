@@ -35,10 +35,10 @@
 | `04.md`     | [Erfan Miahi]         |  22 Sept. 2020 |              |                |      |       |
 | `04-1.md`   | [Erfan Miahi]         |  22 Sept. 2020 |              |                |      |       |
 | `practicum04.sbv` | [Soroush Majd] |            |              |                |      |       |
-| `05.md`     | [Reza Tavasoli] | 21 Sept. 2020 |              |                |      |       |
-| `05-1.md`   | [Reza Tavasoli] | 21 Sept. 2020 |              |                |      |       |
-| `05-2.md`   | [Reza Tavasoli] | 21 Sept. 2020 |              |                |      |       |
-| `05-3.md`   | [Reza Tavasoli] | 21 Sept. 2020 |              |                |      |       |
+| `05.md`     | [Reza Tavasoli] | 25 Sept. 2020 |              |                |      |       |
+| `05-1.md`   | [Reza Tavasoli] | 25 Sept. 2020 |              |                |      |       |
+| `05-2.md`   | [Reza Tavasoli] | 25 Sept. 2020 |              |                |      |       |
+| `05-3.md`   | [Reza Tavasoli] | 25 Sept. 2020 |              |                |      |       |
 | `lecture05.sbv`   |  |       |              |                |      |       |
 | `practicum05.sbv` |  |       |              |                |      |       |
 | `06.md`     | [Alireza Moradi] | 21 Sept. 2020 |              |  [Koorosh Moslemi]              |      |       |
