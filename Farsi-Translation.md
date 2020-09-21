@@ -41,8 +41,8 @@
 | `05-3.md`   | [Reza Tavasoli] | 25 Sept. 2020 |              |                |      |       |
 | `lecture05.sbv`   |  |       |              |                |      |       |
 | `practicum05.sbv` |  |       |              |                |      |       |
-| `06.md`     | [Alireza Moradi] | 21 Sept. 2020 |              |  [Koorosh Moslemi]              |      |       |
-| `06-1.md`   | [Alireza Moradi] | 21 Sept. 2020 |              |  [Koorosh Moslemi]              |      |       |
+| `06.md`     | [Alireza Moradi] | 21 Sept. 2020 |              |  [Koorosh Moslemi]              | #604 |       |
+| `06-1.md`   | [Alireza Moradi] | 21 Sept. 2020 |              |  [Koorosh Moslemi]              | #604 |       |
 | `06-2.md`   | [Alireza Moradi] | 23 Sept. 2020 |              |  [Koorosh Moslemi]              |      |       |
 | `06-3.md`   | [Alireza Moradi] | 23 Sept. 2020 |              |  [Koorosh Moslemi]              |      |       |
 | `07.md`     |  [Anis Zahedifard](https://github.com/Rezvious)    |   21 Sept. 2020        |              |                |      |       |
