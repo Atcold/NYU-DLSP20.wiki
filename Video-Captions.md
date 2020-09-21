@@ -17,7 +17,7 @@ If you have questions, feel free to ask in the #general channel in Slack.
 | File name     | Editor       | Start Date | Publish Date | Reviewers |
 | :------------ | :----------- | :--------- | :----------- | :-------- |
 | [Lecture 1]   |    Joe L.    |   3/25     |              | [Mahtab Sarvmaili]          |
-| [Practicum 1] |              |            |              |           |
+| [Practicum 1] |[Maryam Khakpour]|            |              |           |
 | [Lecture 2]   |Jake Browning |            |              | [Koorosh Moslemi]          |
 | [Practicum 2] |              |            |              |           |
 | [Lecture 3]   |              |  Sep 19    |              | [zxul767] |
@@ -55,6 +55,7 @@ Editor links: please use "[username]: link" format to keep the readability of th
 [Koorosh Moslemi]: https://github.com/KooroshMoslemi
 [Amirreza Bagherzadeh]: https://github.com/ar-zadeh
 [mvcaro]:https://github.com/mvcaro
+[Maryam Khakpour]: https://github.com/jemappelleMarie
 <!-- Video links -->
 [Lecture 1]: https://www.youtube.com/watch?v=0bMe_vCZo30
 [Practicum 1]: https://www.youtube.com/watch?v=5_qrxVq1kvc
