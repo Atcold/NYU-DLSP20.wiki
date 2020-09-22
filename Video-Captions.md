@@ -39,10 +39,10 @@ If you have questions, feel free to ask in the #general channel in Slack.
 | [Lecture 11]   |              |            |              |           |
 | [Practicum 11] |              |            |              |           |
 | [Lecture 12]   |[Alireza Bayat Makou]|  sep 23 |    sep 25          | [Mahtab Sarvmaili]|
-| [Practicum 12] |[Alireza Bayat Makou]|  sep 24 |    sep 26         |           |
-| [Lecture 13]   |              |            |              | [Mahtab Sarvmaili]|
+| [Practicum 12] |[Alireza Bayat Makou]|  sep 24 |    sep 26         |           |[Kiana Alikhademi]
+| [Lecture 13]   | [Kiana Alikhademi]            |   sept 29         |  Oct 2            | [Mahtab Sarvmaili]|
 | [Practicum 13] |              |            |              |           |
-| [Lecture 14]   |              |            |              |           |
+| [Lecture 14]   | [Kiana Alikhademi]             |   Oct 2         |        Oct 4      |           |
 
 <!--
 Editor links: please use "[username]: link" format to keep the readability of the table above.
@@ -58,6 +58,7 @@ Editor links: please use "[username]: link" format to keep the readability of th
 [Maryam Khakpour]: https://github.com/jemappelleMarie
 [Azadeh Hashemi]:https://github.com/hazadeh
 [Alireza Bayat Makou]:https://github.com/alirezabayatmk
+[Kiana Alikhademi]:https://github.com/kalikhademi
 <!-- Video links -->
 [Lecture 1]: https://www.youtube.com/watch?v=0bMe_vCZo30
 [Practicum 1]: https://www.youtube.com/watch?v=5_qrxVq1kvc
