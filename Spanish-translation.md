@@ -111,6 +111,7 @@ Translator links: use "[username]: link" format to keep the readability of the t
 
 [#595]: https://github.com/Atcold/pytorch-Deep-Learning/pull/595
 [#597]: https://github.com/Atcold/pytorch-Deep-Learning/pull/597
+[#596]: https://github.com/Atcold/pytorch-Deep-Learning/pull/596
 
 # Terminology conventions
 
