@@ -189,6 +189,7 @@ Vectors | متجهات
 Underfitting | التقصير في التلاؤم
 Unsupervised learning | التعلم بدون إشراف
 Objective function | دالة الهدف
+objects | عناصر
 Outputs | مخرجات
 
 Term| Explanation | First defined
