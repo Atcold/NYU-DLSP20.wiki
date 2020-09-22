@@ -144,6 +144,7 @@ Feature | خاصية
 Features | خواص
 Features representations | تمثيلات الخصائص
 Feed forward | تغذية أمامية
+Fukushima (a person name) | فوكوشيما
 Generalization | التعميم
 Gradients | الانحدارات
 Gradient descent algorithm | خوارزمية الإنحدار التدريجي
