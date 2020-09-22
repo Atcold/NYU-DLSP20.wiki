@@ -163,8 +163,10 @@ Normalization | مساواة
 Normalized probability density | كثافة احتمالية مسوّاه
 Nonlinear | غير خطية
 Optimization | التحسين الأقصى
-Overfitting | الإفراط في التلاؤم
-Overfitting | فرط التخصيص
+Overfitting | فرط التخصيص / الإفراط في التلاؤم
+Objective function | دالة الهدف
+Objects | عناصر
+Outputs | مخرجات
 Parameter/s | معامل / معاملات
 Perceptron | Perceptron
 Pixel | بيكسل
@@ -188,9 +190,6 @@ Visual cortex |   القشرة البصرية / اللحاء البصري
 Vectors | متجهات
 Underfitting | التقصير في التلاؤم
 Unsupervised learning | التعلم بدون إشراف
-Objective function | دالة الهدف
-objects | عناصر
-Outputs | مخرجات
 
 Term| Explanation | First defined
 --- | --- | ---
