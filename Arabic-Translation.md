@@ -155,6 +155,7 @@ Learning rate | معدل التعلم
 Linear Interpolation | الإستيفاء الخطي
 Linear transformations | التحويلات الخطية
 Loss | مقدار الخسارة
+Mask | غطاء
 Mini-batching | التحزيم الصغير 
 Model | نموذج
 Neural network | الشبكات العصبية
