@@ -166,6 +166,7 @@ Optimization | التحسين الأقصى
 Overfitting | فرط التخصيص / الإفراط في التلاؤم
 Objective function | دالة الهدف
 Objects | عناصر
+Object detection | الكشف عن العناصر
 Outputs | مخرجات
 Parameter/s | معامل / معاملات
 Perceptron | Perceptron
