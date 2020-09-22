@@ -39,7 +39,7 @@ If you have questions, feel free to ask in the #general channel in Slack.
 | [Lecture 11]   |              |            |              |           |
 | [Practicum 11] |              |            |              |           |
 | [Lecture 12]   |[Alireza Bayat Makou]|  sep 23 |    sep 25          | [Mahtab Sarvmaili]|
-| [Practicum 12] |[Alireza Bayat Makou]|  sep 24 |    sep 26         |           |[Kiana Alikhademi]
+| [Practicum 12] |[Alireza Bayat Makou]|  sep 24 |    sep 26         |       [Kiana Alikhademi]    |
 | [Lecture 13]   | [Kiana Alikhademi]            |   sept 29         |  Oct 2            | [Mahtab Sarvmaili]|
 | [Practicum 13] |              |            |              |           |
 | [Lecture 14]   | [Kiana Alikhademi]             |   Oct 2         |        Oct 4      |           |
