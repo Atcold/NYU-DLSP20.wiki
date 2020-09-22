@@ -25,7 +25,7 @@
 | `02-2.md`   |[Zahra Hosseini](https://github.com/zahrahosseini99)                       |            |              |                |      |       |
 | `02-3.md`   |  [Zahra Hosseini](https://github.com/zahrahosseini99)                      |            |              |                |      |       |
 | `lecture02.sbv`   |  |  |              |                |      |       |
-| `practicum02.sbv` |  |  |              |                |      |       |
+| `practicum02.sbv` | [Mehrdad Mohammadian] |  |              |                |      |       |
 | `03.md`     |   [Puria Azadi]       |       25 Sept. 2020     |              |                |      |       |
 | `03-1.md`   |    [Hamed RahmaniKhezri]      |  26 Sept. 2020          |              | [Azadeh Hashemi] |      |       |
 | `03-2.md`   |   [Puria Azadi]       |     25 Sept. 2020        |              |                |      |       |
@@ -104,6 +104,7 @@ e.g.
 [Erfan Fathi]:https://github.com/erfanfathi
 [Tayeb Pourebrahim]:https://github.com/thisistayeb
 [Alireza Bayat Makou]:https://github.com/alirezabayatmk
+[Mehrdad Mohammadian]:https://github.com/mehrdad-dev
 # Terminology conventions
 
 ## Rules
