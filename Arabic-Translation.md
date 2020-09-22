@@ -172,6 +172,7 @@ Parameter/s | معامل / معاملات
 Perceptron | Perceptron
 Pixel | بيكسل
 Pooling | تجميع
+Polynomial | متعددة الحدود
 Regularization methods | أساليب التنظيم
 Self supervised learning | التعلم بالإشراف الذاتي
 Semantic segmentation | التقسيم الدلالي
