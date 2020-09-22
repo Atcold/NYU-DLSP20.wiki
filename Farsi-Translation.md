@@ -32,8 +32,8 @@
 | `03-3.md`   |   [Ali Abedi](https://github.com/madensit/)    | 20 Sep 2020           |              |                | #606     |       |
 | `lecture03.sbv`   | [Soroush Majd] |            |              |                |      |       |
 | `practicum03.sbv` |     [Hamed RahmaniKhezri]            |    26 Sept. 2020        |              |                |      |       |
-| `04.md`     | [Erfan Miahi]         |  22 Sept. 2020 |              |                |      |       |
-| `04-1.md`   | [Erfan Miahi]         |  22 Sept. 2020 |              |                |      |       |
+| `04.md`     | [Erfan Miahi]         |  22 Sept. 2020 |              | [Mehrdad Mohammadian] |      |       |
+| `04-1.md`   | [Erfan Miahi]         |  22 Sept. 2020 |              | [Mehrdad Mohammadian] |      |       |
 | `practicum04.sbv` | [Soroush Majd] |            |              |                |      |       |
 | `05.md`     | [Reza Tavasoli] | 25 Sept. 2020 |              |                |      |       |
 | `05-1.md`   | [Reza Tavasoli] | 25 Sept. 2020 |              |                |      |       |
