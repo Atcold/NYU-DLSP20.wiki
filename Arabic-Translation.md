@@ -156,6 +156,7 @@ Linear Interpolation | الإستيفاء الخطي
 Linear transformations | التحويلات الخطية
 Loss | مقدار الخسارة
 Mini-batching | التحزيم الصغير 
+Model | نموذج
 Neural network | الشبكات العصبية
 Normalization | مساواة
 Normalized probability density | كثافة احتمالية مسوّاه
@@ -174,6 +175,7 @@ Shift | إزاحة
 Shift equivariance | إزاحة متساوية التغير
 Sparsity | التناثر
 Stride | خطوة انتقالية
+Structure | هيكل
 Stochastic gradient ascent | صعود تدريجي عشوائي
 Stochastic gradient descent | انحدار تدريجي عشوائي
 Supervised learning | التعلم بالإشراف
