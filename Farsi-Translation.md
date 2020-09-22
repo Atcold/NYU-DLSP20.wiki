@@ -99,6 +99,7 @@ e.g.
 [Soroush Majd]:https://github.com/soroushmajd
 [Fatemeh Ghoochani]:https://github.com/fatemeh-gh
 [Azadeh Hashemi]:https://github.com/hazadeh
+[Kiana Alikhademi]:https://github.com/kalikhademi
 # Terminology conventions
 
 ## Rules
