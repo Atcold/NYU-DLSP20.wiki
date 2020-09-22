@@ -38,8 +38,8 @@ If you have questions, feel free to ask in the #general channel in Slack.
 | [Practicum 10] |              |            |              |           |
 | [Lecture 11]   |              |            |              |           |
 | [Practicum 11] |              |            |              |           |
-| [Lecture 12]   |[Alireza Bayat Makou]|  sep 25 |              | [Mahtab Sarvmaili]|
-| [Practicum 12] |[Alireza Bayat Makou]|  sep 25 |              |           |
+| [Lecture 12]   |[Alireza Bayat Makou]|  sep 23 |    sep 25          | [Mahtab Sarvmaili]|
+| [Practicum 12] |[Alireza Bayat Makou]|  sep 24 |    sep 26         |           |
 | [Lecture 13]   |              |            |              | [Mahtab Sarvmaili]|
 | [Practicum 13] |              |            |              |           |
 | [Lecture 14]   |              |            |              |           |
