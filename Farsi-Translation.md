@@ -25,15 +25,15 @@
 | `02-2.md`   |[Zahra Hosseini](https://github.com/zahrahosseini99)                       |            |              |                |      |       |
 | `02-3.md`   |  [Zahra Hosseini](https://github.com/zahrahosseini99)                      |            |              |                |      |       |
 | `lecture02.sbv`   |  |  |              |                |      |       |
-| `practicum02.sbv` | [Mehrdad Mohammadian] |  |              |                |      |       |
+| `practicum02.sbv` | [Mehrdad Mohammadian]      |  |              |                |      |       |
 | `03.md`     |   [Puria Azadi]       |       25 Sept. 2020     |              |                |      |       |
 | `03-1.md`   |    [Hamed RahmaniKhezri]      |  26 Sept. 2020          |              | [Azadeh Hashemi] |      |       |
 | `03-2.md`   |   [Puria Azadi]       |     25 Sept. 2020        |              |                |      |       |
 | `03-3.md`   |   [Ali Abedi](https://github.com/madensit/)    | 20 Sep 2020           |              |                | #606     |       |
 | `lecture03.sbv`   | [Soroush Majd] |            |              |                |      |       |
 | `practicum03.sbv` |     [Hamed RahmaniKhezri]            |    26 Sept. 2020        |              |                |      |       |
-| `04.md`     | [Erfan Miahi]         |  22 Sept. 2020 |              | [Mehrdad Mohammadian] |      |       |
-| `04-1.md`   | [Erfan Miahi]         |  22 Sept. 2020 |              | [Mehrdad Mohammadian] |      |       |
+| `04.md`     | [Erfan Miahi]         |  22 Sept. 2020 |              | [Mehrdad Mohammadian]      |      |       |
+| `04-1.md`   | [Erfan Miahi]         |  22 Sept. 2020 |              | [Mehrdad Mohammadian]      |      |       |
 | `practicum04.sbv` | [Soroush Majd] |            |              |                |      |       |
 | `05.md`     | [Reza Tavasoli] | 25 Sept. 2020 |              |                |      |       |
 | `05-1.md`   | [Reza Tavasoli] | 25 Sept. 2020 |              |                |      |       |
