@@ -165,6 +165,7 @@ Overfitting | الإفراط في التلاؤم
 Overfitting | فرط التخصيص
 Parameter/s | معامل / معاملات
 Perceptron | Perceptron
+Pixel | بيكسل
 Pooling | تجميع
 Regularization methods | أساليب التنظيم
 Self supervised learning | التعلم بالإشراف الذاتي
