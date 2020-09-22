@@ -65,10 +65,10 @@
 | `11-1.md`   |  [Fatemeh Ghoochani] | 23 September |              |                |      |       |
 | `11-2.md`   |  [Fatemeh Ghoochani] | 23 September |              |                |      |       |
 | `11-3.md`   |  [Fatemeh Ghoochani] | 23 September |              |                |      |       |
-| `12.md`     | [Ali Abedi](https://github.com/madensit/) [Erfan Fathi](https://github.com/erfanfathi)  | 21 Sep 2020            |              |                |      |       |
-| `12-1.md`   | [Tayeb Pourebrahim](https://github.com/thisistayeb)   | 21 September       |              |                |      |       |
-| `12-2.md`   | [Tayeb Pourebrahim](https://github.com/thisistayeb) | 21 September          |              |                |      |       |
-| `12-3.md`   | [Tayeb Pourebrahim](https://github.com/thisistayeb) | 21 September          |              |                |      |       |
+| `12.md`     | [Ali Abedi][Erfan Fathi]| 21 Sep 2020            |              |  [Alireza Bayat Makou]              |      |       |
+| `12-1.md`   | [Tayeb Pourebrahim]   | 21 September       |              |   [Alireza Bayat Makou]             |      |       |
+| `12-2.md`   | [Tayeb Pourebrahim] | 21 September          |              |  [Alireza Bayat Makou]              |      |       |
+| `12-3.md`   | [Tayeb Pourebrahim] | 21 September          |              |  [Alireza Bayat Makou]              |      |       |
 | `13.md`     | [Zhabiz Gharibshah](https://github.com/Zhabizgit)                      |  21 Sep 2020          |              |                |      |       |
 | `13-1.md`   | [Zhabiz Gharibshah](https://github.com/Zhabizgit)                      | 21 Sep 2020           |              |                |      |       |
 | `13-2.md`   | [Atousa Mehregan] | 22 Sept. 2020   |              |                |      |       |
@@ -100,6 +100,10 @@ e.g.
 [Fatemeh Ghoochani]:https://github.com/fatemeh-gh
 [Azadeh Hashemi]:https://github.com/hazadeh
 [Kiana Alikhademi]:https://github.com/kalikhademi
+[Ali Abedi]:https://github.com/madensit/
+[Erfan Fathi]:https://github.com/erfanfathi
+[Tayeb Pourebrahim]:https://github.com/thisistayeb
+[Alireza Bayat Makou]:https://github.com/alirezabayatmk
 # Terminology conventions
 
 ## Rules
