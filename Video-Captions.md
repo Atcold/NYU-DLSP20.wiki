@@ -21,7 +21,7 @@ If you have questions, feel free to ask in the #general channel in Slack.
 | [Lecture 2]   |Jake Browning |            |              | [Koorosh Moslemi]          |
 | [Practicum 2] |              |            |              |           |
 | [Lecture 3]   |              |  Sep 19    |              | [zxul767] |
-| [Practicum 3] |              |            |              |           |
+| [Practicum 3] |              |            |              | [Mehrdad Mohammadian]      |
 | _Lecture 4_   | ------------ |            |              |           |
 | [Practicum 4] | [mvcaro]     | Sept 20    |              |           |
 | [Lecture 5]   |[Amirreza Bagherzadeh]            |            |              | [Mahtab Sarvmaili]          |
@@ -59,6 +59,7 @@ Editor links: please use "[username]: link" format to keep the readability of th
 [Azadeh Hashemi]:https://github.com/hazadeh
 [Alireza Bayat Makou]:https://github.com/alirezabayatmk
 [Kiana Alikhademi]:https://github.com/kalikhademi
+[Mehrdad Mohammadian]:https://github.com/mehrdad-dev
 <!-- Video links -->
 [Lecture 1]: https://www.youtube.com/watch?v=0bMe_vCZo30
 [Practicum 1]: https://www.youtube.com/watch?v=5_qrxVq1kvc
