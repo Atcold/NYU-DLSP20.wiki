@@ -38,9 +38,9 @@ If you have questions, feel free to ask in the #general channel in Slack.
 | [Practicum 10] |              |            |              |           |
 | [Lecture 11]   |              |            |              |           |
 | [Practicum 11] |              |            |              |           |
-| [Lecture 12]   |              |            |              | [Mahtab Sarvmaili]          |
-| [Practicum 12] |              |            |              |           |
-| [Lecture 13]   |              |            |              | [Mahtab Sarvmaili]          |
+| [Lecture 12]   |[Alireza Bayat Makou]|  sep 25 |              | [Mahtab Sarvmaili]|
+| [Practicum 12] |[Alireza Bayat Makou]|  sep 25 |              |           |
+| [Lecture 13]   |              |            |              | [Mahtab Sarvmaili]|
 | [Practicum 13] |              |            |              |           |
 | [Lecture 14]   |              |            |              |           |
 
@@ -57,6 +57,7 @@ Editor links: please use "[username]: link" format to keep the readability of th
 [mvcaro]:https://github.com/mvcaro
 [Maryam Khakpour]: https://github.com/jemappelleMarie
 [Azadeh Hashemi]:https://github.com/hazadeh
+[Alireza Bayat Makou]:https://github.com/alirezabayatmk
 <!-- Video links -->
 [Lecture 1]: https://www.youtube.com/watch?v=0bMe_vCZo30
 [Practicum 1]: https://www.youtube.com/watch?v=5_qrxVq1kvc
