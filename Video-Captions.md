@@ -23,7 +23,7 @@ If you have questions, feel free to ask in the #general channel in Slack.
 | [Lecture 3]   |              |  Sep 19    |              | [zxul767] |
 | [Practicum 3] |              |            |              |           |
 | _Lecture 4_   | ------------ |            |              |           |
-| [Practicum 4] | [mvcaro]     |            |              |           |
+| [Practicum 4] | [mvcaro]     | Sept 20    |              |           |
 | [Lecture 5]   |[Amirreza Bagherzadeh]            |            |              | [Mahtab Sarvmaili]          |
 | [Practicum 5] |              |            |              |           |
 | [Lecture 6]   |      [Saba Amiri]        |      Sep 20      |     Sep 20         | [Azadeh Hashemi] |
