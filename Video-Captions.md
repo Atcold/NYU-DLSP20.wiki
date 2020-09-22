@@ -32,7 +32,7 @@ If you have questions, feel free to ask in the #general channel in Slack.
 | [Practicum 7] |              |            |              |           |
 | [Lecture 8]   |              |            |              | [Mahtab Sarvmaili]          |
 | [Practicum 8] |              |            |              |           |
-| [Lecture 9]   |              |            |              |           |
+| [Lecture 9]   |      [Saba Amiri]        |      Sep 22      |              |           |
 | [Practicum 9] |              |            |              |           |
 | [Lecture 10]   |              |            |              |           |
 | [Practicum 10] |              |            |              |           |
