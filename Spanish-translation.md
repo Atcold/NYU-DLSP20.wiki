@@ -71,7 +71,7 @@
 | `12-3.md`   | [zxul767]             | Sep 14     | Sep 19       | [xcastilla]    | 555  | accepted|
 | `13.md`     | [JonathanVSV]         | Sep 13     | Sep 13       |                |      |       |
 | `13-1.md`   | [JonathanVSV]         | Sep 13     | Sep 13       |                |      |       |
-| `13-2.md`   | [eugeniaft]           | Sep 15     |              |                |      |       |
+| `13-2.md`   | [eugeniaft]           | Sep 15     | Sep 20       |                |[#596]|       |
 | `13-3.md`   | [xcastilla]           | Sep 16     | Sep 20       |                |[#595] |       |
 | `14.md`     |  [lcipolina]          | Sep 11     |   Sep 15     |                |      |       |
 | `14-1.md`   |  [lcipolina]          | Sep 11     |   Sep 15     | [zxul767]      |      |       |
