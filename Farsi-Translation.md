@@ -135,7 +135,7 @@ activation | فعال سازی
 activation function | تابع فعالساز
 affine transformation | انتقال آفین
 (artificial) neural network | شبکه عصبی مصنوعی
-autoencoder | کد کننده خودکار
+autoencoder | اتوانکودر
 autonomous vehicles | ماشین های خودران
 backpropagation | پس انتشار
 batch normalization | 
