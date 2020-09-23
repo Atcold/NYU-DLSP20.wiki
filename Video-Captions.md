@@ -27,7 +27,7 @@ If you have questions, feel free to ask in the #general channel in Slack.
 | [Lecture 5]   |[Amirreza Bagherzadeh]            |            |              | [Mahtab Sarvmaili]          |
 | [Practicum 5] |              |            |              |           |
 | [Lecture 6]   |      [Saba Amiri]        |      Sep 20      |     Sep 20         | [Azadeh Hashemi] |
-| [Practicum 6] |              |            |              |           |
+| [Practicum 6] |   [Reza M.Yazdi]           |            |              |           |
 | [Lecture 7]   |              |            |              | [Mahtab Sarvmaili]          |
 | [Practicum 7] |              |            |              |           |
 | [Lecture 8]   |              |            |              | [Mahtab Sarvmaili]          |
@@ -59,6 +59,7 @@ Editor links: please use "[username]: link" format to keep the readability of th
 [Azadeh Hashemi]:https://github.com/hazadeh
 [Alireza Bayat Makou]:https://github.com/alirezabayatmk
 [Kiana Alikhademi]:https://github.com/kalikhademi
+[Reza M.Yazdi]:https://github.com/RMYazdi
 [Mehrdad Mohammadian]:https://github.com/mehrdad-dev
 <!-- Video links -->
 [Lecture 1]: https://www.youtube.com/watch?v=0bMe_vCZo30
