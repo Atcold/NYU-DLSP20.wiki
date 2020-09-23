@@ -37,7 +37,7 @@
 |`05.md` |    [Ala Alsanabani]     | Aug 22  |              |            | #471 |       |
 |`05-2.md` |    [Mohammed Almakki]     | Aug 24  |              |            |  |       |
 |`05-3.md` |    [Mohammed Almakki]     | Aug 24  |              |            |  |       |
-|`05-1.md` |[Wejdan AlOtaibi]     | Aug 21  |              |   [AliEl-01]    |  #588    |       |
+|`05-1.md` |[Wejdan AlOtaibi]     | Aug 21  |              |   [AliEl-01]    |  #588 |       |
 |`lecture05.sbv`  |||||||
 |`practicum05.sbv`|||||||
 |`06.md` |[Abdo]| Aug 21  |              |            |      |       |
@@ -48,7 +48,7 @@
 |`06-3.md`|  [AliEl-01]      | Sep 13 | Sep 17 |            |      |       |
 |`lecture06.sbv`  |||||||
 |`practicum06.sbv`|||||||
-|`07.md` |[AliEl-01] | Sep 19  |              |            |  #587 |       |
+|`07.md` |[AliEl-01] | Sep 19  |  Sep 23   |            |  #587 |       |
 |`07-1.md`|[Raghad Alnouri]| Sep 18|||||
 |`07-2.md`|[Mahmoud Elnaggar]|Sep 18|||||
 |`07-3.md`|[Mahmoud Elnaggar]|Sep 18|||||
@@ -64,19 +64,19 @@
 |`10-1.md`|[roaaAbuluka]      |Sep 18|||||
 |`10-2.md`|[roaaAbuluka]      |Sep 18|||||
 |`10-3.md`|[roaaAbuluka]      |Sep 18|||||
-|`11.md`  |[AliEl-01]|Sep 18|||#587||
+|`11.md`  |[AliEl-01]|Sep 18|Sep 23||#587||
 |`11-1.md`|[NabilMak]|Sep 19|||||
 |`11-2.md`|[NabilMak]|Sep 19|||||
 |`11-3.md`|[NabilMak]|Sep 19|||||
-|`12.md`  |[AliEl-01]|Sep 18|||#587||
+|`12.md`  |[AliEl-01]|Sep 18|Sep 23||#587||
 |`12-1.md`|[NabilMak]|Sep 20|||||
 |`12-2.md`|[NabilMak]|Sep 20|||||
 |`12-3.md`|[NabilMak]|Sep 20|||||
-|`13.md`  |[AliEl-01]|Sep 18|||#587||
+|`13.md`  |[AliEl-01]|Sep 18|Sep 23||#587||
 |`13-1.md`|[Abderrahmane]|Sep 19| Sep 20|[AliEl-01]|#600||
 |`13-2.md`|[Anass Elhoud]||||||
 |`13-3.md`|||||||
-|`14.md`  |[AliEl-01]|Sep 18|||#587||
+|`14.md`  |[AliEl-01]|Sep 18|Sep 23||#587||
 |`14-1.md`|[Mahmoud Elnaggar]||||||
 |`14-2.md`|[Anass Elhoud]|Sep 19||[AliEl-01]|#591||
 |`14-3.md`|[Mahmoud Elnaggar]||||||
