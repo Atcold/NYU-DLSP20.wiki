@@ -14,9 +14,9 @@
 |:----------|:-----------          |:-----------|:-----------  |:-------    |:---- |:----- |
 |`README.md`|  [Anass Elhoud]      | Aug 20  | Aug 28             |  [Haya Alsharif]     |   #499     |       |
 |`index.md` |    [Anass Elhoud]                | Aug  20   |  Aug 28     |          |   #499     |       |
-|`01.md` | [Anass Elhoud]          | Aug 20  |          Aug  30       |      [Haya Alsharif]      | #499     |       |
+|`01.md` | [Anass Elhoud]          | Aug 20  |          Aug  30       |      [Haya Alsharif]      | #499     |  Reviewed (#590)  |
 |`01-1.md` | [Haya Alsharif]       | Sep 18 | Sep 19 |        [AliEl-01]    |   #589   |       |
-|`01-2.md` | [Ahmed Shahin]     | Aug 20  |  Aug 20   |   [Haya Alsharif]   | #463 |       |
+|`01-2.md` | [Ahmed Shahin]     | Aug 20  |  Aug 20   |   [Haya Alsharif]   | #463 |  Reviewed (#590)  |
 |`01-3.md` | [Reem AlYami]         | Aug 20  |              |      |      |       |
 |`lecture01.sbv`  | [Haya Alsharif] | |||||
 |`practicum01.sbv`| [Haya Alsharif] ||||||
