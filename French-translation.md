@@ -31,53 +31,53 @@ A translation is considered finished once the "Revision Status" indicates "OK".
 | :---------- | :-------------------- | :--------- | :----------- | :------------- |
 | `README.md` | [lbourdois] | WIP          |             |               |
 | `index.md`  | [lbourdois] | WIP          |             |               |
-| `01.md`     | [lbourdois] | WIP          |             |               |
-| `01-1.md`   | [lbourdois] | WIP          |             |               |
-| `01-2.md`   | [lbourdois] | WIP          |             |               |
-| `01-2.md`   | [lbourdois] | WIP          |             |               |
-| `01-3.md`   | [lbourdois] | WIP          |             |               |
-| `02.md`     | [lbourdois] | WIP          |             |               |
-| `02-1.md`   | [lbourdois] | WIP          |             |               |
-| `02-2.md`   | [lbourdois] | WIP          |             |               |
-| `02-3.md`   | [lbourdois] | WIP          |             |               |
-| `03.md`     | [lbourdois] | WIP          |             |               |
-| `03-1.md`   | [lbourdois] | WIP          |             |               |
-| `03-2.md`   | [lbourdois] | WIP          |             |               |
-| `03-3.md`   | [lbourdois] | WIP          |             |               |
-| `04.md`     | [lbourdois] | WIP          |             |               |
-| `04-1.md`   | [lbourdois] | WIP          |             |               |
-| `05.md`     | [lbourdois] | WIP          |             |               |
-| `05-1.md`   | [lbourdois] | WIP          |             |               |
-| `05-2.md`   | [lbourdois] | WIP          |             |               |
-| `05-3.md`   | [lbourdois] | WIP          |             |               |
-| `06.md`     | [lbourdois] | WIP          |             |               |
-| `06-1.md`   | [lbourdois] | WIP          |             |               |
-| `06-2.md`   | [lbourdois] | WIP          |             |               |
-| `06-3.md`   | [lbourdois] | WIP          |             |               |
-| `07.md`     | [lbourdois] | WIP          |             |               |
-| `07-1.md`   | [lbourdois] | WIP          |             |               |
-| `07-2.md`   | [lbourdois] | WIP          |             |               |
-| `07-3.md`   | [lbourdois] | WIP          |             |               |
-| `08.md`     | [lbourdois] | WIP          |             |               |
-| `08-1.md`   | [lbourdois] | WIP          |             |               |
-| `08-2.md`   | [lbourdois] | WIP          |             |               |
-| `08-3.md`   | [lbourdois] | WIP          |             |               |
-| `09.md`     | [lbourdois] | WIP          |             |               |
-| `09-1.md`   | [lbourdois] | WIP          |             |               |
-| `09-2.md`   | [lbourdois] | WIP          |             |               |
-| `09-3.md`   | [lbourdois] | WIP          |             |               |
-| `10.md`     | [lbourdois] | WIP          |             |               |
-| `10-1.md`   | [lbourdois] | WIP          |             |               |
-| `10-2.md`   | [lbourdois] | WIP          |             |               |
-| `10-3.md`   | [lbourdois] | WIP          |             |               |
-| `11.md`     | [lbourdois] | WIP          |             |               |
-| `11-1.md`   | [lbourdois] | WIP          |             |               |
-| `11-2.md`   | [lbourdois] | WIP          |             |               |
-| `11-3.md`   | [lbourdois] | WIP          |             |               |
-| `12.md`     | [lbourdois] | WIP          |             |               |
-| `12-1.md`   | [lbourdois] | WIP          |             |               |
-| `12-2.md`   | [lbourdois] | WIP          |             |               |
-| `12-3.md`   | [lbourdois] | WIP          |             |               |
+| `01.md`     | [lbourdois] | OK           |             |               |
+| `01-1.md`   | [lbourdois] | OK           |             |               |
+| `01-2.md`   | [lbourdois] | OK           |             |               |
+| `01-2.md`   | [lbourdois] | OK           |             |               |
+| `01-3.md`   | [lbourdois] | OK           |             |               |
+| `02.md`     | [lbourdois] | OK           |             |               |
+| `02-1.md`   | [lbourdois] | OK           |             |               |
+| `02-2.md`   | [lbourdois] | OK           |             |               |
+| `02-3.md`   | [lbourdois] | OK           |             |               |
+| `03.md`     | [lbourdois] | OK           |             |               |
+| `03-1.md`   | [lbourdois] | OK           |             |               |
+| `03-2.md`   | [lbourdois] | OK           |             |               |
+| `03-3.md`   | [lbourdois] | OK           |             |               |
+| `04.md`     | [lbourdois] | OK           |             |               |
+| `04-1.md`   | [lbourdois] | OK           |             |               |
+| `05.md`     | [lbourdois] | OK           |             |               |
+| `05-1.md`   | [lbourdois] | OK           |             |               |
+| `05-2.md`   | [lbourdois] | OK           |             |               |
+| `05-3.md`   | [lbourdois] | OK           |             |               |
+| `06.md`     | [lbourdois] | OK           |             |               |
+| `06-1.md`   | [lbourdois] | OK           |             |               |
+| `06-2.md`   | [lbourdois] | OK           |             |               |
+| `06-3.md`   | [lbourdois] | OK           |             |               |
+| `07.md`     | [lbourdois] | OK           |             |               |
+| `07-1.md`   | [lbourdois] | OK           |             |               |
+| `07-2.md`   | [lbourdois] | OK           |             |               |
+| `07-3.md`   | [lbourdois] | OK           |             |               |
+| `08.md`     | [lbourdois] | OK           |             |               |
+| `08-1.md`   | [lbourdois] | OK           |             |               |
+| `08-2.md`   | [lbourdois] | OK           |             |               |
+| `08-3.md`   | [lbourdois] | OK           |             |               |
+| `09.md`     | [lbourdois] | OK           |             |               |
+| `09-1.md`   | [lbourdois] | OK           |             |               |
+| `09-2.md`   | [lbourdois] | OK           |             |               |
+| `09-3.md`   | [lbourdois] | OK           |             |               |
+| `10.md`     | [lbourdois] | OK           |             |               |
+| `10-1.md`   | [lbourdois] | OK           |             |               |
+| `10-2.md`   | [lbourdois] | OK           |             |               |
+| `10-3.md`   | [lbourdois] | OK           |             |               |
+| `11.md`     | [lbourdois] | OK           |             |               |
+| `11-1.md`   | [lbourdois] | OK           |             |               |
+| `11-2.md`   | [lbourdois] | OK           |             |               |
+| `11-3.md`   | [lbourdois] | OK           |             |               |
+| `12.md`     | [lbourdois] | OK           |             |               |
+| `12-1.md`   | [lbourdois] | OK           |             |               |
+| `12-2.md`   | [lbourdois] | OK           |             |               |
+| `12-3.md`   | [lbourdois] | OK           |             |               |
 | `13.md`     | [lbourdois] | WIP          |             |               |
 | `13-1.md`   | [lbourdois] | WIP          |             |               |
 | `13-2.md`   | [lbourdois] | WIP          |             |               |
@@ -96,6 +96,24 @@ A translation is considered finished once the "Revision Status" indicates "OK".
 | `practicum04.sbv` |                 |            |              |                |
 | `lecture05.sbv`   |                 |            |              |                |
 | `practicum05.sbv` |                 |            |              |                |
+| `lecture06.sbv`   |                 |            |              |                |
+| `practicum06.sbv` |                 |            |              |                |
+| `lecture07.sbv`   |                 |            |              |                |
+| `practicum07.sbv` |                 |            |              |                |
+| `lecture08.sbv`   |                 |            |              |                |
+| `practicum08.sbv` |                 |            |              |                |
+| `lecture09.sbv`   |                 |            |              |                |
+| `practicum09.sbv` |                 |            |              |                |
+| `lecture10.sbv`   |                 |            |              |                |
+| `practicum10.sbv` |                 |            |              |                |
+| `lecture11.sbv`   |                 |            |              |                |
+| `practicum11.sbv` |                 |            |              |                |
+| `lecture12.sbv`   |                 |            |              |                |
+| `practicum12.sbv` |                 |            |              |                |
+| `lecture13.sbv`   |                 |            |              |                |
+| `practicum13.sbv` |                 |            |              |                |
+| `lecture14.sbv`   |                 |            |              |                |
+| `practicum14.sbv` |                 |            |              |                |
 
 
 <!--
