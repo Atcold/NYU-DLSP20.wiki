@@ -22,10 +22,10 @@
 | `practicum01.sbv` | [Arya Varaste Nezhad]|            |              |                |      |       |
 | `02.md`     | [Nahal Mirzaie](https://github.com/mirzanahal)                      | 19 September            |              |                |      |       |
 | `02-1.md`   | [Nahal Mirzaie](https://github.com/mirzanahal)                      | 19 September           |              |                |      |       |
-| `02-2.md`   |[Zahra Hosseini](https://github.com/zahrahosseini99)                       |            |              |                |      |       |
-| `02-3.md`   |  [Zahra Hosseini](https://github.com/zahrahosseini99)                      |            |              |                |      |       |
+| `02-2.md`   |[Zahra Hosseini](https://github.com/zahrahosseini99) |            |              | [Mehrdad Mohammadian] |      |       |
+| `02-3.md`   |[Zahra Hosseini](https://github.com/zahrahosseini99) |            |              | [Mehrdad Mohammadian] |      |       |
 | `lecture02.sbv`   |  |  |              |                |      |       |
-| `practicum02.sbv` | [Mehrdad Mohammadian]      |  |              |                |      |       |
+| `practicum02.sbv` |     |  |              |                |      |       |
 | `03.md`     |   [Puria Azadi]       |       25 Sept. 2020     |              |                |      |       |
 | `03-1.md`   |    [Hamed RahmaniKhezri]      |  26 Sept. 2020          |              | [Azadeh Hashemi] |      |       |
 | `03-2.md`   |   [Puria Azadi]       |     25 Sept. 2020        |              |                |      |       |
