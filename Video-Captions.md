@@ -19,8 +19,8 @@ If you have questions, feel free to ask in the #general channel in Slack.
 | [Lecture 1]   |    Joe L.    |   3/25     |              | [Mahtab Sarvmaili]          |
 | [Practicum 1] |[Maryam Khakpour]| Sep 21  |              |           |
 | [Lecture 2]   |Jake Browning |            |              | [Koorosh Moslemi]          |
-| [Practicum 2] |[Mehrdad Mohammadian]|            |              |           |
-| [Lecture 3]   |              |  Sep 19    |              | [zxul767] |
+| [Practicum 2] |[Mehrdad Mohammadian]| Sep 23 |              |           |
+| [Lecture 3]   |[Mehrdad Mohammadian]| Sep 25 |              | [zxul767] |
 | [Practicum 3] |              |            |              |           |
 | _Lecture 4_   | ------------ |            |              |           |
 | [Practicum 4] | [mvcaro]     | Sept 20    |              |           |
