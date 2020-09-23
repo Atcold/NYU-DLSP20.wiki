@@ -34,7 +34,7 @@ If you have questions, feel free to ask in the #general channel in Slack.
 | [Practicum 8] |              |            |              |           |
 | [Lecture 9]   |      [Saba Amiri]        |      Sep 22      |     Sep 22         |   [Kiana Alikhademi]        |
 | [Practicum 9] |              |            |              |           |
-| [Lecture 10]   |              |            |              |           |
+| [Lecture 10]   |  [Ehsan Goodarzi]            |            |              |           |
 | [Practicum 10] |              |            |              |           |
 | [Lecture 11]   |              |            |              |           |
 | [Practicum 11] |              |            |              |           |
