@@ -61,6 +61,7 @@ Editor links: please use "[username]: link" format to keep the readability of th
 [Kiana Alikhademi]:https://github.com/kalikhademi
 [Reza M.Yazdi]:https://github.com/RMYazdi
 [Mehrdad Mohammadian]:https://github.com/mehrdad-dev
+[Ehsan Goodarzi]:https://github.com/linsaaaan
 <!-- Video links -->
 [Lecture 1]: https://www.youtube.com/watch?v=0bMe_vCZo30
 [Practicum 1]: https://www.youtube.com/watch?v=5_qrxVq1kvc
