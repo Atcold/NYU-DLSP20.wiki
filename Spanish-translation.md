@@ -26,14 +26,14 @@
 | `02-3.md`   | [AndresCastro]        | March 24   | April 03     |                |      |       |
 | `lecture02.sbv`   | [xcastilla]     | Sep 16     |              |                |      |       |
 | `practicum02.sbv` | [xcastilla]     | Sep 16     |              |                |      |       |
-| `03.md`     | [je-santos]           | March 24   | Apr 3        | [ccaballeroh]  | #585 |       |
-| `03-1.md`   | [je-santos]           | March 24   | Mar 24       | [ccaballeroh]  | #585 |       |
-| `03-2.md`   | [LecJackS]            | April 02   | April 03     | [ccaballeroh]  | #585 |       |
-| `03-3.md`   | [LecJackS]            | April 02   | April 03     | [ccaballeroh]  | #585 |       |
+| `03.md`     | [je-santos]           | March 24   | Apr 3        | [ccaballeroh]  | #585 |Reviewed Approved|
+| `03-1.md`   | [je-santos]           | March 24   | Mar 24       | [ccaballeroh]  | #585 |Reviewed Approved|
+| `03-2.md`   | [LecJackS]            | April 02   | April 03     | [ccaballeroh]  | #585 |Reviewed Approved|
+| `03-3.md`   | [LecJackS]            | April 02   | April 03     | [ccaballeroh]  | #585 |Reviewed Approved|
 | `lecture03.sbv`   | [zxul767]       | Sep 19     |              |                |      |       |
 | `practicum03.sbv` |                 |            |              |                |      |       |
-| `04.md`     | [Manuel Piñar-Molina] | March 25   | Mar 26       | [ccaballeroh]  |      |       |
-| `04-1.md`   | [Manuel Piñar-Molina] | March 25   | Mar 26       | [ccaballeroh]  |      |       |
+| `04.md`     | [Manuel Piñar-Molina] | March 25   | Mar 26       | [ccaballeroh]  | #585 |Reviewed Approved|
+| `04-1.md`   | [Manuel Piñar-Molina] | March 25   | Mar 26       | [ccaballeroh]  | #585 |Reviewed Approved|
 | `practicum04.sbv` | [mvcaro]        | Sept 19    |              |                |      |       |
 | `05.md`     | [LecJackS]            | March 25   | Mar 25       |                |      |       |
 | `05-1.md`   | [LecJackS]            | March 25   | Mar 25       |                |      |       |
