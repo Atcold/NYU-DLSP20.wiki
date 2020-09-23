@@ -28,7 +28,7 @@ If you have questions, feel free to ask in the #general channel in Slack.
 | [Practicum 5] |              |            |              |           |
 | [Lecture 6]   |      [Saba Amiri]        |      Sep 20      |     Sep 20         | [Azadeh Hashemi] |
 | [Practicum 6] |   [Reza M.Yazdi]           |            |              |           |
-| [Lecture 7]   |    [Afa90]          |            |              | [Mahtab Sarvmaili]          |
+| [Lecture 7]   |   [Anis Farshian]         |            |              | [Mahtab Sarvmaili]          |
 | [Practicum 7] |              |            |              |           |
 | [Lecture 8]   |              |            |              | [Mahtab Sarvmaili]          |
 | [Practicum 8] |              |            |              |           |
@@ -63,6 +63,7 @@ Editor links: please use "[username]: link" format to keep the readability of th
 [Mehrdad Mohammadian]:https://github.com/mehrdad-dev
 [Ehsan Goodarzi]:https://github.com/linsaaaan
 [Milad Nourizade]:https://github.com/miladnouriezade
+[Anis Farshian]:https://github.com/Afa90
 <!-- Video links -->
 [Lecture 1]: https://www.youtube.com/watch?v=0bMe_vCZo30
 [Practicum 1]: https://www.youtube.com/watch?v=5_qrxVq1kvc
