@@ -28,7 +28,7 @@ If you have questions, feel free to ask in the #general channel in Slack.
 | [Practicum 5] |              |            |              |           |
 | [Lecture 6]   |      [Saba Amiri]        |      Sep 20      |     Sep 20         | [Azadeh Hashemi] |
 | [Practicum 6] |   [Reza M.Yazdi]           |            |              |           |
-| [Lecture 7]   |              |            |              | [Mahtab Sarvmaili]          |
+| [Lecture 7]   |    [Anis Farshian]          |            |              | [Mahtab Sarvmaili]          |
 | [Practicum 7] |              |            |              |           |
 | [Lecture 8]   |              |            |              | [Mahtab Sarvmaili]          |
 | [Practicum 8] |              |            |              |           |
