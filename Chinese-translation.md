@@ -12,7 +12,7 @@
 |`01-1.md`  |[lejinghu], [Mingyang]||[x]|[zhounan]   |
 |`01-2.md`  |[jiqihumanR]         ||[x]|[lejinghu]  |
 |`01-3.md`  |[titusjgr]           ||[x]|[Lin]       |
-|`lecture01.sbv`|[Jonathan Sum]| 2020-09-24 |  |||
+|`lecture01.sbv`|[Jonathan Sum]| 2020-09-29 |  |||
 |`practicum01.sbv`|||||
 |`02.md`    |[Matt]               ||[x]|[Yusu]      |
 |`02-1.md`  |[eric]               ||[x]|[Mingyang]  |
@@ -70,7 +70,7 @@
 |`13-3.md`  | [Jonathan Sum]  |  2020-09-16 | 2020-09-17 |  |||
 |`14.md`  |[Jonathan Sum]| 2020-09-03 | 2020-09-04  |||
 |`14-1.md`  | [titusjgr] | 2020-09-18 |
-|`14-2.md`  |[Jonathan Sum]| 2020-09-24 |  |||
+|`14-2.md`  |[Jonathan Sum]| 2020-09-29 |  |||
 |`14-3.md`  | [Mingyang]  |  2020-09-03  |||
 
 <!--
