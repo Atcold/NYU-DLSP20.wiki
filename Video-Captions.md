@@ -34,8 +34,8 @@ If you have questions, feel free to ask in the #general channel in Slack.
 | [Practicum 8]  |                        |            |              |                      |
 | [Lecture 9]    | [Saba Amiri]           | Sep 22     | Sep 22       | [Kiana Alikhademi]   |
 | [Practicum 9]  |                        |            |              |                      |
-| [Lecture 10]   | [mvcaro]               |            |              |                      |
-| [Practicum 10] | [mvcaro]               |            |              |                      |
+| [Lecture 10]   | [mvcaro]               | Sept 24    |              |                      |
+| [Practicum 10] | [mvcaro]               | Sept 24    |              |                      |
 | [Lecture 11]   | [Ehsan Goodarzi]       |            |              |                      |
 | [Practicum 11] |                        |            |              |                      |
 | [Lecture 12]   | [Alireza Bayat Makou]  | Sep 23     | Sep 25       | [Mahtab Sarvmaili]   |
