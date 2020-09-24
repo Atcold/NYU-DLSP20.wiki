@@ -30,7 +30,7 @@ A translation is considered finished once the "Revision Status" indicates "OK".
 | File name   | Translator  | Translation statut  | Reviewer      | Review statut |
 | :---------- | :-------------------- | :--------- | :----------- | :------------- |
 | `README.md` | [lbourdois] | WIP          | [AliEl-01]  |               |
-| `index.md`  | [lbourdois] | WIP          |             |               |
+| `index.md`  | [lbourdois] | WIP          | [smougel]   |               |
 | `01.md`     | [lbourdois] | OK           |             |               |
 | `01-1.md`   | [lbourdois] | OK           |             |               |
 | `01-2.md`   | [lbourdois] | OK           |             |               |
