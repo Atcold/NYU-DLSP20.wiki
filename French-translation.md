@@ -32,10 +32,10 @@ A translation is considered finished once the "Revision Status" indicates "OK".
 | `README.md` | [lbourdois] | WIP          | [AliEl-01]  |               |
 | `index.md`  | [lbourdois] | WIP          |             |               |
 | `01.md`     | [lbourdois] | OK           | [smougel]   |               |
-| `01-1.md`   | [lbourdois] | OK           |             |               |
-| `01-2.md`   | [lbourdois] | OK           |             |               |
-| `01-2.md`   | [lbourdois] | OK           |             |               |
-| `01-3.md`   | [lbourdois] | OK           |             |               |
+| `01-1.md`   | [lbourdois] | OK           | [smougel]   |               |
+| `01-2.md`   | [lbourdois] | OK           | [smougel]   |               |
+| `01-2.md`   | [lbourdois] | OK           | [smougel]   |               |
+| `01-3.md`   | [lbourdois] | OK           | [smougel]   |               |
 | `02.md`     | [lbourdois] | OK           |             |               |
 | `02-1.md`   | [lbourdois] | OK           |             |               |
 | `02-2.md`   | [lbourdois] | OK           |             |               |
