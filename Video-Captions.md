@@ -14,36 +14,35 @@ If you have questions, feel free to ask in the #general channel in Slack.
 
 # Workload distribution
 
-| File name     | Editor       | Start Date | Publish Date | Reviewers |
-| :------------ | :----------- | :--------- | :----------- | :-------- |
-| [Lecture 1]   |    Joe L.    |   3/25     |              | [Mahtab Sarvmaili]          |
-| [Practicum 1] |[Maryam Khakpour]| Sep 21  | Sep 23       |           |
-| [Lecture 2]   |Jake Browning |            |              | [Koorosh Moslemi]          |
-| [Practicum 2] |[Mehrdad Mohammadian]| Sep 23 |              |[Milad Nourizade]         |
-| [Lecture 3]   |[Mehrdad Mohammadian]| Sep 25 |              | [zxul767] |
-| [Practicum 3] |[Milad Nourizade]    | Sep 24 |              |           |
-| _Lecture 4_   | ------------ |            |              |           |
-| [Practicum 4] | [mvcaro]     | Sept 20    |              |           |
-| [Lecture 5]   |[Amirreza Bagherzadeh]            |            |              | [Mahtab Sarvmaili]          |
-| [Practicum 5] |              |            |              |           |
-| [Lecture 6]   |      [Saba Amiri]        |      Sep 20      |     Sep 20         | [Azadeh Hashemi] |
-| [Practicum 6] |   [Reza M.Yazdi]           |            |              |           |
-| [Lecture 7]   |   [Anis Farshian]         |            |              | [Mahtab Sarvmaili]          |
-| [Practicum 7] |              |            |              |           |
-| [Lecture 8]   |              |            |              | [Mahtab Sarvmaili]          |
-| [Practicum 8] |              |            |              |           |
-| [Lecture 9]   |      [Saba Amiri]        |      Sep 22      |     Sep 22         |   [Kiana Alikhademi]        |
-| [Practicum 9] |              |            |              |           |
-| [Lecture 10]   |              |            |              |           |
-| [Practicum 10] |              |            |              |           |
-| [Lecture 11]   |     [Ehsan Goodarzi]         |            |              |           |
-| [Practicum 11] |              |            |              |           |
-| [Lecture 12]   |[Alireza Bayat Makou]|  sep 23 |    sep 25          | [Mahtab Sarvmaili]|
-| [Practicum 12] |[Alireza Bayat Makou]|  sep 24 |    sep 26         |       [Kiana Alikhademi]    |
-| [Lecture 13]   | [Kiana Alikhademi]            |   sept 29         |  Oct 2            | [Mahtab Sarvmaili]|
-| [Practicum 13] |              |            |              |           |
-| [Lecture 14]   | [Kiana Alikhademi]             |   Oct 2         |        Oct 4      |           |
-
+| File name      | Editor                 | Start Date | Publish Date | Reviewers            |
+| :--------------| :----------------------| :--------- | :----------- | :--------            |
+| [Lecture 1]    |    Joe L.              |  3/25      |              | [Mahtab Sarvmaili]   |
+| [Practicum 1]  | [Maryam Khakpour]      | Sep 21     | Sep 23       |                      |
+| [Lecture 2]    | Jake Browning          |            |              | [Koorosh Moslemi]    |
+| [Practicum 2]  | [Mehrdad Mohammadian]  | Sep 23     |              | [Milad Nourizade]    |
+| [Lecture 3]    | [Mehrdad Mohammadian]  | Sep 25     |              | [zxul767]            |
+| [Practicum 3]  | [Milad Nourizade]      | Sep 24     |              |                      |
+| _Lecture 4_    | ------------           |            |              |                      |
+| [Practicum 4]  | [mvcaro]               | Sept 20    |  Sept 24     |                      |
+| [Lecture 5]    | [Amirreza Bagherzadeh] |            |              | [Mahtab Sarvmaili]   |
+| [Practicum 5]  |                        |            |              |                      |
+| [Lecture 6]    | [Saba Amiri]           | Sep 20     | Sep 20       | [Azadeh Hashemi]     |
+| [Practicum 6]  | [Reza M.Yazdi]         |            |              |                      |
+| [Lecture 7]    | [Anis Farshian]        |            |              | [Mahtab Sarvmaili]   |
+| [Practicum 7]  |                        |            |              |                      |
+| [Lecture 8]    |                        |            |              | [Mahtab Sarvmaili]   |
+| [Practicum 8]  |                        |            |              |                      |
+| [Lecture 9]    | [Saba Amiri]           | Sep 22     | Sep 22       | [Kiana Alikhademi]   |
+| [Practicum 9]  |                        |            |              |                      |
+| [Lecture 10]   | [mvcaro]               |            |              |                      |
+| [Practicum 10] | [mvcaro]               |            |              |                      |
+| [Lecture 11]   | [Ehsan Goodarzi]       |            |              |                      |
+| [Practicum 11] |                        |            |              |                      |
+| [Lecture 12]   | [Alireza Bayat Makou]  | Sep 23     | Sep 25       | [Mahtab Sarvmaili]   |
+| [Practicum 12] | [Alireza Bayat Makou]  | Sep 24     | Sep 26       | [Kiana Alikhademi]   |
+| [Lecture 13]   | [Kiana Alikhademi]     | Sept 29    | Oct 2        | [Mahtab Sarvmaili]   |
+| [Practicum 13] |                        |            |              |                      |
+| [Lecture 14]   | [Kiana Alikhademi]     | Oct 2      | Oct 4        |                      |
 <!--
 Editor links: please use "[username]: link" format to keep the readability of the table above.
 -->
