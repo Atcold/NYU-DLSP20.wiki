@@ -12,8 +12,8 @@
 
 | File name | Translator  | Start date | Publish date | Reviewers  |  PR   | Notes |
 |:----------|:----------- | :--------- | :----------- |:-------    | :-----| :-----|
-|`README.md`|             |            |              |            |       |       |
-|`index.md` |             |            |              |            |       |       |
+|`README.md`|   Evgeniy Pak   |   23 Sep 2020   |              |            |       |       |
+|`index.md` |   Evgeniy Pak   |   23 Sep 2020   |              |            |       |       |
 |`01.md`    |   Evgeniy Pak   |   23 Sep 2020   |              |            |       |       |
 |`01-1.md`  |   Evgeniy Pak   |   23 Sep 2020   |              |            |       |       |
 |`01-2.md`  |             |            |              |            |       |       |
