@@ -92,88 +92,88 @@ Translator links: use "[username]: link" format to keep the readability of the t
 ### Non-technical
 Term| Translation
 --- | ---
-Class | 
-Lecture |
-Practicum |
+Class | Урок
+Lecture | Лекция
+Practicum | Практикум
 
 ### Technical
 Term| Translation
 --- | ---
-activation | 
-activation function | 
-adaline | 
-affine transformation | 
-(artificial) neural network |
-autoencoder | 
-autonomous vehicles |
-backpropagation | 
-batch normalization | 
-bias | 
-chain rule |
-computer vision |
-contrast normalization | 
-convolution |
-cost function | 
-cybernetic | 
-deep-learning | 
-dropout | 
-embedding |
-energy-based model | 
-ensemble | 
-feature | 
-fire (of neuron) | 
-fully connected layer | 
-fully connected network | 
-gradient |
-gradient descent|
-hidden layer |
-hierarchical representation | 
-image classification | 
-image segmentation | 
-inference | 
-Jacobian matrix | 
-Jupyter Notebook | 
-label | 
-lane tracking | 
-latent space | 
-layer |
-layers | 
-lecture part A| 
-logistic regression | 
-loss function | 
-Nash equilibrium | 
-natural language understanding |
-natural language processing | 
-nearest neighbor |
-non-maximum suppression |
-norm | 
-object detection |
-one-hot | 
-parameter | 
-pattern recognition | 
-perceptron | 
-pooling | 
-practicum | 
-recurrent neural networks | 
-reflection | 
-regularization |
-rotation | 
-scaling | 
-self-supervised learning |
-scalar | 
-semantic segmentation | 
-shearing | 
-softmax, soft (arg)max | 
-speech recognition |
-stochastic gradient descent | 
-supervised learning | 
-tensor |
-translation | 
-trajectory | 
-unsupervised learning |
-visual cortex |
-weight | 
-weighted sum |
+activation | активация
+activation function | функция активации
+adaline | adaline
+affine transformation | аффинное преобразование
+(artificial) neural network | (искусственная) нейронная сеть
+autoencoder | автокодировщик
+autonomous vehicles | автономные транспортные средства
+backpropagation | метод обратного распространения ошибки
+batch normalization | пакетная нормализация
+bias | смещение
+chain rule | правило дифференцирования сложной функции
+computer vision | компьютерное зрение
+contrast normalization | контрастная нормализация
+convolution | свёртка
+cost function | функция стоимости
+cybernetic | кибернетика
+deep-learning | глубокое обучение
+dropout | дропаут
+embedding | представление
+energy-based model | модель, основанная на энергии
+ensemble | ансамбль 
+feature | признак
+fire (of neuron) | активация
+fully connected layer | полносвязный слой
+fully connected network | полносвязная сеть
+gradient | градиент
+gradient descent| градиентный спуск
+hidden layer | скрытый слой
+hierarchical representation | иерархическое представление
+image classification | классификация изображений
+image segmentation | сегментация изображений
+inference | вывод
+Jacobian matrix | матрица Якоби
+Jupyter Notebook | Jupyter Notebook
+label | метка
+lane tracking | отслеживание полосы дорожного движения
+latent space | скрытое пространство
+layer | слой
+layers | слои
+lecture part A| лекция часть A
+logistic regression | логистическая регрессия
+loss function | функция потерь
+Nash equilibrium | Равновесие Нэша
+natural language understanding | понимание естественного языка
+natural language processing | обработка естественного языка
+nearest neighbor | ближайший сосед
+non-maximum suppression | подавление немаксимумов
+norm | норма
+object detection | обнаружение объектов
+one-hot | унитарный код
+parameter | параметр
+pattern recognition | распознавание образов
+perceptron | перцептрон
+pooling | субдискретизация
+practicum | практикум
+recurrent neural networks | рекуррентные нейронные сети
+reflection | отражение
+regularization | регуляризация
+rotation | вращение
+scaling | масштабирование
+self-supervised learning | самостоятельное обучение
+scalar | скаляр
+semantic segmentation | семантическая сегментация
+shearing | сдвиг
+softmax, soft (arg)max | softmax, soft (arg)max
+speech recognition | распознавание речи
+stochastic gradient descent | стохастический градиентный спуск
+supervised learning | обучение с учителем
+tensor | тензор
+translation | перемещение
+trajectory | траектория
+unsupervised learning | обучение без учителя
+visual cortex | зрительная кора
+weight | вес
+weighted sum | взвешенная сумма
 
 ## Do not translate
 
