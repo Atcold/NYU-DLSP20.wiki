@@ -18,7 +18,7 @@ If you have questions, feel free to ask in the #general channel in Slack.
 | :--------------| :----------------------| :--------- | :----------- | :--------            |
 | [Lecture 1]    |    Joe L.              |  3/25      |              | [Mahtab Sarvmaili]   |
 | [Practicum 1]  | [Maryam Khakpour]      | Sep 21     | Sep 23       |                      |
-| [Lecture 2]    | Jake Browning          |            |              | [Koorosh Moslemi]    |
+| [Lecture 2]    | Jake Browning          |            |              |                      |
 | [Practicum 2]  | [Mehrdad Mohammadian]  | Sep 23     |              | [Milad Nourizade]    |
 | [Lecture 3]    | [Mehrdad Mohammadian]  | Sep 25     |              | [zxul767]            |
 | [Practicum 3]  | [Milad Nourizade]      | Sep 24     |              |                      |
@@ -51,7 +51,6 @@ Editor links: please use "[username]: link" format to keep the readability of th
 [Mahtab Sarvmaili]: https://github.com/MahtabSarvmaili
 [Saba Amiri]: https://github.com/telegraphroad
 [zxul767]: https://github.com/zxul767
-[Koorosh Moslemi]: https://github.com/KooroshMoslemi
 [Amirreza Bagherzadeh]: https://github.com/ar-zadeh
 [mvcaro]:https://github.com/mvcaro
 [Maryam Khakpour]: https://github.com/jemappelleMarie
