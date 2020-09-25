@@ -14,7 +14,7 @@
 |:----------|:----------- | :--------- | :----------- |:-------    | :-----| :-----|
 |`README.md`|   Evgeniy Pak   |   23 Sep 2020   |   24 Sep 2020   |            | #623       |       |
 |`index.md` |   Evgeniy Pak   |   23 Sep 2020   |   25 Sep 2020   |            |       |       |
-|`01.md`    |   Evgeniy Pak   |   23 Sep 2020   |      |            |       |       |
+|`01.md`    |   Evgeniy Pak   |   23 Sep 2020   |   25 Sep 2020   |            |       |       |
 |`01-1.md`  |   Evgeniy Pak   |   23 Sep 2020   |   24 Sep 2020   |            | #623       |       |
 |`01-2.md`  |   Evgeniy Pak   |   25 Sep 2020   |              |            |       |       |
 |`01-3.md`  |   Evgeniy Pak   |   25 Sep 2020   |              |            |       |       |
