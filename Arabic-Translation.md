@@ -152,6 +152,7 @@ Generalization | التعميم
 Gradients | الانحدارات
 Gradient descent algorithm | خوارزمية الإنحدار التدريجي
 Inference | استدلال
+initialization | التهيئة
 Inputs | مدخلات
 Layer | طبقة
 Learning rate | معدل التعلم 
