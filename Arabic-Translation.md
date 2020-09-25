@@ -132,6 +132,8 @@ Architectures | معماريات
 Models | نماذج 
 Autoencoder | المشفر الذاتي
 Backpropagation | الانتشار الخلفي | الانتشار الرَّجعيّ للأخطاء
+Bayes' theorem | قاعدة بايز
+Bayesian inference | استدلال بايزي
 Classifier | مصنف
 Convolution neural nets | الشبكات العصبية الالتفافية
 Contrastive methods | أساليب التباين
