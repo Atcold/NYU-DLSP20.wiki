@@ -164,7 +164,7 @@ Mini-batching | التحزيم الصغير
 Model | نموذج
 Multiplicative interactions | تفاعلات مضاعفة
 Neural network | الشبكات العصبية
-Normalization | مساواة
+Normalization | مساواة / تسوية
 Normalized probability density | كثافة احتمالية مسوّاه
 Nonlinear | غير خطية
 Optimization | التحسين الأقصى
