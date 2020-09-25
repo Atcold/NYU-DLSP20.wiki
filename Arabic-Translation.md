@@ -161,6 +161,7 @@ Linear transformations | التحويلات الخطية
 Loss | مقدار الخسارة
 Mask | غطاء
 Mini-batching | التحزيم الصغير 
+Minima | الحدود الدنيا
 Model | نموذج
 Multiplicative interactions | تفاعلات مضاعفة
 Neural network | الشبكات العصبية
