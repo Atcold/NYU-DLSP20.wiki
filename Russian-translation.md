@@ -16,10 +16,10 @@
 |`index.md` |   Evgeniy Pak   |   23 Sep 2020   |              |            |       |       |
 |`01.md`    |   Evgeniy Pak   |   23 Sep 2020   |              |            |       |       |
 |`01-1.md`  |   Evgeniy Pak   |   23 Sep 2020   |   24 Sep 2020   |            | #623       |       |
-|`01-2.md`  |             |            |              |            |       |       |
-|`01-3.md`  |             |            |              |            |       |       |
-| `lecture01.sbv`   |             |            |              |            |       |       |
-| `practicum01.sbv` |             |            |              |            |       |       |
+|`01-2.md`  |   Evgeniy Pak   |   25 Sep 2020   |              |            |       |       |
+|`01-3.md`  |   Evgeniy Pak   |   25 Sep 2020   |              |            |       |       |
+| `lecture01.sbv`   |   Evgeniy Pak   |            |              |            |       |       |
+| `practicum01.sbv` |   Evgeniy Pak   |            |              |            |       |       |
 |`02.md`    |             |            |              |            |       |       |
 |`02-1.md`  |             |            |              |            |       |       |
 |`02-2.md`  |             |            |              |            |       |       |
