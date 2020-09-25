@@ -159,6 +159,7 @@ Loss | مقدار الخسارة
 Mask | غطاء
 Mini-batching | التحزيم الصغير 
 Model | نموذج
+Multiplicative interactions | تفاعلات مضاعفة
 Neural network | الشبكات العصبية
 Normalization | مساواة
 Normalized probability density | كثافة احتمالية مسوّاه
