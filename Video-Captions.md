@@ -36,7 +36,7 @@ If you have questions, feel free to ask in the #general channel in Slack.
 | [Practicum 9]  |                        |            |              |                      |
 | [Lecture 10]   | [mvcaro]               | Sept 24    |              |                      |
 | [Practicum 10] | [mvcaro]               | Sept 24    |              |                      |
-| [Lecture 11]   | [Ehsan Goodarzi]       |            |              |                      |
+| [Lecture 11]   |                        |            |              |                      |
 | [Practicum 11] |                        |            |              |                      |
 | [Lecture 12]   | [Alireza Bayat Makou]  | Sep 23     | Sep 25       | [Mahtab Sarvmaili]   |
 | [Practicum 12] | [Alireza Bayat Makou]  | Sep 24     | Sep 26       | [Kiana Alikhademi]   |
@@ -59,7 +59,6 @@ Editor links: please use "[username]: link" format to keep the readability of th
 [Kiana Alikhademi]:https://github.com/kalikhademi
 [Reza M.Yazdi]:https://github.com/RMYazdi
 [Mehrdad Mohammadian]:https://github.com/mehrdad-dev
-[Ehsan Goodarzi]:https://github.com/linsaaaan
 [Milad Nourizade]:https://github.com/miladnouriezade
 [Anis Farshian]:https://github.com/Afa90
 [xcastilla]:https://github.com/xcastilla
