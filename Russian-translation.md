@@ -12,10 +12,10 @@
 
 | File name | Translator  | Start date | Publish date | Reviewers  |  PR   | Notes |
 |:----------|:----------- | :--------- | :----------- |:-------    | :-----| :-----|
-|`README.md`|   Evgeniy Pak   |   23 Sep 2020   |   24 Sep 2020   |            | #623       |       |
-|`index.md` |   Evgeniy Pak   |   23 Sep 2020   |   25 Sep 2020   |            |       |       |
-|`01.md`    |   Evgeniy Pak   |   23 Sep 2020   |   25 Sep 2020   |            |       |       |
-|`01-1.md`  |   Evgeniy Pak   |   23 Sep 2020   |   24 Sep 2020   |            | #623       |       |
+|`README.md`|   Evgeniy Pak   |   23 Sep 2020   |   24 Sep 2020   |            | #624       |       |
+|`index.md` |   Evgeniy Pak   |   23 Sep 2020   |   25 Sep 2020   |            | #624      |       |
+|`01.md`    |   Evgeniy Pak   |   23 Sep 2020   |   25 Sep 2020   |            | #624      |       |
+|`01-1.md`  |   Evgeniy Pak   |   23 Sep 2020   |   24 Sep 2020   |            | #624       |       |
 |`01-2.md`  |   Evgeniy Pak   |   25 Sep 2020   |              |            |       |       |
 |`01-3.md`  |   Evgeniy Pak   |   25 Sep 2020   |              |            |       |       |
 | `lecture01.sbv`   |   Evgeniy Pak   |            |              |            |       |       |
