@@ -24,7 +24,7 @@ If you have questions, feel free to ask in the #general channel in Slack.
 | [Practicum 3]  | [Milad Nourizade]      | Sep 24     |              |                      |
 | _Lecture 4_    | ------------           |            |              |                      |
 | [Practicum 4]  | [mvcaro]               | Sept 20    |  Sept 24     | [xcastilla]          |
-| [Lecture 5]    | [Amirreza Bagherzadeh] |            |              | [Mahtab Sarvmaili]   |
+| [Lecture 5]    | [Amirreza Bagherzadeh] |  Sept 24      |              | [Mahtab Sarvmaili]   |
 | [Practicum 5]  |                        |            |              |                      |
 | [Lecture 6]    | [Saba Amiri]           | Sep 20     | Sep 20       | [Azadeh Hashemi]     |
 | [Practicum 6]  | [Reza M.Yazdi]         |            |              |                      |
