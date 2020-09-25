@@ -136,6 +136,7 @@ Classifier | مصنف
 Convolution neural nets | الشبكات العصبية الالتفافية
 Contrastive methods | أساليب التباين
 Cost function | دالة التكلفة
+Course | دورة
 Cross entropy Loss | خسارة مقدار الاضطراب البيني
 Dropout | الإسقاط
 Dampening Factor | عامل اخماد
