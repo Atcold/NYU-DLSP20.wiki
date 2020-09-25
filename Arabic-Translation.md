@@ -149,6 +149,7 @@ Features | خواص
 Features representations | تمثيلات الخصائص
 Feed forward | تغذية أمامية
 Fukushima (a person name) | فوكوشيما
+Generative adversarial networks | الشبكات العصبية التوليدية
 Gate | بوابة
 Generalization | التعميم
 Gradients | الانحدارات
