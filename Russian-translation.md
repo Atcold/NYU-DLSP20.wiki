@@ -118,7 +118,7 @@ cybernetic | кибернетика
 deep-learning | глубокое обучение
 dropout | дропаут
 embedding | представление
-energy-based model | модель, основанная на энергии
+energy-based model | энергетическая модель
 ensemble | ансамбль 
 feature | признак
 fire (of neuron) | активация
