@@ -179,6 +179,7 @@ Pooling | تجميع
 Polynomial | متعددة الحدود
 Recurrent neural network | الشبكات العصبية التكرارية
 Regularization methods | أساليب التنظيم
+Saddle points | نقاط حرجة
 Self supervised learning | التعلم بالإشراف الذاتي
 Semantic segmentation | التقسيم الدلالي
 Shift | إزاحة 
