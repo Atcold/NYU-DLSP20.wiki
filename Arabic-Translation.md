@@ -135,6 +135,7 @@ Backpropagation | الانتشار الخلفي | الانتشار الرَّج�
 Classifier | مصنف
 Convolution neural nets | الشبكات العصبية الالتفافية
 Contrastive methods | أساليب التباين
+Convex functions | الدوال المحدبة
 Cost function | دالة التكلفة
 Course | دورة
 Cross entropy Loss | خسارة مقدار الاضطراب البيني
@@ -154,7 +155,7 @@ Inference | استدلال
 Inputs | مدخلات
 Layer | طبقة
 Learning rate | معدل التعلم 
-Linear Interpolation | الإستيفاء الخطي
+Linear interpolation | الإستيفاء الخطي
 Linear transformations | التحويلات الخطية
 Loss | مقدار الخسارة
 Mask | غطاء
@@ -176,7 +177,7 @@ Perceptron | Perceptron
 Pixel | بيكسل
 Pooling | تجميع
 Polynomial | متعددة الحدود
-Recurrent Neural Network | الشبكات العصبية التكرارية
+Recurrent neural network | الشبكات العصبية التكرارية
 Regularization methods | أساليب التنظيم
 Self supervised learning | التعلم بالإشراف الذاتي
 Semantic segmentation | التقسيم الدلالي
