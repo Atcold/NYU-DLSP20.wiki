@@ -173,6 +173,7 @@ Perceptron | Perceptron
 Pixel | بيكسل
 Pooling | تجميع
 Polynomial | متعددة الحدود
+Recurrent Neural Network | الشبكات العصبية التكرارية
 Regularization methods | أساليب التنظيم
 Self supervised learning | التعلم بالإشراف الذاتي
 Semantic segmentation | التقسيم الدلالي
