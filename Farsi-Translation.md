@@ -69,8 +69,8 @@
 | `12-1.md`   | [Tayeb Pourebrahim]   | 21 September       |              |   [Alireza Bayat Makou]             |      |       |
 | `12-2.md`   | [Tayeb Pourebrahim] | 21 September          |              |  [Alireza Bayat Makou]              |      |       |
 | `12-3.md`   | [Tayeb Pourebrahim] | 21 September          |              |  [Alireza Bayat Makou]              |      |       |
-| `13.md`     | [Zhabiz Gharibshah](https://github.com/Zhabizgit)                      |  21 Sep 2020          |              |                |      |       |
-| `13-1.md`   | [Zhabiz Gharibshah](https://github.com/Zhabizgit)                      | 21 Sep 2020           |              |                |      |       |
+| `13.md`     | [Zhabiz Gharibshah](https://github.com/Zhabizgit)                      |  21 Sep 2020          |              |     #626           |      |       |
+| `13-1.md`   | [Zhabiz Gharibshah](https://github.com/Zhabizgit)                      | 21 Sep 2020           |              |     #626           |      |       |
 | `13-2.md`   | [Atousa Mehregan] | 22 Sept. 2020   |              |                |      |       |
 | `13-3.md`   | [Atousa Mehregan] | 22 Sept. 2020   |              |                |      |       |
 | `14.md`     | [Nikan Doosti Lakhani] | 23 Sept. 2020 |              |                |      |       |
