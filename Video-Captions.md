@@ -38,8 +38,8 @@ If you have questions, feel free to ask in the #general channel in Slack.
 | [Practicum 10] | [mvcaro]               | Sept 24    |              |                      |
 | [Lecture 11]   | [Fatemeh Faal]         | Sept 25    |              |                      |
 | [Practicum 11] |                        |            |              |                      |
-| [Lecture 12]   | [Alireza Bayat Makou]  | Sep 23     | Sep 25       | [Mahtab Sarvmaili]   |
-| [Practicum 12] | [Alireza Bayat Makou]  | Sep 24     | Sep 26       | [Kiana Alikhademi]   |
+| [Lecture 12]   | [Alireza Bayat Makou]  | Sep 27     | Sep 30       | [Mahtab Sarvmaili]   |
+| [Practicum 12] | [Alireza Bayat Makou]  | Sep 28     | Oct 1       | [Kiana Alikhademi]   |
 | [Lecture 13]   | [Kiana Alikhademi]     | Sept 29    | Oct 2        | [Mahtab Sarvmaili]   |
 | [Practicum 13] |                        |            |              |                      |
 | [Lecture 14]   | [Kiana Alikhademi]     | Oct 2      | Oct 4        |                      |
