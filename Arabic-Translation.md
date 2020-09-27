@@ -27,8 +27,8 @@
 |`practicum02.sbv`|||||||
 |`03.md` | [Aissam Out]            | Aug 22  |  Sep 03 |[Redouane Lguensat]  | #469 |Reviewed (#592)|
 |`03-1.md` | [Ebtesam J. Alqahtani]| Aug 21  |              |            |      |       |
-|`03-2.md` |[Mohamed Adel Musallam]| Aug 20  |              |        |     #476  |       |
-|`03-3.md` |[Mohamed Adel Musallam]| Aug 27  |              |        |       |       |
+|`03-2.md` |[Mohamed Adel Musallam]| Aug 20  |              |        |    #476   |       |
+|`03-3.md` |[Mohamed Adel Musallam]| Aug 27  |              |        |    #586   |       |
 |`lecture03.sbv`  |||||||
 |`practicum03.sbv`|[AliEl-01]|Sep 20|||||
 |`04.md` |[Ahmed Alhassan]| Aug 20  |  Aug 22  |            | #470 |       |
