@@ -21,7 +21,7 @@ If you have questions, feel free to ask in the #general channel in Slack.
 | [Lecture 2]    | Jake Browning          |            |              |                      |
 | [Practicum 2]  | [Mehrdad Mohammadian]  | Sep 23     |              | [Milad Nourizade]    |
 | [Lecture 3]    | [Mehrdad Mohammadian]  | Sep 25     |              | [zxul767]            |
-| [Practicum 3]  | [Milad Nourizade]      | Sep 24     |              |                      |
+| [Practicum 3]  | [Milad Nourizade]      | Sep 24     | Sep 27       |                      |
 | _Lecture 4_    | ------------           |            |              |                      |
 | [Practicum 4]  | [mvcaro]               | Sept 20    |  Sept 24     | [xcastilla]          |
 | [Lecture 5]    | [Amirreza Bagherzadeh] |  Sept 24      |              | [Mahtab Sarvmaili]   |
