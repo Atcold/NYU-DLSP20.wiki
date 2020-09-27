@@ -65,7 +65,7 @@ En çok kullanılan kelimeler ve uygun Türkçe karşılıkları buraya eklenebi
 |`13-1.md`  | [Emir]              |August 15   |August 24     |[Ugurkan]          |      |       |
 |`13-2.md`  | [Emir]              |August 24   |August 30     |[Ugurkan]            |      |       |
 |`13-3.md`  | [Emir]              |August 15   |August 22     |            |#468  |       |
-|`14.md`    | [Murat]             |September 4 |September 5   |[Serim]     |#491  |       |
+|`14.md`    | [Murat]             |September 4 |September 5   |[Serim]     |#491  |merged (#556)|
 |`14-1.md`  | [Emir]              |August 22   |August 23     |[Serim]     |#475  |       |
 |`14-2.md`  | [Emir]              |August 22   |August 23     |[Serim]     |#475  |       |
 |`14-3.md`  | [Serim]             |September 5 |              |[Serim]     |      |       |
