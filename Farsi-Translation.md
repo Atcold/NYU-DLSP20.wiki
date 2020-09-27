@@ -212,3 +212,4 @@ Jigsaw Pretraining |
 GAN |
 GPU |
 ReLU |
+RNN| شبکه های عصبی بازگشتی
