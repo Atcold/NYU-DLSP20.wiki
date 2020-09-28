@@ -61,10 +61,10 @@
 | `10-1.md`   |[Sara Kodeiri](https://github.com/sarakodeiri)|              |                |      |       |
 | `10-2.md`   |[Sara Kodeiri](https://github.com/sarakodeiri)|              |                |      |       |
 | `10-3.md`   |[Sara Kodeiri](https://github.com/sarakodeiri)|              |                |      |       |
-| `11.md`     |  [Fatemeh Ghoochani] | 23 September |              |                |      |       |
-| `11-1.md`   |  [Fatemeh Ghoochani] | 23 September |              |                |      |       |
-| `11-2.md`   |  [Fatemeh Ghoochani] | 23 September |              |                |      |       |
-| `11-3.md`   |  [Fatemeh Ghoochani] | 23 September |              |                |      |       |
+| `11.md`     |             |                 |              |                |      |       |
+| `11-1.md`   |             |                 |              |                |      |       |
+| `11-2.md`   |             |                 |              |                |      |       |
+| `11-3.md`   |             |                 |              |                |      |       |
 | `12.md`     | [Ali Abedi][Erfan Fathi]| 21 Sep 2020            |              |  [Alireza Bayat Makou]              |      |       |
 | `12-1.md`   | [Tayeb Pourebrahim]   | 21 September       |              |   [Alireza Bayat Makou]             |      |       |
 | `12-2.md`   | [Tayeb Pourebrahim] | 21 September          |              |  [Alireza Bayat Makou]              |      |       |
@@ -97,7 +97,6 @@ e.g.
 [Atousa Mehregan]:https://github.com/Atousa-mhr
 [Maryam Khakpour]:https://github.com/jemappelleMarie
 [Soroush Majd]:https://github.com/soroushmajd
-[Fatemeh Ghoochani]:https://github.com/fatemeh-gh
 [Azadeh Hashemi]:https://github.com/hazadeh
 [Kiana Alikhademi]:https://github.com/kalikhademi
 [Ali Abedi]:https://github.com/madensit/
