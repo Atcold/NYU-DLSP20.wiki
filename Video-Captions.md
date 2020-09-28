@@ -19,16 +19,16 @@ If you have questions, feel free to ask in the #general channel in Slack.
 | [Lecture 1]    |    Joe L.              |  3/25      |              | [Mahtab Sarvmaili]   |
 | [Practicum 1]  | [Maryam Khakpour]      | Sep 21     | Sep 23       |                      |
 | [Lecture 2]    | Jake Browning          |            |              |                      |
-| [Practicum 2]  | [Mehrdad Mohammadian]  | Sep 23     |              | [Milad Nourizade]    |
-| [Lecture 3]    | [Mehrdad Mohammadian]  | Sep 25     |              | [zxul767]            |
+| [Practicum 2]  | [Mehrdad Mohammadian]  | Sep 23     |    Sep 28    | [Milad Nourizade]    |
+| [Lecture 3]    | [zxul767]              | Sep 25     |              | [Mehrdad Mohammadian]|
 | [Practicum 3]  | [Milad Nourizade]      | Sep 24     | Sep 27       |                      |
 | _Lecture 4_    | ------------           |            |              |                      |
 | [Practicum 4]  | [mvcaro]               | Sept 20    |  Sept 24     | [xcastilla]          |
-| [Lecture 5]    | [Amirreza Bagherzadeh] |  Sept 24      |              | [Mahtab Sarvmaili]   |
+| [Lecture 5]    | [Amirreza Bagherzadeh] |  Sept 24   |              | [Mahtab Sarvmaili]   |
 | [Practicum 5]  |                        |            |              |                      |
 | [Lecture 6]    | [Saba Amiri]           | Sep 20     | Sep 20       | [Azadeh Hashemi]     |
 | [Practicum 6]  | [Reza M.Yazdi]         |            |              |                      |
-| [Lecture 7]    | [Anis Farshian]        |  Sep 25          |    Sep 26          | [Mahtab Sarvmaili]   |
+| [Lecture 7]    | [Anis Farshian]        |  Sep 25    |    Sep 26    | [Mahtab Sarvmaili]   |
 | [Practicum 7]  |                        |            |              |                      |
 | [Lecture 8]    |[Maryam Khakpour]       |  Sep 25    |              | [Mahtab Sarvmaili]   |
 | [Practicum 8]  |[Maryam Khakpour]       |  Sep 25    |              |                      |
@@ -39,7 +39,7 @@ If you have questions, feel free to ask in the #general channel in Slack.
 | [Lecture 11]   | [Fatemeh Faal]         | Sept 25    |              |                      |
 | [Practicum 11] |                        |            |              |                      |
 | [Lecture 12]   | [Alireza Bayat Makou]  | Sep 27     | Sep 30       | [Mahtab Sarvmaili]   |
-| [Practicum 12] | [Alireza Bayat Makou]  | Sep 28     | Oct 1       | [Kiana Alikhademi]   |
+| [Practicum 12] | [Alireza Bayat Makou]  | Sep 28     | Oct 1        | [Kiana Alikhademi]   |
 | [Lecture 13]   | [Kiana Alikhademi]     | Sept 29    | Oct 2        | [Mahtab Sarvmaili]   |
 | [Practicum 13] |                        |            |              |                      |
 | [Lecture 14]   | [Kiana Alikhademi]     | Oct 2      | Oct 4        |                      |
