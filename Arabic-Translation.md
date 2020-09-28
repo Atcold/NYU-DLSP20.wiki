@@ -75,7 +75,7 @@
 |`13.md`  |[AliEl-01]|Sep 18|Sep 23||#587||
 |`13-1.md`|[Abderrahmane]|Sep 19| Sep 20|[AliEl-01]|#600||
 |`13-2.md`|[Anass Elhoud]||||||
-|`13-3.md`|||||||
+|`13-3.md`|[Abderrahmane]|Sep 28|||||
 |`14.md`  |[AliEl-01]|Sep 18|Sep 23||#587||
 |`14-1.md`|[Mahmoud Elnaggar]||||||
 |`14-2.md`|[Anass Elhoud]|Sep 19||[AliEl-01]|#591||
