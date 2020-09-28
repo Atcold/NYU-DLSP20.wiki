@@ -30,7 +30,7 @@ If you have questions, feel free to ask in the #general channel in Slack.
 | [Practicum 6]  | [Reza M.Yazdi]         |            |              |                      |
 | [Lecture 7]    | [Anis Farshian]        |  Sep 25    |    Sep 26    | [Mahtab Sarvmaili]   |
 | [Practicum 7]  |                        |            |              |                      |
-| [Lecture 8]    |[Maryam Khakpour]       |  Sep 25    |              | [Mahtab Sarvmaili]   |
+| [Lecture 8]    |[Maryam Khakpour]       |  Sep 25    |    Sep 28    | [Mahtab Sarvmaili]   |
 | [Practicum 8]  |[Maryam Khakpour]       |  Sep 25    |              |                      |
 | [Lecture 9]    | [Saba Amiri]           | Sep 22     | Sep 22       | [Kiana Alikhademi]   |
 | [Practicum 9]  |                        |            |              |                      |
