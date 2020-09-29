@@ -72,7 +72,7 @@
 |`14.md`    |[Yujin]              | July 18    | August 9     |[Gio]       |
 |`14-1.md`  |[Yujin]              | July 18    | September 19 |[Gio]       |
 |`14-2.md`  |[Yujin]              | July 18    | September 19 |[Gio]       |
-|`14-3.md`  |[Yujin]              | July 18    | September 19 |[Gio]       |
+|`14-3.md`  |[Yujin]              | July 18    | September 29 |[Gio]       |
 
 <!--
 Translator links: use "[username]: link" format to keep the readability of the table above.
