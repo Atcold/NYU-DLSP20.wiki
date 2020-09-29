@@ -206,9 +206,9 @@ weighted sum | جمع وزن دار
 Term| Explanation
 --- | ---
 actor critic |
-CNN | شبکه عصبی مصنوعی
+CNN | شبکه عصبی کانولوشن
 Jigsaw Pretraining | 
 GAN |
 GPU |
-ReLU |
-RNN| شبکه های عصبی بازگشتی
+ReLU | یکسوساز
+RNN| شبکه عصبی بازگشتی
