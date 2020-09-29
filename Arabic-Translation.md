@@ -22,7 +22,6 @@
 |`practicum01.sbv`| [Haya Alsharif] ||||||
 |`02.md` | [Muhammed Abogazia]         | Aug 20  |              |            | #467 |       |
 |`02-1.md` | [Jafar Albadarneh]         | Aug 21  |              |            |      |       |
-|`02-2.md` |                            |         |              |            |      |       |
 |`lecture02.sbv`  | [Aissam Out] | Sep 20 |||||
 |`practicum02.sbv`|||||||
 |`03.md` | [Aissam Out]            | Aug 22  |  Sep 03 |[Redouane Lguensat]  | #469 |Reviewed (#592)|
