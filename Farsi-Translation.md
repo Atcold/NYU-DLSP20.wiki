@@ -185,7 +185,7 @@ pooling | سرکشی
 reflection | بازتاب
 regularization | قانونمند سازی
 rotation | چرخش
-scaling | 
+scaling | مقیاس کردن
 self-supervised learning | یادگیری خود نظارتی
 scalar | عددی
 semantic segmentation | تقسیم‌بندی معنایی
