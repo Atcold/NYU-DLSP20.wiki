@@ -99,94 +99,93 @@ Translator links: use "[username]: link" format to keep the readability of the t
 
 ## Terms
 
-Term| Targeted Chinese
---- | ---
-activation | 激活值
-activation function | 激活函数
-actor critic | 演员-评判家
-affine transformation | 仿射变换
-(artificial) neural network | （人工）神经网络
-autonomous vehicles | 自动驾驶（技术）
-backpropagation | 反向传播（算法）
-batch | 批次
-batch normalization | 批量归一化
-batch size | 批次大小
-bias | 偏置
-chain rule | 链式法则
-combinational logic | 组合电路
-contrast normalization | 对比度归一化
-contrastive learning | 对比学习
-convolution | 卷积
-cost function | 代价函数
-cybernetic | 控制论
-deep-learning | 深度学习
-digital electronics | 数字电路
-discriminative model | 判别模型
-distortion | 畸变
-embedding | 嵌入
-ensemble | 集成
-epoch | 周期
-explicit | 显性的
-fully connected layer | 全连接层
-flip-flop | 触发器
-generative model | 生成模型 
-gradient descent| 梯度下降（算法）
-hierarchical representation | 层次结构
-image classification | 图像分类
-image segmentation | 图像分割
-implicit | 隐性的
-inductive bias | 归纳偏置
-inference | 推断
-Jacobian matrix | 雅可比矩阵
-lane tracking | 车道跟踪
-latent variable | 隐变量
-learning rate | 学习率
-logistic regression | 逻辑回归
-loss function | 损失函数
-Nash equilibrium | 纳什均衡
-nearest neighbor | 近邻算法
-object detection | 目标检测
-penalty term | 惩罚因子
-pattern recognition | 模式识别
-pooling | 池化(下采样）
-reflection | 反射
-regularization|正则化
-rotation | 旋转
-scalar | 标量
-scaling | 缩放
-self-supervised learning | 自监督学习
-semantic segmentation | 语义分割
-sequential data | 序列数据
-sequential logic | 时序逻辑电路
-sequential model | 序列模型
-shearing | 错切
-stochastic gradient descent | 随机梯度下降法
-supervised learning|监督学习
-TDNN | 时延神经网络
-tensor | 张量
-translation | 平移
-trajectory | 轨迹
-unsupervised learning|无监督学习
-visual cortex | 视觉皮层
-weight | 权重
-weight decay | 权重衰减
-weighted sum | 加权和
-activation-selective neuron | 选择性激活神经元
-receptive field | 感受野
-hypernetwork | 超网络
-Energy-Based Models | 能量基础模型
-divergence | 发散
-convergence | 收敛
-latent space | 潜在空间
-forward pass | 前向度过
-Attention | 注意力机制
-Graph Transformer Net | 图形式变压器网路
-Energy-Based factor graph | 能量基础因素图形
-forward algorithm | 前向式算法
-Vanilla | 基础型
-Receptive Field | 接收视野
-parameters(programming) | 形参
-argument(programming) | 实参
+| Term                             | Targeted Chinese |
+| -------------------------------- | ---------------- |
+| activation                       | 激活值           |
+| activation function              | 激活函数         |
+| activation-selective neuron      | 选择性激活神经元 |
+| actor critic                     | 演员-评判家      |
+| affine transformation            | 仿射变换         |
+| argument(programming)            | 实参             |
+| (artificial) neural network      | （人工）神经网络 |
+| attention                        | 注意力机制       |
+| autonomous vehicles              | 自动驾驶（技术） |
+| back propagation                 | 反向传播（算法） |
+| batch                            | 批次             |
+| batch normalization              | 批量归一化       |
+| batch size                       | 批次大小         |
+| bias                             | 偏置             |
+| chain rule                       | 链式法则         |
+| combinational logic              | 组合电路         |
+| contrast normalization           | 对比度归一化     |
+| contrastive learning             | 对比学习         |
+| convergence                      | 收敛             |
+| convolution                      | 卷积             |
+| cost function                    | 代价函数         |
+| cybernetic                       | 控制论           |
+| deep-learning                    | 深度学习         |
+| digital electronics              | 数字电路         |
+| discriminative model             | 判别模型         |
+| distortion                       | 畸变             |
+| divergence                       | 发散             |
+| embedding                        | 嵌入             |
+| Energy-Based Models              | 能量基础模型     |
+| Energy-Based Factor Graph        | 能量基础因素图形 |
+| ensemble                         | 集成             |
+| epoch                            | 周期             |
+| explicit                         | 显性的           |
+| flip-flop                        | 触发器           |
+| forward algorithm                | 前向式算法       |
+| forward pass                     | 前向传播         |
+| fully connected layer            | 全连接层         |
+| generative model                 | 生成模型         |
+| gradient descent                 | 梯度下降（算法） |
+| Graph Transformer Networks, GTNs | 图形式变压器网路 |
+| hierarchical representation      | 层次结构         |
+| hypernetwork                     | 超网络           |
+| image classification             | 图像分类         |
+| image segmentation               | 图像分割         |
+| implicit                         | 隐性的           |
+| inductive bias                   | 归纳偏置         |
+| inference                        | 推断             |
+| Jacobian matrix                  | 雅可比矩阵       |
+| lane tracking                    | 车道跟踪         |
+| latent space                     | 隐空间           |
+| latent variable                  | 隐变量           |
+| learning rate                    | 学习率           |
+| logistic regression              | 逻辑回归         |
+| loss function                    | 损失函数         |
+| Nash equilibrium                 | 纳什均衡         |
+| nearest neighbor                 | 近邻算法         |
+| object detection                 | 目标检测         |
+| parameters(programming)          | 形参             |
+| pattern recognition              | 模式识别         |
+| penalty term                     | 惩罚因子         |
+| pooling                          | 池化(下采样）    |
+| receptive field                  | 感受野           |
+| reflection                       | 反射             |
+| regularization                   | 正则化           |
+| rotation                         | 旋转             |
+| scalar                           | 标量             |
+| scaling                          | 缩放             |
+| self-supervised learning         | 自监督学习       |
+| semantic segmentation            | 语义分割         |
+| sequential data                  | 序列数据         |
+| sequential logic                 | 时序逻辑电路     |
+| sequential model                 | 序列模型         |
+| shearing                         | 错切             |
+| stochastic gradient descent      | 随机梯度下降法   |
+| supervised learning              | 监督学习         |
+| TDNN                             | 时延神经网络     |
+| tensor                           | 张量             |
+| translation                      | 平移             |
+| trajectory                       | 轨迹             |
+| unsupervised learning            | 无监督学习       |
+| vanilla                          | 基础型           |
+| visual cortex                    | 视觉皮层         |
+| weight                           | 权重             |
+| weight decay                     | 权重衰减         |
+| weighted sum                     | 加权和           |
 
 ## Names of people
 
