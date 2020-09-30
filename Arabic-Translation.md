@@ -35,7 +35,7 @@
 |`practicum04.sbv`|||||||
 |`05.md` |    [Ala Alsanabani]     | Aug 22  |              |            | #471 |       |
 |`05-2.md` |    [Mohammed Almakki]     | Sep 20  | Sep 29             |            | #640 |       |
-|`05-3.md` |    [Mohammed Almakki]     | Sep 20  |              |            |  |       |
+|`05-3.md` |    [Mohammed Almakki]     | Sep 20  | Sep 30             |            |  |       |
 |`05-1.md` |[Wejdan AlOtaibi]     | Aug 21  |              |   [AliEl-01]    |  #588 |       |
 |`lecture05.sbv`  |||||||
 |`practicum05.sbv`|||||||
