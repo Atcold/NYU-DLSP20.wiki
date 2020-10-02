@@ -130,6 +130,7 @@ belief-propagaation | 신뢰 전파
 bias | 편향
 chain rule | 연쇄 법칙
 computer vision | 컴퓨터 비전
+contractive autoencoder | 수축형 오토인코더
 contrast normalization | 대비 평준화
 contrastive divergence | 대조 발산
 convolution | 합성
