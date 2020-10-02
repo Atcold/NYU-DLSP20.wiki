@@ -62,7 +62,7 @@
 |`10-1.md`  | [Marco]             | August 1   |              |            |      |       |
 |`10-2.md`  | [Marco]             | August 1   |              |            |      |       |
 |`10-3.md`  | [Marco]             | August 1   | Sept. 6 (exp)|            |      |       |
-|`11.md`    | [Francesca]         | August 15  | Sept. 4      |   [Stefano]|      |*In Review*|
+|`11.md`    | [Francesca]         | August 15  | Sept. 4      |   [Stefano]|      |*Reviewed (#647)*|
 |`11-1.md`  | [Francesca]         | August 15  | Sept. 4      |   [Stefano]|      |*In Review*|
 |`11-2.md`  | [Francesca]         | Sept. 4    | Sept. 16     |   [Stefano]|      |*In Review*|
 |`11-3.md`  | [Francesca]         | Sept. 4    | Sept. 13     |   [Stefano]|      |*In Review*|
