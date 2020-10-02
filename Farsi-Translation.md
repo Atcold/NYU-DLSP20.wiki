@@ -65,7 +65,7 @@
 | `11-1.md`   |             |                 |              |                |      |       |
 | `11-2.md`   |             |                 |              |                |      |       |
 | `11-3.md`   |             |                 |              |                |      |       |
-| `12.md`     | [Ali Abedi] | 21 Sep 2020            |              |  [Alireza Bayat Makou]              |      |   #646    |
+| `12.md`     | [Ali Abedi] | 21 Sep 2020            |              |  [Alireza Bayat Makou]              |  #646    |       |
 | `12-1.md`   | [Tayeb Pourebrahim]   | 21 September       |              |   [Alireza Bayat Makou]             |      |       |
 | `12-2.md`   | [Tayeb Pourebrahim] | 21 September          |              |  [Alireza Bayat Makou]              |      |       |
 | `12-3.md`   | [Tayeb Pourebrahim] | 21 September          |              |  [Alireza Bayat Makou]              |      |       |
