@@ -57,10 +57,10 @@
 | `09-1.md`   | [Seyed Mohammad Mousavi] | September 19  |              |                |      |       |
 | `09-2.md`   | [Seyed Mohammad Mousavi] | September 19  |              |                |      |       |
 | `09-3.md`   | [Seyed Mohammad Mousavi] | September 19  |              |                |      |       |
-| `10.md`     |[Sara Kodeiri](https://github.com/sarakodeiri)|            |              |                |      |       |
-| `10-1.md`   |[Sara Kodeiri](https://github.com/sarakodeiri)|              |                |      |       |
-| `10-2.md`   |[Sara Kodeiri](https://github.com/sarakodeiri)|              |                |      |       |
-| `10-3.md`   |[Sara Kodeiri](https://github.com/sarakodeiri)|              |                |      |       |
+| `10.md`     ||            |              |                |      |       |
+| `10-1.md`   ||              |                |      |       |
+| `10-2.md`   ||              |                |      |       |
+| `10-3.md`   ||              |                |      |       |
 | `11.md`     |[Ali Abedi](https://github.com/madensit)             |                 |              |                |      |       |
 | `11-1.md`   |             |                 |              |                |      |       |
 | `11-2.md`   |             |                 |              |                |      |       |
