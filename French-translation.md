@@ -1,6 +1,3 @@
-
-
-
 # Workload distribution
 
 ## Registration Board
@@ -29,13 +26,12 @@ A translation is considered finished once the "Revision Status" indicates "OK".
 
 | File name   | Translator  | Translation statut  | Reviewer      | Review statut |
 | :---------- | :-------------------- | :--------- | :----------- | :------------- |
-| `README.md` | [lbourdois] | WIP          | [AliEl-01]  |               |
+| `README.md` | [lbourdois] | OK           | [AliEl-01]  |       ?       |
 | `index.md`  | [lbourdois] | WIP          |             |               |
-| `01.md`     | [lbourdois] | OK           | [smougel]   |               |
-| `01-1.md`   | [lbourdois] | OK           | [smougel]   |               |
-| `01-2.md`   | [lbourdois] | OK           | [smougel]   |               |
-| `01-2.md`   | [lbourdois] | OK           | [smougel]   |               |
-| `01-3.md`   | [lbourdois] | OK           | [smougel]   |               |
+| `01.md`     | [lbourdois] | OK           | [smougel]   |    WIP        |
+| `01-1.md`   | [lbourdois] | OK           | [smougel]   |    WIP        |
+| `01-2.md`   | [lbourdois] | OK           | [smougel]   |    WIP        |
+| `01-3.md`   | [lbourdois] | OK           | [smougel]   |    WIP        |
 | `02.md`     | [lbourdois] | OK           |             |               |
 | `02-1.md`   | [lbourdois] | OK           |             |               |
 | `02-2.md`   | [lbourdois] | OK           |             |               |
@@ -78,19 +74,19 @@ A translation is considered finished once the "Revision Status" indicates "OK".
 | `12-1.md`   | [lbourdois] | OK           |             |               |
 | `12-2.md`   | [lbourdois] | OK           |             |               |
 | `12-3.md`   | [lbourdois] | OK           |             |               |
-| `13.md`     | [lbourdois] | WIP          |             |               |
-| `13-1.md`   | [lbourdois] | WIP          |             |               |
+| `13.md`     | [lbourdois] | OK           |             |               |
+| `13-1.md`   | [lbourdois] | OK           |             |               |
 | `13-2.md`   | [lbourdois] | WIP          |             |               |
 | `13-3.md`   | [lbourdois] | WIP          |             |               |
-| `14.md`     | [lbourdois] | WIP          |             |               |
-| `14-1.md`   | [lbourdois] | WIP          |             |               |
-| `14-2.md`   | [lbourdois] | WIP          |             |               |
-| `14-3.md`   | [lbourdois] | WIP          |             |               |
-| `lecture01.sbv`   | [lbourdois]     | WIP          |             |               |
+| `14.md`     | [lbourdois] | OK           |             |               |
+| `14-1.md`   | [lbourdois] | OK           |             |               |
+| `14-2.md`   | [lbourdois] | OK           |             |               |
+| `14-3.md`   | [lbourdois] | OK           |               |
+| `lecture01.sbv`   | [lbourdois]     | WIP (done but before the revision of the English file. Must take into account the revisions when they have been made)          |             |               |
 | `practicum01.sbv` |                 |            |              |                |
 | `lecture02.sbv`   |                 |            |              |                |
 | `practicum02.sbv` |                 |            |              |                |
-| `lecture03.sbv`   |                 |            |              |                |
+| `lecture03.sbv`   | [lbourdois]     | WIP          |              |                |
 | `practicum03.sbv` |                 |            |              |                |
 | `lecture04.sbv`   |                 |            |              |                |
 | `practicum04.sbv` |                 |            |              |                |
@@ -122,6 +118,7 @@ Translator links: use "[username]: link" format to keep the readability of the t
 
 [lbourdois]: https://github.com/lbourdois
 [AliEl-01]: https://github.com/AliEl-01
+[smougel]: https://github.com/smougel
 
 
 ## Indications 
@@ -129,7 +126,7 @@ Translator links: use "[username]: link" format to keep the readability of the t
 <!--
 Dans le tableau ci-dessus, vous trouverez la liste des fichiers dont la traduction en français est actuellement manquante. Ou qui ont besoin d'une review.
 
-Les fichiers .sbv correspondent à la traduction des sous titres des vidéos des cours disponible sur la chaîne YouTube d'Alfredo. 
+Les fichiers .sbv correspondent à la traduction des sous titres des vidéos des cours disponibles sur la chaîne YouTube d'Alfredo. 
 A titre d'indication, il faut compter au minimum 4h de travail pour une vidéo d'1h30 (cela peut être plus pour les vidéos techniques où sont développées par exemple, des formules mathématiques ou des concepts poussés). Ayez cela en tête en vous inscrivant ! 
 
 Les fichiers .md correspondent à la traduction des notes de cours prises par les étudiants. Il faut compter environ 1h de travail pour un fichier (hors ceux de présentation du contenu des cours de la semaine qui sont beaucoup plus petits). 
@@ -154,12 +151,12 @@ Here is the list of choices that have been retained to carry out the translation
 <!--
 Les textes trouvables sur le site web sont des notes de cours des étudiants ayant suivi les cours de Yann Le Cun (et des trois conférenciers invités).
 Pour chaque cours, il a été demandé à plusieurs étudiants de mettre au propre leurs notes pour qu'elles soient ajoutées sur le site.
-Ainsi les notes en anglais sont issues de de plusieurs dizaines de personnes différentes, ne s'étant pas concertées pour unifier leur texte.
+Ainsi les notes en anglais sont issues d'environ 130 personnes différentes, ne s'étant pas concertées pour unifier leur texte.
 Des personnes écrivent au passé, quand d'autres écrivent au présent. Les abréviations utilisées ne sont pas forcément toujours les mêmes, les personnes ne sont pas toujours désignées de la même façon, etc.
 La variété des auteurs fait également que la manière d'écrite varie d'un fichier à l'autre.
 
 Ainsi les choix qui ont été fait pour le français sont les suivants :
-- usage du présent dans tous les fichiers (si le cours porte sur un évènement passé, comme par exemple quand Yann raconte des épisodes sur l'histoire de l'intellignece artificielle remontant aux années 40, le passé est bien évidemment utilisé)
+- usage du présent dans tous les fichiers (si le cours porte sur un évènement passé, comme par exemple quand Yann raconte des épisodes sur l'histoire de l'intelligence artificielle remontant aux années 40, le passé est bien évidemment utilisé)
 - certains étudiants ont tendance à écrire de très longues phrases pouvant faire 5 ou 6 lignes. Pour ne pas que le texte finisse en du Proust et qu'il reste compréhensible, les phrases ont été simplifié le plus possible (trois phrases de 2 lignes ou lieu d'une de 6), et les répétitions dans le texte supprimées.
 - concernant le vocabulaire technique, il est détaillé dans la sous-section suivante.
 -->
@@ -167,7 +164,7 @@ Ainsi les choix qui ont été fait pour le français sont les suivants :
 
 The texts found on the website are course notes from students who attended Yann Le Cun's classes (and from the three guest speakers).
 For each course, several students were asked to put their own notes to be added to the site.
-Thus the notes in English came from several dozen different people, who did not work together to unify their text.
+Thus the notes in English came from about 130 different people, who did not work together to unify their text.
 Some people write in the past tense, while others write in the present tense. The abbreviations used are not necessarily always the same, people are not always designated in the same way, etc.
 The variety of authors also means that the way of writing varies from one file to another.
 
@@ -175,6 +172,17 @@ Thus the choices that have been made for French are as follows:
 - use of the present tense in all the files (if the course is about a past event, as for example when Yann tells episodes about the history of artificial intelligence dating back to the 40's, the past tense is obviously used)
 - Some students tend to write very long sentences of 5 or 6 lines. In order to keep the text from ending in Proust and to keep it understandable, the sentences have been simplified as much as possible (three sentences of 2 lines or instead of one of 6), and repetitions in the text have been removed.
 - Concerning the technical vocabulary, it is detailed in the following sub-section.
+
+
+
+## For videos
+
+<!--
+Les vidéos ne sont pas traduites mot à mot. En effet, afin de fluidifier la traduction et la compréhension, il a été décidé de ne pas retranscrire les mots « parasites » de remplissage et de transition (les « you know »,  « sort of », « right », « so », etc.).
+-->
+
+Videos are not translated word for word. Indeed, in order to fluidify the translation and the comprehension, it was decided not to transcribe the "parasitic" filling and transition words ("you know", "sort of", "right", "so", etc.).
+
 
 ## Terms
 
@@ -211,11 +219,27 @@ Convolutional sparse auto-encoder | Auto-encodeur épars convolutif | Yann's cho
 Contrastive | Constrative au féminin, Contrastif au masculin | Yann's choice
 Dropout | Dropout | Yann thought of the term "decimation" but it is already used in signal processing to mean "subsampling".  
 Energy-Based Models | Modèles à base d’énergie | Propos de Yann sur le sujet : Yann on the subject: "Not very satisfying, but I don't have better! "
+Energy based factor graphs | Graphes de facteurs à base d'énergie | Yann's choice
 Embedding | Enchâssement | Used by Yann in his book
+Gated Graph ConvNets | Réseau à rupteur convolutif sur graphe | Yann's choice (it is an invention on his part) 
+Graph Attention Networks | Réseau à graphe d'attention | Yann's choice
+Graph Convolution Networks | Réseau convolutif sur graphe (abréviation : GCN) | Yann's choice
+Graph Domain | Domaine du graphe (comme le domaine de Fourier) | Yann's choice
 Group Sparsity | Eparsité de groupe | Yann's choice
 One hot | One hot | The notion of "canonical base vectors" could be used but seems a bit technical and the expression is rather long to translate barely 2 words. The choice was therefore made to let the English expression
 Overfitting | Surentraînement | Yann's choice
 Pooling | Pooling | Translations into French as "aggrégation", "agglomération", were not satisfactory
+Residual Gated Graph Convolutional Network | Réseau à rupteur convolutif à résidu sur graphe | Yann's choice
+Simple Energy-Based Factor Graphs with “Shallow” Factors | Graphes de facteur simples à base d'énergie avec facteurs peu profonds | Yann's choice
 Sparse | Epars | Yann's choice
 Sparsity | Eparsité | Yann's choice
+Spectral graph convolutional neural networks | Réseau convolutif spectral sur graphe | Yann's choice
+SplineGCNs / LapGCNs / CayleyNets / ChebNets / MoNets / GraphSage | SplineGCNs / LapGCNs / CayleyNets / ChebNets / MoNets / GraphSage  | Plus simple de garder les abréviations anglaises.
+Vanilla Spatial GCNs | Graphe ConvNet spatial ordinaire | Yann's choice
 Yann LeCun | Yann Le Cun ou Yann |  For the writing of the family name, the Breton form is adopted. Yann explains in his book why in Anglo-Saxon countries he is obliged to write his surname all attached.  In the notes of the students in English, it is possible to find "Mr Yann LeCun", "Mr LeCun", "Doctor Yann LeCun", "Professor LeCun", etc.  Yann wishes that in these texts, he is simply called Yann.
+
+
+
+
+
+
