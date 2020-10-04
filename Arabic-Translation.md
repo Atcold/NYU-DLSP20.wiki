@@ -193,7 +193,7 @@ Structure | هيكل
 Stochastic gradient ascent | صعود تدريجي عشوائي
 Stochastic gradient descent | انحدار تدريجي عشوائي
 Supervised learning | التعلم بالإشراف
-Support Vector Machines | المتجهات المتوازية
+Support Vector Machines |آلة المتجهات الداعمة
 Target propagation | الانتشار المستهدف
 Threshold | الحد الأدنى
 Weighted sum | مجموع موزون
