@@ -62,9 +62,9 @@
 |`10-2.md`|[roaaAbuluka]      |Sep 18|||||
 |`10-3.md`|[roaaAbuluka]      |Sep 18|||||
 |`11.md`  |[AliEl-01]|Sep 18|Sep 23||#587||
-|`11-1.md`|[NabilMak]|Sep 19|||||
-|`11-2.md`|[NabilMak]|Sep 19|||||
-|`11-3.md`|[NabilMak]|Sep 19|||||
+|`11-1.md`|||||||
+|`11-2.md`|||||||
+|`11-3.md`|||||||
 |`12.md`  |[AliEl-01]|Sep 18|Sep 23||#587||
 |`12-1.md`|[NabilMak]|Sep 20|||||
 |`12-2.md`|[NabilMak]|Sep 20|||||
