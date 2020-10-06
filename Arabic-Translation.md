@@ -39,8 +39,6 @@
 |`05-1.md` |[Wejdan AlOtaibi]     | Aug 21  |              |   [AliEl-01]    |  #588 |       |
 |`lecture05.sbv`  |||||||
 |`practicum05.sbv`|||||||
-|`06.md` |[Abdo]| Aug 21  |              |            |      |       |
-|`06-1.md` |[Abdo]| Aug 21  |              |            |      |       |
 |`06.md` |  [AliEl-01]       | Sep 01  | Sep 09  |            | #530 |       |
 |`06-1.md`|  [AliEl-01]      | Sep 01  | Sep 09  |            | #530 |       |
 |`06-2.md`|  [AliEl-01]      | Sep 09  | Sep 17 |            |      |       |
