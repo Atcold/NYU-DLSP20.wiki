@@ -73,10 +73,10 @@
 | `13-1.md`   | [Zhabiz Gharibshah](https://github.com/Zhabizgit)                      | 21 Sep 2020           |              |                |  #626    |       |
 | `13-2.md`   | [Atousa Mehregan] | 22 Sept. 2020   |              |                |      |       |
 | `13-3.md`   | [Atousa Mehregan] | 22 Sept. 2020   |              |                |      |       |
-| `14.md`     | [Nikan Doosti Lakhani] | 23 Sept. 2020 |              |                |      |       |
-| `14-1.md`   | [Nikan Doosti Lakhani] | 23 Sept. 2020 |              |                |      |       |
-| `14-2.md`   | [Nikan Doosti Lakhani] | 23 Sept. 2020 |              |                |      |       |
-| `14-3.md`   | [Nikan Doosti Lakhani] | 23 Sept. 2020 |              |                |      |       |
+| `14.md`     | [Nikan Doosti Lakhani] | 23 Sept. 2020 |              |                | #649 |       |
+| `14-1.md`   | [Nikan Doosti Lakhani] | 23 Sept. 2020 |              |                | #649 |       |
+| `14-2.md`   | [Nikan Doosti Lakhani] | 23 Sept. 2020 |              |                | #649 |       |
+| `14-3.md`   | [Nikan Doosti Lakhani] | 23 Sept. 2020 |              |                | #649 |       |
 |  `15.md`         | [Kiana Alikhademi]| 29 Sept. 2020
 <!--
 Translator links: use "[username]: link" format to keep the readability of the table above.
