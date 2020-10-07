@@ -84,11 +84,10 @@ A translation is considered finished once the "Revision Status" indicates "OK".
 | `14-3.md`   | [lbourdois] | OK           |               |
 | `lecture01.sbv`   | [lbourdois]     | WIP (done but before the revision of the English file. Must take into account the revisions when they have been made)          |             |               |
 | `practicum01.sbv` |                 |            |              |                |
-| `lecture02.sbv`   |                 |            |              |                |
+| `lecture02.sbv`   | [lbourdois]     | WIP          |              |                |
 | `practicum02.sbv` |                 |            |              |                |
-| `lecture03.sbv`   | [lbourdois]     | WIP          |              |                |
+| `lecture03.sbv`   | [lbourdois]     | WIP (done but need Yann's opinion for the translation of 2 words)        |              |                |
 | `practicum03.sbv` |                 |            |              |                |
-| `lecture04.sbv`   |                 |            |              |                |
 | `practicum04.sbv` |                 |            |              |                |
 | `lecture05.sbv`   |                 |            |              |                |
 | `practicum05.sbv` |                 |            |              |                |
