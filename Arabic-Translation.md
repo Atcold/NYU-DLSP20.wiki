@@ -49,7 +49,7 @@
 |`07-1.md`|[Raghad Alnouri]| Sep 18|||||
 |`07-2.md`|[Mahmoud Elnaggar]|Sep 18|||||
 |`07-3.md`|[Mahmoud Elnaggar]|Sep 18|||||
-|`08.md`  |[Abderrahmane]|Sep 18|||#650	|Translated|
+|`08.md`  |[Abderrahmane]|Oct 04|||#650	||
 |`08-1.md`|[Mohamed AboTaleb]|Sep 18|||||
 |`08-2.md`|[Mohamed AboTaleb]|Sep 18|||||
 |`08-3.md`|[Mohamed AboTaleb]|Sep 18|||||
