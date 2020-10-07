@@ -128,6 +128,7 @@ Dans le tableau ci-dessus, vous trouverez la liste des fichiers dont la traducti
 
 Les fichiers .sbv correspondent à la traduction des sous titres des vidéos des cours disponibles sur la chaîne YouTube d'Alfredo. 
 A titre d'indication, il faut compter au minimum 4h de travail pour une vidéo d'1h30 (cela peut être plus pour les vidéos techniques où sont développées par exemple, des formules mathématiques ou des concepts poussés). Ayez cela en tête en vous inscrivant ! 
+Attention ! Les sous titres en anglais ont été générés artificiellement. Ils peuvent donc contenir des erreurs. Une vérification manuelle des textes anglais est en cours (voir le wiki Vidéos Caption ou le Slack pour plus d'informations). Avant de traduire, assurez vous que le fichier sbv en question a été vérifié manuellement !
 
 Les fichiers .md correspondent à la traduction des notes de cours prises par les étudiants. Il faut compter environ 1h de travail pour un fichier (hors ceux de présentation du contenu des cours de la semaine qui sont beaucoup plus petits). 
 **Attention !** Pour préserver l’homogénéité de la traduction, il est demandé que pour un fichier donné, le traducteur s'engage à faire tous les autres de la semaine (4 fichiers au total donc). Le temps de travail se compte alors entre 3 et 4h.
@@ -138,6 +139,8 @@ In the table above, you will find the list of files for which the French transla
 
 The `.sbv` files correspond to the translation of the subtitles of the course videos. 
 As an indication, it takes at least 4 hours of work for a 1h30 video (this can be more for technical videos where mathematical formulas are developed for example). Keep this in mind when registering ! 
+**Attention!** English subtitles have been artificially generated. They may therefore contain errors. A manual verification of the English texts is in progress (see the [Caption Videos Wiki](https://github.com/Atcold/pytorch-Deep-Learning/wiki/Video-Captions) or the Slack for more information). Before translating, make sure that the `.sbv`file in question has been manually checked!
+
 
 The `.md` files correspond to the translation of the lecture notes taken by the students. It takes about 1 hour of work for one file (except for those presenting the content of the week's courses, which are much smaller). **Attention!** To preserve the homogeneity of the translation, it is requested that for a given file, the translator commits to do all the others of the week (so 4 files). The working time is then counted between 3 and 4 hours. 
 
@@ -218,7 +221,7 @@ CNN  | ConvNet | Yann is particularly keen to respect this translation
 Convolutional sparse auto-encoder | Auto-encodeur épars convolutif | Yann's choice
 Contrastive | Constrative au féminin, Contrastif au masculin | Yann's choice
 Dropout | Dropout | Yann thought of the term "decimation" but it is already used in signal processing to mean "subsampling".  
-Energy-Based Models | Modèles à base d’énergie | Propos de Yann sur le sujet : Yann on the subject: "Not very satisfying, but I don't have better! "
+Energy-Based Models | Modèles à base d’énergie | Yann on the subject: "Not very satisfying, but I don't have better! "
 Energy based factor graphs | Graphes de facteurs à base d'énergie | Yann's choice
 Embedding | Enchâssement | Used by Yann in his book
 Gated Graph ConvNets | Réseau à rupteur convolutif sur graphe | Yann's choice (it is an invention on his part) 
@@ -234,7 +237,7 @@ Simple Energy-Based Factor Graphs with “Shallow” Factors | Graphes de facteu
 Sparse | Epars | Yann's choice
 Sparsity | Eparsité | Yann's choice
 Spectral graph convolutional neural networks | Réseau convolutif spectral sur graphe | Yann's choice
-SplineGCNs / LapGCNs / CayleyNets / ChebNets / MoNets / GraphSage | SplineGCNs / LapGCNs / CayleyNets / ChebNets / MoNets / GraphSage  | Plus simple de garder les abréviations anglaises.
+SplineGCNs / LapGCNs / CayleyNets / ChebNets / MoNets / GraphSage | SplineGCNs / LapGCNs / CayleyNets / ChebNets / MoNets / GraphSage  | Easier to keep the English abbreviations according to Yann
 Vanilla Spatial GCNs | Graphe ConvNet spatial ordinaire | Yann's choice
 Yann LeCun | Yann Le Cun ou Yann |  For the writing of the family name, the Breton form is adopted. Yann explains in his book why in Anglo-Saxon countries he is obliged to write his surname all attached.  In the notes of the students in English, it is possible to find "Mr Yann LeCun", "Mr LeCun", "Doctor Yann LeCun", "Professor LeCun", etc.  Yann wishes that in these texts, he is simply called Yann.
 
