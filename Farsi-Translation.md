@@ -201,7 +201,7 @@ unsupervised learning | یادگیری بدون نظارت
 visual cortex | کرتکس بینایی
 weight | وزن
 weighted sum | جمع وزن دار
-
+vanish gradient | محوشدگی گرادیان
 
 Term| Explanation
 --- | ---
