@@ -30,10 +30,10 @@
 |`03-3.md` |[Mohamed Adel Musallam]| Aug 27  |              |        |    #586   |       |
 |`lecture03.sbv`  |||||||
 |`practicum03.sbv`|[AliEl-01]|Sep 20|||||
-|`04.md` |[Ahmed Alhassan]| Aug 20  |  Aug 22  |            | #470 |       |
+|`04.md` |[Ahmed Alhassan]| Aug 20  |  Aug 22  |     [Anass Elhoud]        | #470 |       |
 |`04-1.md` |[Ahmed Alhassan]| Aug 20  | Aug 22  |            | #470 |       |
 |`practicum04.sbv`|||||||
-|`05.md` |    [Ala Alsanabani]     | Aug 22  |              |            | #471 |       |
+|`05.md` |    [Ala Alsanabani]     | Aug 22  |    [Anass Elhoud]           |            | #471 |       |
 |`05-2.md` |    [Mohammed Almakki]     | Sep 20  | Sep 29             |            | #640 |       |
 |`05-3.md` |    [Mohammed Almakki]     | Sep 20  | Sep 30             |            |  |       |
 |`05-1.md` |[Wejdan AlOtaibi]     | Aug 21  |              |   [AliEl-01]    |  #588 |       |
