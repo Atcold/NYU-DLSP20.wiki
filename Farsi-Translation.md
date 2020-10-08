@@ -203,7 +203,8 @@ weight | وزن
 weighted sum | جمع وزن دار
 vanish gradient | محوشدگی گرادیان
 cross entropy | آنتروپی متقابل
-stochastic gradient descent | 
+stochastic gradient descent | گرادیان کاهشی تصادفی
+
 Term| Explanation
 --- | ---
 actor critic |
