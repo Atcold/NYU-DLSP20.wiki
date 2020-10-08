@@ -203,12 +203,12 @@ weight | وزن
 weighted sum | جمع وزن دار
 vanish gradient | محوشدگی گرادیان
 cross entropy | آنتروپی متقابل
-
+stochastic gradient descent | 
 Term| Explanation
 --- | ---
 actor critic |
 CNN | شبکه عصبی کانولوشن
-Jigsaw Pretraining | 
+Jigsaw Pretraining | گرادیان کاهشی تصادفی
 GAN |
 GPU |
 ReLU | یکسوساز
