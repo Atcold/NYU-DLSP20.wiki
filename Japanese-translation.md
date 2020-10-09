@@ -97,6 +97,7 @@ Translator links: use "[username]: link" format to keep the readability of the t
 [shiro]: https://github.com/t46
 [tshino]: https://github.com/t-shinozaki
 [Mari]: https://github.com/mt2324
+[Yuya]: https://github.com/yutarochan
 
 # Terminology conventions
 
