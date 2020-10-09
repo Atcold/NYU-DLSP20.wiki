@@ -2,6 +2,13 @@
 1. Please keep forms in alphabetical order.
 -->
 
+# Guidelines for reviewers:
+
+- Try to pick up *all* of the files from the same week. Most of the time, EN files from the same week are homogeneous in writers, topics, and style. We wish to keep the structure consistent also in the [YOUR_LANG] files. Especially if the [YOUR_LANG] translations are authored by different people, try to keep the translation of terms, particularly the technical and mathematical ones, consistent throughout the files.
+- Try to keep the translation of terms consistent with the #Terms table below. If you're unsure about a translation, ask on Slack, have no fear :)
+- After having completed the review, create another Pull Request. Write the PR number in the *Notes* column of the workload distribution, like so "*Reviewed (#000)*". When the PR is approved, write **Review approved** in the same column.
+
+
 # レビュワー向けガイダンス
 
 - 用語については [Terminology conventions](https://github.com/Atcold/pytorch-Deep-Learning/wiki/Japanese-translation#terminology-conventions) を参照してください. もし対訳がまだない場合は新しく書き加えてください. 対訳について議論すべき事項がある場合は Issues か Slack を用いてください.
