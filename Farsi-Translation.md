@@ -152,7 +152,7 @@ ClusterFit |
 clustering | خوشه بندی
 cybernetic |
 deep-learning | یادگیری عمیق
-dropout |
+dropout | برون اندازی
 embedding | نهان سازی
 ensemble | 
 explicit | صریح
