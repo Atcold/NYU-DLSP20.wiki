@@ -99,18 +99,18 @@ Practicum | প্রাক্টিক্যাল কোর্সওয়ার�
 ### Technical
 Term| Translation
 --- | ---
-activation | 
-activation function | 
-adaline | 
-affine transformation | 
-(artificial) neural network |
-autoencoder | 
-autonomous vehicles |
-backpropagation | 
-batch normalization | 
-bias | 
-chain rule |
-computer vision |
+activation | একটিভেশন
+activation function | একটিভেশন ফাংশন
+adaline | অ্যাডালাইন
+affine transformation | অ্যাফাইন ট্রান্সফরমেশন
+(artificial) neural network | আর্টিফিশিয়াল নিউরাল নেটওয়ার্ক
+autoencoder | অটো-এনকোডার
+autonomous vehicles | স্বয়ংক্রিয় যানবাহন
+backpropagation | ব্যাক-প্রোপাগেশন
+batch normalization | ব্যাচ-নরমালাইজেশন
+bias | বায়াস
+chain rule | চেইন রুল
+computer vision | কম্পিউটার ভিশন
 contrast normalization | 
 convolution |
 cost function | 
