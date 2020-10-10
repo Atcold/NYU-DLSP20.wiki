@@ -92,9 +92,9 @@ Translator links: use "[username]: link" format to keep the readability of the t
 ### Non-technical
 Term| Translation
 --- | ---
-Class | 
-Lecture |
-Practicum |
+Class | ক্লাস
+Lecture | লেকচার
+Practicum | প্রাক্টিক্যাল কোর্সওয়ার্ক
 
 ### Technical
 Term| Translation
