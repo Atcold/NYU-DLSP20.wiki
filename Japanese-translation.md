@@ -162,7 +162,7 @@ parameter | パラメーター
 pattern recognition | パターン認識
 perceptron | パーセプトロン
 pooling | プーリング
-practicum | 
+practicum | 実習
 recurrent neural networks | リカレントニューラルネットワーク（再帰的ニューラルネットワーク）
 reflection | 
 regularization | 正則化
