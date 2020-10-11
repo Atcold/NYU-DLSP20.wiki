@@ -17,7 +17,7 @@
 |`01.md`    |   Evgeniy Pak   |   23 Sep 2020   |   25 Sep 2020   |            | #624      |       |
 |`01-1.md`  |   Evgeniy Pak   |   23 Sep 2020   |   24 Sep 2020   |            | #624      |       |
 |`01-2.md`  |   Evgeniy Pak   |   25 Sep 2020   |   05 Oct 2020   |            | #653      |       |
-|`01-3.md`  |   Evgeniy Pak   |   25 Sep 2020   |              |            |       |       |
+|`01-3.md`  |   Evgeniy Pak   |   25 Sep 2020   |   10 Oct 2020   |            | #666      |       |
 | `lecture01.sbv`   |   Evgeniy Pak   |            |              |            |       |       |
 | `practicum01.sbv` |   Evgeniy Pak   |            |              |            |       |       |
 |`02.md`    |             |            |              |            |       |       |
