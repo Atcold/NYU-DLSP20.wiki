@@ -111,22 +111,22 @@ batch normalization | ব্যাচ-নরমালাইজেশন
 bias | বায়াস
 chain rule | চেইন রুল
 computer vision | কম্পিউটার ভিশন
-contrast normalization | 
-convolution |
-cost function | 
-cybernetic | 
-deep-learning | 
-dropout | 
-embedding |
-energy-based model | 
-ensemble | 
-feature | 
-fire (of neuron) | 
-fully connected layer | 
-fully connected network | 
-gradient |
-gradient descent|
-hidden layer |
+contrast normalization | কনট্রাস্ট-নরমালাইজেশন
+convolution | কনভলিউশন
+cost function | কস্ট ফাংশন
+cybernetic | সাইবারনেটিক
+deep-learning | ডিপ-লার্নিং
+dropout | ড্রপ-আউট
+embedding | এমবেডিং
+energy-based model | এনার্জি-বেজড মডেল
+ensemble | এনসেম্বল
+feature | ফিচার
+fire (of neuron) | ফায়ার (নিউরনের)
+fully connected layer | ফুল কানেক্টেড লেয়ার
+fully connected network | ফুল কানেক্টেড নেটওয়ার্ক
+gradient | গ্র্যাডিয়েন্ট
+gradient descent| গ্র্যাডিয়েন্ট-ডিসেন্ট
+hidden layer | হিডেন-লেয়ার
 hierarchical representation | 
 image classification | 
 image segmentation | 
