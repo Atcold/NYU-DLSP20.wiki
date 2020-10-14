@@ -41,7 +41,7 @@
 |`04.md`    | [Yuya]      | 2020/10/09 |              |            |
 |`04-1.md`  | [Yuya]      | 2020/10/09 |              |            |
 | `practicum04.sbv` |     |            |              |            |
-|`05.md`    |             |            |              |            |
+|`05.md`    | [Nariaki]   | 2020/10/20 |              |            |
 |`05-1.md`  |             |            |              |            |
 |`05-2.md`  |             |            |              |            |
 |`05-3.md`  |             |            |              |            |
@@ -98,6 +98,7 @@ Translator links: use "[username]: link" format to keep the readability of the t
 [tshino]: https://github.com/t-shinozaki
 [Mari]: https://github.com/mt2324
 [Yuya]: https://github.com/yutarochan
+[Nariaki]: https://github.com/kiitaamuuraa/
 
 # Terminology conventions
 
