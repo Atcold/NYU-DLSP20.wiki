@@ -159,6 +159,7 @@ Learning rate | معدل التعلم
 Linear interpolation | الإستيفاء الخطي
 Linear transformations | التحويلات الخطية
 Loss | مقدار الخسارة
+Margin | هامش
 Mask | غطاء
 Mini-batching | التحزيم الصغير 
 Minima | الحدود الدنيا
