@@ -12,8 +12,8 @@
 
 | File name | Translator  | Start date | Publish date | Reviewers  |  PR   | Notes |
 |:----------|:----------- | :--------- | :----------- |:-------    | :-----| :-----|
-|`README.md`|             |            |              |            |       |       |
-|`index.md` |             |            |              |            |       |       |
+|`README.md`|[Taniya Seth](https://www.github.com/CodTan)|October 17|            |       |       |
+|`index.md` |[Taniya Seth](https://www.github.com/CodTan)|October 17|              |            |       |       |
 |`01.md`    |             |            |              |            |       |       |
 |`01-1.md`  |             |            |              |            |       |       |
 |`01-2.md`  |             |            |              |            |       |       |
