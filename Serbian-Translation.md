@@ -12,12 +12,12 @@
 
 | File name | Translator  | Start date | Publish date | Reviewers  |  PR   | Notes |
 |:----------|:----------- | :--------- | :----------- |:-------    | :-----| :-----|
-|`README.md`|             |            |              |            |       |       |
-|`index.md` |             |            |              |            |       |       |
-|`01.md`    |             |            |              |            |       |       |
-|`01-1.md`  |             |            |              |            |       |       |
-|`01-2.md`  |             |            |              |            |       |       |
-|`01-3.md`  |             |            |              |            |       |       |
+|`README.md`| Ema Pajić   |17.10.2020. |              |            |       |       |
+|`index.md` | Ema Pajić   |17.10.2020. |              |            |       |       |
+|`01.md`    | Ema Pajić   |17.10.2020. |              |            |       |       |
+|`01-1.md`  | Ema Pajić   |            |              |            |       |       |
+|`01-2.md`  | Ema Pajić   |            |              |            |       |       |
+|`01-3.md`  | Ema Pajić   |            |              |            |       |       |
 | `lecture01.sbv`   |             |            |              |            |       |       |
 | `practicum01.sbv` |             |            |              |            |       |       |
 |`02.md`    |             |            |              |            |       |       |
@@ -92,88 +92,89 @@ Translator links: use "[username]: link" format to keep the readability of the t
 ### Non-technical
 Term| Translation
 --- | ---
-Class | 
-Lecture |
-Practicum |
+Class | Čas
+Lecture | Lekcija
+Practicum | Praktikum
 
 ### Technical
 Term| Translation
 --- | ---
-activation | 
-activation function | 
+activation | aktivacija
+activation function | aktivaciona funkcija
 adaline | 
-affine transformation | 
-(artificial) neural network |
-autoencoder | 
-autonomous vehicles |
-backpropagation | 
-batch normalization | 
-bias | 
-chain rule |
-computer vision |
+affine transformation | afina transformacija
+(artificial) neural network | neuronska mreža
+autoencoder | autoenkoder
+autonomous vehicles | autonomna vozila
+backpropagation | propagacija unazad
+batch normalization | unutrašnja standardizacija (Prevod ne odgovara bukvalno izvornom terminu, ali izvorni termin ne odgovara onome
+što označava - Mladen Nikolić, Anđelka Zečević - knjiga)
+bias | pristrasnost
+chain rule | lančano pravilo
+computer vision | kompjuterska vizija
 contrast normalization | 
-convolution |
-cost function | 
-cybernetic | 
-deep-learning | 
-dropout | 
-embedding |
-energy-based model | 
-ensemble | 
-feature | 
+convolution | konvolucija
+cost function | funkcija cene
+cybernetic | kibernetički
+deep-learning | duboko učenje
+dropout | regularizacija izostavljanjem
+embedding | ugrađivanje
+energy-based model | model zasnovan na energiji
+ensemble | ansambl
+feature | atribut
 fire (of neuron) | 
-fully connected layer | 
-fully connected network | 
-gradient |
-gradient descent|
-hidden layer |
-hierarchical representation | 
-image classification | 
-image segmentation | 
-inference | 
-Jacobian matrix | 
+fully connected layer | potpuno povezani sloj
+fully connected network | potpuno povezane mreže
+gradient | gradijent
+gradient descent| gradijentni spust
+hidden layer | skriveni slor
+hierarchical representation | hijerarhijska reprezentacija  
+image classification | klasifikacija slike
+image segmentation | segmentacija slike
+inference | zaključak
+Jacobian matrix | Jakobijan 
 Jupyter Notebook | 
-label | 
-lane tracking | 
-latent space | 
-layer |
-layers | 
-lecture part A| 
-logistic regression | 
-loss function | 
-Nash equilibrium | 
-natural language understanding |
-natural language processing | 
-nearest neighbor |
-non-maximum suppression |
-norm | 
-object detection |
+label | labela
+lane tracking | praćenje linije
+latent space | latentni prostor
+layer | sloj
+layers | slojevi
+lecture part A | deo lekcije A
+logistic regression | logistička regresija
+loss function | funkcija gubitka
+Nash equilibrium | Nešov ekvilibrijum
+natural language understanding | razumevanje prirodnih jezika
+natural language processing | obrada prirodnih jezika
+nearest neighbor | najbliži sused
+non-maximum suppression | 
+norm | norma
+object detection | detekcija objekta
 one-hot | 
-parameter | 
-pattern recognition | 
-perceptron | 
-pooling | 
-practicum | 
-recurrent neural networks | 
-reflection | 
-regularization |
-rotation | 
-scaling | 
-self-supervised learning |
-scalar | 
-semantic segmentation | 
+parameter | parametar
+pattern recognition | prepoznavanje oblika
+perceptron | perceptron
+pooling layer | sloj agregacije
+practicum | praktikum
+recurrent neural networks | rekurentna neuronska mreža
+reflection | reflekcija
+regularization | regularizacija
+rotation | rotacija
+scaling | skaliranje
+self-supervised learning | samonadgledano učenje
+scalar | skalar
+semantic segmentation | semantička segmentacija
 shearing | 
 softmax, soft (arg)max | 
-speech recognition |
-stochastic gradient descent | 
-supervised learning | 
-tensor |
-translation | 
-trajectory | 
-unsupervised learning |
-visual cortex |
-weight | 
-weighted sum |
+speech recognition | prepoznavanje govora
+stochastic gradient descent | stohastički gradijentni spust
+supervised learning | nadgledano učenje
+tensor | tenzor
+translation | translacija
+trajectory | putanja
+unsupervised learning | nenadgledano učenje
+visual cortex | vizualni korteks
+weight | težina
+weighted sum | težinska suma
 
 ## Do not translate
 
