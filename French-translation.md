@@ -93,11 +93,11 @@ A translation is considered finished once the "Revision Status" indicates "OK".
 | `practicum05.sbv` |                 |            |              |                |
 | `lecture06.sbv`   | [lbourdois]     | WIP (done but need Yann's opinion for the translation of few words)     |              |                |
 | `practicum06.sbv` |                 |            |              |                |
-| `lecture07.sbv`   |                 |            |              |                |
+| `lecture07.sbv`   |                 | WIP (done but need Yann's opinion for the translation of few words)     |              |                |
 | `practicum07.sbv` |                 |            |              |                |
 | `lecture08.sbv`   |                 |            |              |                |
 | `practicum08.sbv` |                 |            |              |                |
-| `lecture09.sbv`   |                 |            |              |                |
+| `lecture09.sbv`   |                 | WIP (done but need Yann's opinion for the translation of few words)     |              |                |
 | `practicum09.sbv` |                 |            |              |                |
 | `lecture10.sbv`   |                 |            |              |                |
 | `practicum10.sbv` |                 |            |              |                |
