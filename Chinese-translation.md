@@ -13,7 +13,7 @@
 |`01-2.md`  |[jiqihumanR]         ||[x]|[lejinghu]  |
 |`01-3.md`  |[titusjgr]           ||[x]|[Lin]       |
 |`lecture01.sbv`  
-|`practicum01.sbv`|[Jonathan Sum]||||
+|`practicum01.sbv`|||||
 |`02.md`    |[Matt]               ||[x]|[Yusu]      |
 |`02-1.md`  |[eric]               ||[x]|[Mingyang]  |
 |`02-2.md`  |[titusjgr]           ||[x]|[Shengkun Tang]|
