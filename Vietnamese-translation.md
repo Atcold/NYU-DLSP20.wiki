@@ -18,3 +18,4 @@
 |[01.md](https://github.com/JohnsonNguyen1820/pytorch-Deep-Learning/blob/patch-1/docs/vi/Tu%E1%BA%A7n%2001/01.md) | [Huynh Nguyen](https://twitter.com/NguynTnHuynh1)     | Sept 16, 2020     | Sept 20, 2020  |:-------    |:---- |:----- |
 |[01-1.md](https://github.com/JohnsonNguyen1820/pytorch-Deep-Learning/blob/patch-1/docs/vi/Tu%E1%BA%A7n%2001/01.md) | [Huynh Nguyen](https://twitter.com/NguynTnHuynh1)     | Oct 01, 2020     | Oct 15, 2020  |:-------    |:---- |:----- |
 |[01-2.md](https://github.com/JohnsonNguyen1820/pytorch-Deep-Learning/blob/patch-1/docs/vi/Tu%E1%BA%A7n%2001/01.md) | [Huynh Nguyen](https://twitter.com/NguynTnHuynh1)     | Oct 15, 2020     | Oct 15, 2020  |:-------    |:---- |:----- |
+|[01-3.md]() | [Huynh Nguyen](https://twitter.com/NguynTnHuynh1)     | Oct 21, 2020     | Oct ??, 2020  |:-------    |:---- |:----- |
