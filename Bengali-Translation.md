@@ -12,8 +12,8 @@
 
 | File name | Translator  | Start date | Publish date | Reviewers  |  PR   | Notes |
 |:----------|:----------- | :--------- | :----------- |:-------    | :-----| :-----|
-|`README.md`|[Taniya Seth](https://www.github.com/CodTan)|October 17|            |       |       |
-|`index.md` |[Taniya Seth](https://www.github.com/CodTan)|October 17|              |            |       |       |
+|`README.md`|[Taniya Seth](https://www.github.com/CodTan)|October 17|October 23|       |[#677](https://github.com/Atcold/pytorch-Deep-Learning/pull/677)|
+|`index.md` |[Taniya Seth](https://www.github.com/CodTan)|October 17|October 23|            |[#677](https://github.com/Atcold/pytorch-Deep-Learning/pull/677)|       |
 |`01.md`    |             |            |              |            |       |       |
 |`01-1.md`  |             |            |              |            |       |       |
 |`01-2.md`  |             |            |              |            |       |       |
