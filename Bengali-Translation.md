@@ -137,40 +137,40 @@ label | লেবেল
 lane tracking | লেন ট্র্যাকিং
 latent space | ল্যাটেন্ট স্পেস
 layer | লেয়ার
-layers | লেয়ার্স
+layers | লেয়ারস
 lecture part A| লেকচার পার্ট এ
 logistic regression | লজিস্টিক রিগ্রেশন
-loss function | লস ফাঙ্কশন
+loss function | লস ফাংশন
 Nash equilibrium | ন্যাশ ইকুইলিব্রিয়াম
-natural language understanding | ন্যাচারাল ল্যাংগুয়েজ আন্ডারস্টেন্ডিং
+natural language understanding | ন্যাচারাল ল্যাংগুয়েজ আন্ডারস্ট্যান্ডিং
 natural language processing | ন্যাচারাল ল্যাংগুয়েজ প্রোসেসিং
 nearest neighbor | নিয়ারেস্ট নেইবার
 non-maximum suppression | নন-ম্যাক্সিমাম সাপ্রেশন
 norm | নর্ম
-object detection | অব্জেক্ট ডিটেকশন
-one-hot | উয়ান-হট
+object detection | অবজেক্ট ডিটেকশন
+one-hot | ওয়ান-হট
 parameter | প্যারামিটার
-pattern recognition | প্যাটার্ন রিকগ্নিশন
-perceptron | পার্সেপ্ট্রন
+pattern recognition | প্যাটার্ন রিকগনিশন
+perceptron | পারসেপট্রন
 pooling | পুলিং
 practicum | প্র্যাক্টিকাম
-recurrent neural networks | রেকার্রেন্ট নিউরাল নেটওয়ার্ক্স
+recurrent neural networks | রিকারেন্ট নিউরাল নেটওয়ার্ক
 reflection | রিফ্লেকশন
 regularization | রেগুলারাইজেশন
 rotation | রোটেশন
 scaling | স্কেলিং
-self-supervised learning | সেল্ফ-সুপারভাইজ্ড লার্নিং
+self-supervised learning | সেল্ফ-সুপারভাইজড লার্নিং
 scalar | স্কেলার
 semantic segmentation | সেমান্টিক সেগমেন্টেশন
 shearing | শিয়ারিং
 softmax, soft (arg)max | সফ্টম্যাক্স, সফ্ট (আর্গ)ম্যাক্স
-speech recognition | স্পীচ রিকগ্নিশন
+speech recognition | স্পীচ রিকগনিশন
 stochastic gradient descent | স্টোকাস্টিক গ্রেডিয়েন্ট ডিসেন্ট
-supervised learning | সুপারভাইজ্ড লার্নিং
-tensor | টেনসার
+supervised learning | সুপারভাইজড লার্নিং
+tensor | টেনসর
 translation | ট্রান্সলেশন
 trajectory | ট্র্যাজেক্টরি
-unsupervised learning | আনসুপারভাইজ্ড লার্নিং
+unsupervised learning | আন-সুপারভাইজড লার্নিং
 visual cortex | ভিজুয়াল কর্টেক্স
 weight | ওয়েট
 weighted sum | ওয়েটেড সাম
