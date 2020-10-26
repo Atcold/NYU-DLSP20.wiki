@@ -76,8 +76,8 @@ A translation is considered finished once the "Revision Status" indicates "OK".
 | `12-3.md`   | [lbourdois] | OK           |             |               |
 | `13.md`     | [lbourdois] | OK           |             |               |
 | `13-1.md`   | [lbourdois] | OK           |             |               |
-| `13-2.md`   | [lbourdois] | WIP          |             |               |
-| `13-3.md`   | [lbourdois] | WIP          |             |               |
+| `13-2.md`   | [lbourdois] | OK           |             |               |
+| `13-3.md`   | [lbourdois] | OK           |             |               |
 | `14.md`     | [lbourdois] | OK           |             |               |
 | `14-1.md`   | [lbourdois] | OK           |             |               |
 | `14-2.md`   | [lbourdois] | OK           |             |               |
@@ -95,7 +95,7 @@ A translation is considered finished once the "Revision Status" indicates "OK".
 | `practicum06.sbv` |                 |            |              |                |
 | `lecture07.sbv`   |                 | WIP (done but need Yann's opinion for the translation of few words)     |              |                |
 | `practicum07.sbv` |                 |            |              |                |
-| `lecture08.sbv`   |                 |            |              |                |
+| `lecture08.sbv`   |                 | WIP (done but need Yann's opinion for the translation of few words)     |              |                |
 | `practicum08.sbv` |                 |            |              |                |
 | `lecture09.sbv`   |                 | WIP (done but need Yann's opinion for the translation of few words)     |              |                |
 | `practicum09.sbv` |                 |            |              |                |
