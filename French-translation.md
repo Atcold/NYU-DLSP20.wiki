@@ -84,26 +84,26 @@ A translation is considered finished once the "Revision Status" indicates "OK".
 | `14-3.md`   | [lbourdois] | OK           |               |
 | `lecture01.sbv`   | [lbourdois]     | WIP (done but need to be check when corrections of English file will be available) |             |              |
 | `practicum01.sbv` |                 |            |              |                |
-| `lecture02.sbv`   | [lbourdois]     | WIP        |              |                |
+| `lecture02.sbv`   |                 |            |              |                |
 | `practicum02.sbv` |                 |            |              |                |
-| `lecture03.sbv`   | [lbourdois]     | WIP (done but need Yann's opinion for the translation of few words)     |              |                |
+| `lecture03.sbv`   | [lbourdois]     | WIP (done need to be add online)     |              |                |
 | `practicum03.sbv` |                 |            |              |                |
 | `practicum04.sbv` |                 |            |              |                |
 | `lecture05.sbv`   |                 |            |              |                |
 | `practicum05.sbv` |                 |            |              |                |
-| `lecture06.sbv`   | [lbourdois]     | WIP (done but need Yann's opinion for the translation of few words)     |              |                |
+| `lecture06.sbv`   | [lbourdois]     | WIP (done need to be add online)        |              |                |
 | `practicum06.sbv` |                 |            |              |                |
-| `lecture07.sbv`   |                 | WIP (done but need Yann's opinion for the translation of few words)     |              |                |
+| `lecture07.sbv`   | [lbourdois]     | WIP (done need to be add online)         |              |                |
 | `practicum07.sbv` |                 |            |              |                |
-| `lecture08.sbv`   |                 | WIP (done but need Yann's opinion for the translation of few words)     |              |                |
+| `lecture08.sbv`   | [lbourdois]     | WIP (done but need Yann's opinion for the translation of few words)     |              |                |
 | `practicum08.sbv` |                 |            |              |                |
-| `lecture09.sbv`   |                 | WIP (done but need Yann's opinion for the translation of few words)     |              |                |
+| `lecture09.sbv`   | [lbourdois]     | WIP (done need to be add online)    |              |                |
 | `practicum09.sbv` |                 |            |              |                |
-| `lecture10.sbv`   |                 |            |              |                |
+| `lecture10.sbv`   | [lbourdois]     |  WIP       |              |                |
 | `practicum10.sbv` |                 |            |              |                |
-| `lecture11.sbv`   |                 |            |              |                |
+| `lecture11.sbv`   | [lbourdois]     |  WIP       |              |                |
 | `practicum11.sbv` |                 |            |              |                |
-| `lecture12.sbv`   |                 |            |              |                |
+| `lecture12.sbv`   | [lbourdois]     |  WIP       |              |                |
 | `practicum12.sbv` |                 |            |              |                |
 | `lecture13.sbv`   |                 |            |              |                |
 | `practicum13.sbv` |                 |            |              |                |
