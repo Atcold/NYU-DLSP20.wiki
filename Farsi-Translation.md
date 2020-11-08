@@ -82,6 +82,7 @@
 Translator links: use "[username]: link" format to keep the readability of the table above.
 e.g.
 -->
+[Mina Faridi]:https://github.com/mina-faridi
 [xcastilla]:https://github.com/xcastilla
 [Koorosh Moslemi]:https://github.com/KooroshMoslemi
 [Reza Tavasoli]:https://github.com/tavasolireza
