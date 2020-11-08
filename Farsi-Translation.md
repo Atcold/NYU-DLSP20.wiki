@@ -24,8 +24,8 @@
 | `02-1.md`   | [Nahal Mirzaie](https://github.com/mirzanahal)                      | 19 September           |              |                |      |       |
 | `02-2.md`   |[Zahra Hosseini](https://github.com/zahrahosseini99) | 30 Sept. 2020           |              | [Mehrdad Mohammadian] |  #664    |       |
 | `02-3.md`   |[Zahra Hosseini](https://github.com/zahrahosseini99) | 30 Sept. 2020           |              | [Mehrdad Mohammadian] |      |       |
-| `lecture02.sbv`   |  |  |              |                |      |       |
-| `practicum02.sbv` |     |  |              |                |      |       |
+| `lecture02.sbv`   | [Mina Faridi] |  |              |                |      |       |
+| `practicum02.sbv` | [Mina Faridi] |  |              |                |      |       |
 | `03.md`     |   [Puria Azadi]       |       30 Sept. 2020     |              |                |      |       |
 | `03-1.md`   |    [Hamed RahmaniKhezri]      |  29 Sept. 2020          |              | [Azadeh Hashemi] |      |       |
 | `03-2.md`   |   [Puria Azadi]       |     30 Sept. 2020        |              |                |      |       |
