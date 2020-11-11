@@ -51,7 +51,7 @@
 | `07-3.md`   |  [Anis Zahedifard](https://github.com/Rezvious)    |   23 Sept. 2020        |              |                |      |       |
 | `08.md`     | [Maryam Khakpour] | 20 Sep         | 26 Oct       |  [Isaac Kargar]   |      |       |
 | `08-1.md`   | [Maryam Khakpour] | 20 Sep         | 27 Oct       |  [Isaac Kargar]   |      |       |
-| `08-2.md`   | [Maryam Khakpour] | 20 Sep         |              |  [Isaac Kargar]   |      |       |
+| `08-2.md`   | [Maryam Khakpour] | 20 Sep         | 11 Nov       |  [Isaac Kargar]   |      |       |
 | `08-3.md`   | [Maryam Khakpour] | 20 Sep         |              |  [Isaac Kargar]   |      |       |
 | `09.md`     | [Seyed Mohammad Mousavi] | September 19  |              |                |      |       |
 | `09-1.md`   | [Seyed Mohammad Mousavi] | September 19  |              |                |      |       |
