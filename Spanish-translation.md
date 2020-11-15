@@ -34,7 +34,7 @@
 | `practicum03.sbv` |                 |            |              |                |      |       |
 | `04.md`     | [Manuel Piñar-Molina] | March 25   | Mar 26       | [ccaballeroh]  | #585 |Review approved|
 | `04-1.md`   | [Manuel Piñar-Molina] | March 25   | Mar 26       | [ccaballeroh]  | #585 |Review approved|
-| `practicum04.sbv` | [mvcaro]        | Sept 19    |              |                |      |       |
+| `practicum04.sbv` | [mvcaro]        | Nov 15     |              |                |      |       |
 | `05.md`     | [LecJackS]            | March 25   | Mar 25       |                |      |       |
 | `05-1.md`   | [LecJackS]            | March 25   | Mar 25       |                |      |       |
 | `05-2.md`   | [Mauricio Oliveto]    | March 25   | Mar 27       |                |      |       |
