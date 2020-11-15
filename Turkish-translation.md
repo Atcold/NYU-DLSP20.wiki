@@ -45,7 +45,7 @@ En çok kullanılan kelimeler ve uygun Türkçe karşılıkları buraya eklenebi
 |`08-1.md`  | [Emir]              |June 17     |              |[yigit]     |#367  |reviewed (#373)      |
 |`08-2.md`  | [Emir]              |June 17     |              |[yigit]     |#368  |reviewed (#376)      |
 |`08-3.md`  | [Cihan]             |June 15     | June 16      |[Emir]      |#357  |reviewed (#396)       |
-|`09.md`    | [M.Selim]           |November 15 | November 15  |            |      |       |
+|`09.md`    | [M.Selim]           |November 15 | November 15  |            |#691  |       |
 |`09-1.md`  | [Bera]              |June 12     | June 29      |            |#391  |       |
 |`09-2.md`  | [Emir]              |June 18     |              |            |#370  |       |
 |`09-3.md`  | [Emir]              |June 18     |              |[yigit]     |#369  |reviewed (#380)      |
