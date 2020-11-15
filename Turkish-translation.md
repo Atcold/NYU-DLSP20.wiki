@@ -14,7 +14,7 @@ En çok kullanılan kelimeler ve uygun Türkçe karşılıkları buraya eklenebi
 |`pra01.sbv`|                     |            |              |            |      |       |
 |`02.md`    | [İrem]              |August 7    | September 12 |            |      | merged(#506) |
 |`02-1.md`  | [İrem]              |August 5    | September 12 |            |      | merged(#506) |             
-|`02-2.md`  | [M.Selim]           |June 13     |              |            |      |       |
+|`02-2.md`  | [M.Selim]           |November 15 |              |            |      |       |
 |`02-3.md`  | [M.Selim]           |June 14     |              |            |      |       |
 |`lec02.sbv`|                     |            |              |            |      |       |
 |`pra02.sbv`|                     |            |              |            |      |       |
