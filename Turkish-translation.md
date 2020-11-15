@@ -4,10 +4,10 @@ En çok kullanılan kelimeler ve uygun Türkçe karşılıkları buraya eklenebi
 
 | File name | Translate           | Start Date | Publish Date | Reviewers  | PR   | Notes |
 |:----------|:-----------         |:-----------|:-----------  |:-------    |:---- |:----- |
-|`README.md`| [Bera]              |June 11     |  June 12     | [M.Selim]  | #344 |       |
-|`index.md` | [Murat]             |June 12     |  June 13     | [M.Selim]  | #348 |       |    
-|`01.md`    | [Murat]             |June 12     |  June 13     | [M.Selim]  | #348 |       |
-|`01-1.md`  | [yigit]             |June 12     |              | [M.Selim]  | #364 |       |
+|`README.md`| [Bera]              |June 11     |  June 12     |  | #344 |       |
+|`index.md` | [Murat]             |June 12     |  June 13     |  | #348 |       |    
+|`01.md`    | [Murat]             |June 12     |  June 13     |  | #348 |       |
+|`01-1.md`  | [yigit]             |June 12     |              |  | #364 |       |
 |`01-2.md`  | [Tuğba]             |September 9 |September 11  | [yigit]    |      |       |
 |`01-3.md`  | [Tuğba]             |September 9 |              | [yigit]    |      |       |
 |`lec01.sbv`|                     |            |              |            |      |       |
