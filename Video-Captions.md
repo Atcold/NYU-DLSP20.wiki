@@ -35,7 +35,7 @@ If you have questions, feel free to ask in the #general channel in Slack.
 | [Lecture 9]    | [Saba Amiri]           | Sep 22     | Sep 22       | [Kiana Alikhademi]   |
 | [Practicum 9]  |                        |            |              |                      |
 | [Lecture 10]   | [mvcaro]               | Sept 24    | Oct 5        |                      |
-| [Practicum 10] | [mvcaro]               | Sept 24    | Nov 15       |                      |
+| [Practicum 10] | [mvcaro]               | Oct 5      | Nov 15       |                      |
 | [Lecture 11]   | [Fatemeh Faal]         | Sept 25    |              |                      |
 | [Practicum 11] |                        |            |              |                      |
 | [Lecture 12]   | [Alireza Bayat Makou]  | Sep 27     | Sep 30       | [Mahtab Sarvmaili]   |
