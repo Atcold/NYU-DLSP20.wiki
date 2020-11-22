@@ -15,7 +15,7 @@ En çok kullanılan kelimeler ve uygun Türkçe karşılıkları buraya eklenebi
 |`02.md`    | [İrem]              |August 7    | September 12 |            |      | merged(#506) |
 |`02-1.md`  | [İrem]              |August 5    | September 12 |            |      | merged(#506) |             
 |`02-2.md`  | [M.Selim]           |November 15 | November 15  |            | #691 |       |
-|`02-3.md`  | [M.Selim]           |June 14     |              |            |      |       |
+|`02-3.md`  | [M.Selim]           |November 15 | November 23  |            | #691   |       |
 |`lec02.sbv`|                     |            |              |            |      |       |
 |`pra02.sbv`|                     |            |              |            |      |       |
 |`03.md`    | [Meva]              |June 12     |  June 12     | [Emir]     |#345  |reviewed (#366)  |
@@ -173,7 +173,7 @@ overfitting | aşırı öğrenme
 padding | dolgulama
 pattern recognition | 
 pooling | örnekleme
-reflection |
+reflection | yansıma
 recognition | tanıma
 regularization | düzenlileştirme
 rotation | 
@@ -187,7 +187,7 @@ sparse | seyrek
 spatial | uzamsal
 speech recognition | 
 stochastic gradient ascent/descent | stokastik gradyan çıkışı/inişi
-structured prediction |
+structured prediction | yapısal tahmin
 supervised learning | denetimli öğrenme
 template matching | şablon eşleştirme
 tensor | tensör
@@ -195,7 +195,7 @@ translation | öteleme
 transformer | dönüştürücü
 trajectory |
 unsupervised learning | denetimsiz öğrenme
-upsampling | 
+upsampling | üst örneklemleme
 variational inference | 
 visual cortex | görme korteksi 
 weight | ağırlık
