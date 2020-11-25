@@ -59,8 +59,8 @@
 |`10-3.md`  |[SeungHeon]          | August 26  |              |            |
 |`11.md`    |[Jinwoo]             | July 18    |August 23     |[Gio]       |
 |`11-1.md`  |[Jinwoo]             | August 18  | September 19 |[Gio]       |
-|`11-2.md`  |[Choong Hee]         |September 5 | September 29 |[SeungHeon] |
-|`11-3.md`  |[Choong Hee]         |September 5 | September 29 |[SeungHeon] |
+|`11-2.md`  |[Choong Hee]         |September 5 | November 25  |[Gio] |
+|`11-3.md`  |[Choong Hee]         |September 5 | November 25  |[Gio] |
 |`12.md`    |[Jieun]              | July 18    |August 23     |[Gio]       |
 |`12-1.md`  |[Jieun]              | July 18    |August 23     |[Gio]       |
 |`12-2.md`  |[Jieun]              | July 21    |August 23     |[Gio]       |
