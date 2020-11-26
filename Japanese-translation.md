@@ -81,8 +81,8 @@
 |`13-3.md`  |             |            |              |            |
 |`14.md`    |             |            |              |            |
 |`14-1.md`  | [shiro]     | 2020/08/14 |              |            |
-|`14-2.md`  |             |            |              |            |
-|`14-3.md`  |             |            |              |            |
+|`14-2.md`  | [shiro]     | 2020/08/14 |              |            |
+|`14-3.md`  | [shiro]     | 2020/08/14 |              |            |
 
 <!--
 Translator links: use "[username]: link" format to keep the readability of the table above.
