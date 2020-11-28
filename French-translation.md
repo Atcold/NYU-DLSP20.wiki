@@ -84,12 +84,12 @@ A translation is considered finished once the "Revision Status" indicates "OK".
 | `14-3.md`   | [lbourdois] | OK           |               |
 | `lecture01.sbv`   | [lbourdois]     | WIP (done but need to be check when corrections of English file will be available) |             |              |
 | `practicum01.sbv` |                 |            |              |                |
-| `lecture02.sbv`   |                 |            |              |                |
+| `lecture02.sbv`   |                 | WIP (done but need to be check when corrections of English file will be available)|              |              |
 | `practicum02.sbv` |                 |            |              |                |
 | `lecture03.sbv`   | [lbourdois]     | WIP (done need to be add online)     |              |                |
 | `practicum03.sbv` |                 |            |              |                |
 | `practicum04.sbv` |                 |            |              |                |
-| `lecture05.sbv`   |                 |            |              |                |
+| `lecture05.sbv`   |                 | WIP        |              |                |
 | `practicum05.sbv` |                 |            |              |                |
 | `lecture06.sbv`   | [lbourdois]     | WIP (done need to be add online)        |              |                |
 | `practicum06.sbv` |                 |            |              |                |
@@ -99,11 +99,11 @@ A translation is considered finished once the "Revision Status" indicates "OK".
 | `practicum08.sbv` |                 |            |              |                |
 | `lecture09.sbv`   | [lbourdois]     | WIP (done need to be add online)    |              |                |
 | `practicum09.sbv` |                 |            |              |                |
-| `lecture10.sbv`   | [lbourdois]     |  WIP       |              |                |
+| `lecture10.sbv`   | [lbourdois]     | WIP (done but need Yann's opinion for the translation of few words)     |              |                |
 | `practicum10.sbv` |                 |            |              |                |
 | `lecture11.sbv`   | [lbourdois]     |  WIP       |              |                |
 | `practicum11.sbv` |                 |            |              |                |
-| `lecture12.sbv`   | [lbourdois]     |  WIP       |              |                |
+| `lecture12.sbv`   | [lbourdois]     |  WIP (done but need Yann's opinion for the translation of few words)    |              |                |
 | `practicum12.sbv` |                 |            |              |                |
 | `lecture13.sbv`   |                 |            |              |                |
 | `practicum13.sbv` |                 |            |              |                |
@@ -239,9 +239,5 @@ Spectral graph convolutional neural networks | Réseau convolutif spectral sur g
 SplineGCNs / LapGCNs / CayleyNets / ChebNets / MoNets / GraphSage | SplineGCNs / LapGCNs / CayleyNets / ChebNets / MoNets / GraphSage  | Easier to keep the English abbreviations according to Yann
 Vanilla Spatial GCNs | Graphe ConvNet spatial ordinaire | Yann's choice
 Yann LeCun | Yann Le Cun ou Yann |  For the writing of the family name, the Breton form is adopted. Yann explains in his book why in Anglo-Saxon countries he is obliged to write his surname all attached.  In the notes of the students in English, it is possible to find "Mr Yann LeCun", "Mr LeCun", "Doctor Yann LeCun", "Professor LeCun", etc.  Yann wishes that in these texts, he is simply called Yann.
-
-
-
-
 
 
