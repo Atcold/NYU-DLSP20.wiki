@@ -50,6 +50,7 @@
 |`05-3.md`  |             |            |              |            |
 | `lecture05.sbv`   |     |            |              |            |
 | `practicum05.sbv` |     |            |              |            |
+|`05.md`    | Jesmer Wong | 2020/10/15 |              |            |
 |`05-1.md`  | Jesmer Wong | 2020/10/15 |              |            |
 |`05-2.md`  | Jesmer Wong | 2020/10/15 |              |            |
 |`05-3.md`  | Jesmer Wong | 2020/10/15 |              |            |
