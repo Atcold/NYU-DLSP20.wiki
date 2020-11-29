@@ -41,12 +41,20 @@
 |`04.md`    | [Yuya]      | 2020/10/09 |              |            |
 |`04-1.md`  | [Yuya]      | 2020/10/09 |              |            |
 | `practicum04.sbv` |     |            |              |            |
+|`04.md`    | Jesmer Wong | 2020/10/15 |              |            |
+|`04-1.md`  | Jesmer Wong | 2020/10/15 |              |            |
+| `practicum04.sbv` | Jesmer Wong |            |              |            |
 |`05.md`    | [Nariaki]   | 2020/10/20 |              |            |
 |`05-1.md`  |             |            |              |            |
 |`05-2.md`  |             |            |              |            |
 |`05-3.md`  |             |            |              |            |
 | `lecture05.sbv`   |     |            |              |            |
 | `practicum05.sbv` |     |            |              |            |
+|`05-1.md`  | Jesmer Wong | 2020/10/15 |              |            |
+|`05-2.md`  | Jesmer Wong | 2020/10/15 |              |            |
+|`05-3.md`  | Jesmer Wong | 2020/10/15 |              |            |
+| `lecture05.sbv`   | Jesmer Wong | 2020/10/15 |              |            |
+| `practicum05.sbv` | Jesmer Wong | 2020/10/15 |              |            |
 |`06.md`    | [Mari]      | 2020/08/13 |              |            |
 |`06-1.md`  | [shiro]     | 2020/11/28 |              |            |
 |`06-2.md`  | [shiro]     | 2020/11/28 |              |            |
