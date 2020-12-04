@@ -119,7 +119,7 @@ Translator links: use "[username]: link" format to keep the readability of the t
 # Terminology conventions
 
 ## Rules
-
+訳を丁寧語に統一します（2020/12/04）
 
 ## Terms
 
