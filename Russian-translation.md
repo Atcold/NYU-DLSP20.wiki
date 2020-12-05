@@ -67,7 +67,7 @@
 |`11-3.md`  |             |            |              |            |       |       |
 |`12.md`    |    Evgeniy Pak         |   28 Nov 2020        |     03 Dec 2020        |            |  #703    |       |
 |`12-1.md`  |    Evgeniy Pak         |   01 Dec 2020        |     03 Dec 2020        |            |  #703    |       |
-|`12-2.md`  |    Evgeniy Pak         |   04 Dec 2020        |    04 Dec 2020         |            |  #703    |       |
+|`12-2.md`  |    Evgeniy Pak         |   03 Dec 2020        |    04 Dec 2020         |            |  #703    |       |
 |`12-3.md`  |    Evgeniy Pak         |   05 Dec 2020        |    05 Dec 2020         |            |  #703    |       |
 |`13.md`    |             |            |              |            |       |       |
 |`13-1.md`  |             |            |              |            |       |       |
