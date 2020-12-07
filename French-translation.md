@@ -85,14 +85,14 @@ A translation is considered finished once the "Revision Status" indicates "OK".
 | `15.md`     | [lbourdois] | WIP           |             |               |
 | `15-1.md`   | [lbourdois] | WIP           |             |               |
 | `15-2.md`   | [lbourdois] | WIP           |             |               |
-| `lecture01.sbv`   | [lbourdois]     | WIP (done but need to be check when corrections of English file will be available) |             |              |
+| `lecture01.sbv`   | [lbourdois]     | WIP (done but need to be check when <br> corrections of English file will be available) |             |              |
 | `practicum01.sbv` |                 |            |              |                |
 | `lecture02.sbv`   |                 | WIP (done but need to be check when corrections of English file will be available)|              |              |
 | `practicum02.sbv` |                 |            |              |                |
 | `lecture03.sbv`   | [lbourdois]     | WIP (done need to be add online)     |              |                |
 | `practicum03.sbv` |                 |            |              |                |
 | `practicum04.sbv` |                 |            |              |                |
-| `lecture05.sbv`   | lbourdois]      | WIP (done but need to be check when corrections of English file will be available) |              |             |
+| `lecture05.sbv`   | [lbourdois]     | WIP (done but need to be check when corrections of English file will be available) |              |             |
 | `practicum05.sbv` |                 |            |              |                |
 | `lecture06.sbv`   | [lbourdois]     | WIP (done need to be add online)        |              |                |
 | `practicum06.sbv` |                 |            |              |                |
