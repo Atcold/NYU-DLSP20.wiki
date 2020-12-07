@@ -19,3 +19,4 @@
 |[01-1.md](https://github.com/JohnsonNguyen1820/pytorch-Deep-Learning/tree/patch-1/docs/vi/Week01/01.md) | [Huynh Nguyen](https://twitter.com/NguynTnHuynh1)     | Oct 01, 2020     | Oct 15, 2020  |:-------    |:---- |:----- |
 |[01-2.md](https://github.com/JohnsonNguyen1820/pytorch-Deep-Learning/tree/patch-1/docs/vi/Week01/01-2.md) | [Huynh Nguyen](https://twitter.com/NguynTnHuynh1)     | Oct 15, 2020     | Oct 15, 2020  |:-------    |:---- |:----- |
 |[01-3.md](https://github.com/JohnsonNguyen1820/pytorch-Deep-Learning/tree/patch-1/docs/vi/Week01/01-3.md) | [Huynh Nguyen](https://twitter.com/NguynTnHuynh1)     | Oct 21, 2020     | Oct 29, 2020  |:-------    |:---- |:----- |
+|[02.md](https://github.com/JohnsonNguyen1820/pytorch-Deep-Learning/blob/patch-12/docs/vi/week02/02.md) | [Huynh Nguyen](https://twitter.com/NguynTnHuynh1)     | Dec 07, 2020     | Dec 07, 2020  |:-------    |:---- |:----- |
