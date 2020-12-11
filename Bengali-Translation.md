@@ -20,10 +20,10 @@
 |`01-3.md`  |[Taniya Seth](https://www.github.com/CodTan)|            |              |            |       |       |
 | `lecture01.sbv`   |             |            |              |            |       |       |
 | `practicum01.sbv` |             |            |              |            |       |       |
-|`02.md`    |             |            |              |            |       |       |
-|`02-1.md`  |             |            |              |            |       |       |
-|`02-2.md`  |             |            |              |            |       |       |
-|`02-3.md`  |             |            |              |            |       |       |
+|`02.md`    |[Khalid Saifullah](https://www.github.com/khalidsaifullaah)|            |              |            |       |       |
+|`02-1.md`  |[Khalid Saifullah](https://www.github.com/khalidsaifullaah)|            |              |            |       |       |
+|`02-2.md`  |[Khalid Saifullah](https://www.github.com/khalidsaifullaah)|            |              |            |       |       |
+|`02-3.md`  |[Khalid Saifullah](https://www.github.com/khalidsaifullaah)|            |              |            |       |       |
 | `lecture02.sbv`   |             |            |              |            |       |       |
 | `practicum02.sbv` |             |            |              |            |       |       |
 |`03.md`    |             |            |              |            |       |       |
