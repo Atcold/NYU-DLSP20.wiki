@@ -82,16 +82,16 @@ A translation is considered finished once the "Revision Status" indicates "OK".
 | `14-1.md`   | [lbourdois] | OK           |             |               |
 | `14-2.md`   | [lbourdois] | OK           |             |               |
 | `14-3.md`   | [lbourdois] | OK           |             |               |
-| `15.md`     | [lbourdois] | WIP           |             |               |
-| `15-1.md`   | [lbourdois] | WIP           |             |               |
-| `15-2.md`   | [lbourdois] | WIP           |             |               |
+| `15.md`     | [lbourdois] | WIP (done need to be add online)|             |               |
+| `15-1.md`   | [lbourdois] | WIP (done need to be add online)|             |               |
+| `15-2.md`   | [lbourdois] | WIP (done need to be add online)|             |               |
 | `lecture01.sbv`   | [lbourdois]     | WIP (done but need to be check when <br> corrections of English file will be available) |             |              |
-| `practicum01.sbv` |                 |            |              |                |
-| `lecture02.sbv`   |                 | WIP (done but need to be check when <br> corrections of English file will be available)|              |              |
-| `practicum02.sbv` |                 |            |              |                |
+| `practicum01.sbv` | [lbourdois]     | WIP (done need to be add online)           |              |                |
+| `lecture02.sbv`   | [lbourdois]     | WIP (done but need to be check when <br> corrections of English file will be available)|              |              |
+| `practicum02.sbv` | [lbourdois]     | WIP        |              |                |
 | `lecture03.sbv`   | [lbourdois]     | WIP (done need to be add online)     |              |                |
-| `practicum03.sbv` |                 |            |              |                |
-| `practicum04.sbv` |                 |            |              |                |
+| `practicum03.sbv` | [lbourdois]     | WIP        |              |                |
+| `practicum04.sbv` | [lbourdois]     | WIP        |              |                |
 | `lecture05.sbv`   | [lbourdois]     | WIP (done but need to be check when <br> corrections of English file will be available) |              |             |
 | `practicum05.sbv` |                 |            |              |                |
 | `lecture06.sbv`   | [lbourdois]     | WIP (done need to be add online)        |              |                |
@@ -112,7 +112,7 @@ A translation is considered finished once the "Revision Status" indicates "OK".
 | `practicum13.sbv` |                 |            |              |                |
 | `lecture14.sbv`   |                 |            |              |                |
 | `practicum14.sbv` |                 |            |              |                |
-
+| `practicum15.sbv` |                 |            |              |                |
 
 <!--
 Translator links: use "[username]: link" format to keep the readability of the table above.
