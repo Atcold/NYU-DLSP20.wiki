@@ -12,12 +12,12 @@
 
 | File name | Translator  | Start date | Publish date | Reviewers  |  PR   | Notes |
 |:----------|:----------- | :--------- | :----------- |:-------    | :-----| :-----|
-|`README.md`| Ema Pajić   |17.10.2020. |              |            |       |       |
-|`index.md` | Ema Pajić   |17.10.2020. |              |            |       |       |
-|`01.md`    | Ema Pajić   |17.10.2020. |              |            |       |       |
-|`01-1.md`  | Ema Pajić   |            |              |            |       |       |
-|`01-2.md`  | Ema Pajić   |            |              |            |       |       |
-|`01-3.md`  | Ema Pajić   |            |              |            |       |       |
+|`README.md`| Ema Pajić   |17.10.2020. |not sure      |Jelica      |       |       |
+|`index.md` | Ema Pajić   |17.10.2020. |not sure      |Jelica      |       |       |
+|`01.md`    | Ema Pajić   |12.12.2020. |              |            |#720   |       |
+|`01-1.md`  | Ema Pajić   |13.12.2020. |              |            |#720   |       |
+|`01-2.md`  | Ema Pajić   |13.12.2020. |              |            |#720   |       |
+|`01-3.md`  | Ema Pajić   |13.12.2020. |              |            |#720   |       |
 | `lecture01.sbv`   |             |            |              |            |       |       |
 | `practicum01.sbv` |             |            |              |            |       |       |
 |`02.md`    |             |            |              |            |       |       |
