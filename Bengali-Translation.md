@@ -35,10 +35,10 @@
 |`04.md`    |[PINAKI SEN](https://github.com/senpinaki222)             |            |              |            |       |       |
 |`04-1.md`  |[PINAKI SEN](https://github.com/senpinaki222)             |            |              |            |       |       |
 | `practicum04.sbv` |             |            |              |            |       |       |
-|`05.md`    |             |            |              |            |       |       |
-|`05-1.md`  |             |            |              |            |       |       |
-|`05-2.md`  |             |            |              |            |       |       |
-|`05-3.md`  |             |            |              |            |       |       |
+|`05.md`    |[Tawheed](https://github.com/tawheedrony)             |            |              |            |       |       |
+|`05-1.md`  |[Tawheed](https://github.com/tawheedrony)             |            |              |            |       |       |
+|`05-2.md`  |[Tawheed](https://github.com/tawheedrony)             |            |              |            |       |       |
+|`05-3.md`  |[Tawheed](https://github.com/tawheedrony)             |            |              |            |       |       |
 | `lecture05.sbv`   |             |            |              |            |       |       |
 | `practicum05.sbv` |             |            |              |            |       |       |
 |`06.md`    |             |            |              |            |       |       |
