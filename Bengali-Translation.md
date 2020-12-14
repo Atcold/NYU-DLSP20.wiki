@@ -32,8 +32,8 @@
 |`03-3.md`  |             |            |              |            |       |       |
 | `lecture03.sbv`   |             |            |              |            |       |       |
 | `practicum03.sbv` |             |            |              |            |       |       |
-|`04.md`    |             |            |              |            |       |       |
-|`04-1.md`  |             |            |              |            |       |       |
+|`04.md`    |[PINAKI SEN](https://github.com/senpinaki222)             |            |              |            |       |       |
+|`04-1.md`  |[PINAKI SEN](https://github.com/senpinaki222)             |            |              |            |       |       |
 | `practicum04.sbv` |             |            |              |            |       |       |
 |`05.md`    |             |            |              |            |       |       |
 |`05-1.md`  |             |            |              |            |       |       |
