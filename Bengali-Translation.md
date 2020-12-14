@@ -73,10 +73,10 @@
 |`13-1.md`  |             |            |              |            |       |       |
 |`13-2.md`  |             |            |              |            |       |       |
 |`13-3.md`  |             |            |              |            |       |       |
-|`14.md`    |             |            |              |            |       |       |
-|`14-1.md`  |             |            |              |            |       |       |
-|`14-2.md`  |             |            |              |            |       |       |
-|`14-3.md`  |             |            |              |            |       |       |
+|`14.md`    |[Aunabil Chakma](https://github.com/Aunabil4602)             |            |              |            |       |       |
+|`14-1.md`  |[Aunabil Chakma](https://github.com/Aunabil4602)              |            |              |            |       |       |
+|`14-2.md`  |[Aunabil Chakma](https://github.com/Aunabil4602)              |            |              |            |       |       |
+|`14-3.md`  |[Aunabil Chakma](https://github.com/Aunabil4602)              |            |              |            |       |       |
 
 <!--
 Translator links: use "[username]: link" format to keep the readability of the table above.
