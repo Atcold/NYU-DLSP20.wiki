@@ -61,10 +61,10 @@
 |`10-1.md`  |             |            |              |            |       |       |
 |`10-2.md`  |             |            |              |            |       |       |
 |`10-3.md`  |             |            |              |            |       |       |
-|`11.md`    |             |            |              |            |       |       |
-|`11-1.md`  |             |            |              |            |       |       |
-|`11-2.md`  |             |            |              |            |       |       |
-|`11-3.md`  |             |            |              |            |       |       |
+|`11.md`    |[Aditya Chakma](https://github.com/Aitto)             |            |              |            |       |       |
+|`11-1.md`  |[Aditya Chakma](https://github.com/Aitto)             |            |              |            |       |       |
+|`11-2.md`  |[Aditya Chakma](https://github.com/Aitto)             |            |              |            |       |       |
+|`11-3.md`  |[Aditya Chakma](https://github.com/Aitto)             |            |              |            |       |       |
 |`12.md`    |[Mobasshir Bhuiyan Shagor](https://github.com/bhuiyanmobasshir94)             |            |              |            |       |       |
 |`12-1.md`  |[Mobasshir Bhuiyan Shagor](https://github.com/bhuiyanmobasshir94)               |            |              |            |       |       |
 |`12-2.md`  |[Mobasshir Bhuiyan Shagor](https://github.com/bhuiyanmobasshir94)               |            |              |            |       |       |
