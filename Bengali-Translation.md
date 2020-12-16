@@ -46,9 +46,9 @@
 |`06-2.md`  |             |            |              |            |       |       |
 |`06-3.md`  |             |            |              |            |       |       |
 |`07.md`    |             |            |              |            |       |       |
-|`07-1.md`  |             |            |              |            |       |       |
-|`07-2.md`  |             |            |              |            |       |       |
-|`07-3.md`  |             |            |              |            |       |       |
+|`07-1.md`  |[Ferdous](https://github.com/Hriday039)              |            |              |            |       |       |
+|`07-2.md`  |[Ferdous](https://github.com/Hriday039)             |            |              |            |       |       |
+|`07-3.md`  |[Ferdous](https://github.com/Hriday039)              |            |              |            |       |       |
 |`08.md`    |             |            |              |            |       |       |
 |`08-1.md`  |             |            |              |            |       |       |
 |`08-2.md`  |             |            |              |            |       |       |
