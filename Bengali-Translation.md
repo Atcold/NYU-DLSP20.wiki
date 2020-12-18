@@ -41,11 +41,11 @@
 |`05-3.md`  |[Tawheed](https://github.com/tawheedrony)             |            |              |            |       |       |
 | `lecture05.sbv`   |             |            |              |            |       |       |
 | `practicum05.sbv` |             |            |              |            |       |       |
-|`06.md`    |             |            |              |            |       |       |
-|`06-1.md`  |             |            |              |            |       |       |
-|`06-2.md`  |             |            |              |            |       |       |
-|`06-3.md`  |             |            |              |            |       |       |
-|`07.md`    |             |            |              |            |       |       |
+|`06.md`    |[Taniya Seth](https://www.github.com/CodTan)             |            |              |            |       |       |
+|`06-1.md`  |[Taniya Seth](https://www.github.com/CodTan)             |            |              |            |       |       |
+|`06-2.md`  |[Taniya Seth](https://www.github.com/CodTan)             |            |              |            |       |       |
+|`06-3.md`  |[Taniya Seth](https://www.github.com/CodTan)             |            |              |            |       |       |
+|`07.md`    |[Ferdous](https://github.com/Hriday039)             |            |              |            |       |       |
 |`07-1.md`  |[Ferdous](https://github.com/Hriday039)              |            |              |            |       |       |
 |`07-2.md`  |[Ferdous](https://github.com/Hriday039)             |            |              |            |       |       |
 |`07-3.md`  |[Ferdous](https://github.com/Hriday039)              |            |              |            |       |       |
