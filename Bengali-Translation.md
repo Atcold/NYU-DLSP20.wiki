@@ -143,7 +143,7 @@ logistic regression | লজিস্টিক রিগ্রেশন
 loss function | লস ফাংশন
 Nash equilibrium | ন্যাশ ইকুইলিব্রিয়াম
 natural language understanding | ন্যাচারাল ল্যাংগুয়েজ আন্ডারস্ট্যান্ডিং
-natural language processing | ন্যাচারাল ল্যাংগুয়েজ প্রোসেসিং
+natural language processing | ন্যাচারাল ল্যাংগুয়েজ প্রসেসিং
 nearest neighbor | নিয়ারেস্ট নেইবার
 non-maximum suppression | নন-ম্যাক্সিমাম সাপ্রেশন
 norm | নর্ম
