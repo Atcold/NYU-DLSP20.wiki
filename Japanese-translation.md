@@ -47,7 +47,6 @@
 |`05-3.md`  | Jesmer Wong | 2020/10/15 |  2020/10/15  |   [shiro]  ||Reviewed(#727) <br> **Review approved**|
 | `lecture05.sbv`   |           |           |              |            |||
 | `practicum05.sbv` |           |           |              |            |||
-|`06.md`    | [Mari]      | 2020/08/13 |  ----------  |            ||Reviewed(#731)|
 |`06.md`    | [shiro]     | 2020/11/28 |  2020/11/28  |   [shiro]  ||Reviewed(#731)|
 |`06-1.md`  | [shiro]     | 2020/11/28 |  2020/11/28  |   [shiro]  ||Reviewed(#731)|
 |`06-2.md`  | [shiro]     | 2020/11/28 |  2020/11/28  |   [shiro]  ||Reviewed(#731)|
