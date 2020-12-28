@@ -18,8 +18,8 @@
 
 | File name | Translator  | Start date | Publish date | Reviewers  |
 |:----------|:----------- | :--------- | :----------- |:-------    |
-|`README.md`| [wataru]    | 2020/08/03 |  2020/08/13  |            |
-|`index.md` | [go]        | 2020/08/12 |  2020/08/13  |            |
+|`README.md`| [wataru]    | 2020/08/03 |  2020/08/13  |   [shiro]  |
+|`index.md` | [go]        | 2020/08/12 |  2020/08/13  |   [shiro]  |
 |`01.md`    | [shohei]    | 2020/08    |  2020/10/07  |   [shiro]  |
 |`01-1.md`  | [shohei]    | 2020/08    |  2020/10/07  |   [shiro]  |
 |`01-2.md`  | [shiro]     | 2020/12/02 |  2020/12/02  |   [shiro]  |
