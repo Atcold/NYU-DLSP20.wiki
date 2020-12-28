@@ -16,8 +16,8 @@
 
 # Workload distribution
 
-| File name | Translator  | Start date | Publish date | Reviewers  |PR|Notes|
-|:----------|:----------- | :--------- | :----------- |:-------    |||
+| File name | Translator  | Start date | Publish date | Reviewers  | PR | Notes |
+|:----------|:----------- | :--------- | :----------- |:-------    |:-------|:-------|
 |`README.md`| [wataru]    | 2020/08/03 |  2020/08/13  |   [shiro]  |||
 |`index.md` | [go]        | 2020/08/12 |  2020/08/13  |   [shiro]  |||
 |`01.md`    | [shohei]    | 2020/08    |  2020/10/07  |   [shiro]  |||
