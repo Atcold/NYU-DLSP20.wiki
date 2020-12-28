@@ -18,18 +18,18 @@
 
 | File name | Translator  | Start date | Publish date | Reviewers  | PR | Notes |
 |:----------|:----------- | :--------- | :----------- |:-------    |:-------|:-------|
-|`README.md`| [wataru]    | 2020/08/03 |  2020/08/13  |   [shiro]  |||
-|`index.md` | [go]        | 2020/08/12 |  2020/08/13  |   [shiro]  |||
-|`01.md`    | [shohei]    | 2020/08    |  2020/10/07  |   [shiro]  |||
-|`01-1.md`  | [shohei]    | 2020/08    |  2020/10/07  |   [shiro]  |||
-|`01-2.md`  | [shiro]     | 2020/12/02 |  2020/12/02  |   [shiro]  |||
-|`01-3.md`  | [shiro]     | 2020/12/02 |  2020/12/02  |   [shiro]  |||
+|`README.md`| [wataru]    | 2020/08/03 |  2020/08/13  |   [shiro]  ||Reviewed(#731)|
+|`index.md` | [go]        | 2020/08/12 |  2020/08/13  |   [shiro]  ||Reviewed(#731)|
+|`01.md`    | [shohei]    | 2020/08    |  2020/10/07  |   [shiro]  ||Reviewed(#731)|
+|`01-1.md`  | [shohei]    | 2020/08    |  2020/10/07  |   [shiro]  ||Reviewed(#731)|
+|`01-2.md`  | [shiro]     | 2020/12/02 |  2020/12/02  |   [shiro]  ||Reviewed(#731)|
+|`01-3.md`  | [shiro]     | 2020/12/02 |  2020/12/02  |   [shiro]  ||Reviewed(#731)|
 | `lecture01.sbv`   |     |            |              |            |||
 | `practicum01.sbv` |     |            |              |            |||
-|`02.md`    | [shiro]     | 2020/12/06 |  2020/12/06  |   [shiro]  |||
-|`02-1.md`  | [shiro]     | 2020/11/29 |  2020/12/02  |   [shiro]  |||
-|`02-2.md`  | [shiro]     | 2020/11/29 |  2020/12/02  |   [shiro]  |||
-|`02-3.md`  | [shiro]     | 2020/11/29 |  2020/12/02  |   [shiro]  |||
+|`02.md`    | [shiro]     | 2020/12/06 |  2020/12/06  |   [shiro]  ||Reviewed(#731)|
+|`02-1.md`  | [shiro]     | 2020/11/29 |  2020/12/02  |   [shiro]  ||Reviewed(#731)|
+|`02-2.md`  | [shiro]     | 2020/11/29 |  2020/12/02  |   [shiro]  ||Reviewed(#731)|
+|`02-3.md`  | [shiro]     | 2020/11/29 |  2020/12/02  |   [shiro]  ||Reviewed(#731)|
 | `lecture02.sbv`   |     |            |              |            |||
 | `practicum02.sbv` |     |            |              |            |||
 |`03.md`    | [tshino]    | 2020/09/12 |  2020/09/18  |   [shiro]  ||Reviewed(#727) <br> **Review approved**|
