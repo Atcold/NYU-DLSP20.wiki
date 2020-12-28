@@ -33,18 +33,18 @@
 | `lecture02.sbv`   |     |            |              |            |||
 | `practicum02.sbv` |     |            |              |            |||
 |`03.md`    | [tshino]    | 2020/09/12 |  2020/09/18  |   [shiro]  ||Reviewed(#727) <br> **Review approved**|
-|`03-1.md`  | [tshino]    | 2020/08/12 |  2020/09/18  |   [shiro]  ||Reviewed(#727)|
-|`03-2.md`  | [shiro]     | 2020/12/02 |  2020/12/03  |   [shiro]  ||Reviewed(#727)|
-|`03-3.md`  | [shiro]     | 2020/12/02 |  2020/12/03  |   [shiro]  ||Reviewed(#727)|
+|`03-1.md`  | [tshino]    | 2020/08/12 |  2020/09/18  |   [shiro]  ||Reviewed(#727) <br> **Review approved**|
+|`03-2.md`  | [shiro]     | 2020/12/02 |  2020/12/03  |   [shiro]  ||Reviewed(#727) <br> **Review approved**|
+|`03-3.md`  | [shiro]     | 2020/12/02 |  2020/12/03  |   [shiro]  ||Reviewed(#727) <br> **Review approved**|
 | `lecture03.sbv`   |     |            |              |            |||
 | `practicum03.sbv` |     |            |              |            |||
-|`04.md`    | Jesmer Wong | 2020/10/15 |  2020/10/15  |   [shiro]  ||Reviewed(#727)|
-|`04-1.md`  | Jesmer Wong | 2020/10/15 |  2020/10/15  |   [shiro]  ||Reviewed(#727)|
+|`04.md`    | Jesmer Wong | 2020/10/15 |  2020/10/15  |   [shiro]  ||Reviewed(#727) <br> **Review approved**|
+|`04-1.md`  | Jesmer Wong | 2020/10/15 |  2020/10/15  |   [shiro]  ||Reviewed(#727) <br> **Review approved**|
 | `practicum04.sbv` |             |           |              |            |||
-|`05.md`    | Jesmer Wong | 2020/10/15 |  2020/10/15  |   [shiro]  ||Reviewed(#727)|
-|`05-1.md`  | Jesmer Wong | 2020/10/15 |  2020/10/15  |   [shiro]  ||Reviewed(#727)|
-|`05-2.md`  | Jesmer Wong | 2020/10/15 |  2020/10/15  |   [shiro]  ||Reviewed(#727)|
-|`05-3.md`  | Jesmer Wong | 2020/10/15 |  2020/10/15  |   [shiro]  ||Reviewed(#727)|
+|`05.md`    | Jesmer Wong | 2020/10/15 |  2020/10/15  |   [shiro]  ||Reviewed(#727) <br> **Review approved**|
+|`05-1.md`  | Jesmer Wong | 2020/10/15 |  2020/10/15  |   [shiro]  ||Reviewed(#727) <br> **Review approved**|
+|`05-2.md`  | Jesmer Wong | 2020/10/15 |  2020/10/15  |   [shiro]  ||Reviewed(#727) <br> **Review approved**|
+|`05-3.md`  | Jesmer Wong | 2020/10/15 |  2020/10/15  |   [shiro]  ||Reviewed(#727) <br> **Review approved**|
 | `lecture05.sbv`   |           |           |              |            |||
 | `practicum05.sbv` |           |           |              |            |||
 |`06.md`    | [Mari]      | 2020/08/13 |  ----------  |            ||Reviewed(#731)|
