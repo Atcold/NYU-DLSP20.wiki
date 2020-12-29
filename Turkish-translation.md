@@ -59,7 +59,7 @@ En çok kullanılan kelimeler ve uygun Türkçe karşılıkları buraya eklenebi
 |`11-3.md`  | [Mehmet]            |Sep 8       |Sep 10        |            |#528  |       |
 |`12.md`    | [Meva]              |July 20     |July 20       |            |#444  |merged |
 |`12-1.md`  | [Meva]              |July 20     |August 8      |            |#444  |merged |
-|`12-2.md`  | [yigit]             |September 5            |              |            |      |       |
+|`12-2.md`  | [yigit]             |September 5 |December 29   |            |#741  |       |
 |`12-3.md`  | [Meva]              |August 9    |September 2   |[Emir]      |      |       |
 |`13.md`    | [Murat]             |September 4 |September 5   |            |#491  |       |
 |`13-1.md`  | [Emir]              |August 15   |August 24     |[Ugurkan]          |      |       |
