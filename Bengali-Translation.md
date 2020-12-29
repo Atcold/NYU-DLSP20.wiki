@@ -14,10 +14,10 @@
 |:----------|:----------- | :--------- | :----------- |:-------    | :-----| :-----|
 |`README.md`|[Taniya Seth](https://www.github.com/CodTan)|October 17|October 23|       |[#677](https://github.com/Atcold/pytorch-Deep-Learning/pull/677)|
 |`index.md` |[Taniya Seth](https://www.github.com/CodTan)|October 17|October 23|            |[#677](https://github.com/Atcold/pytorch-Deep-Learning/pull/677)|       |
-|`01.md`    |[Taniya Seth](https://www.github.com/CodTan)|            |              |[Nurul Akter Towhid](https://github.com/Towhid1)              |       |       |
-|`01-1.md`  |[Taniya Seth](https://www.github.com/CodTan)|            |              |[Nurul Akter Towhid](https://github.com/Towhid1)              |       |       |
-|`01-2.md`  |[Taniya Seth](https://www.github.com/CodTan)|            |              |[Nurul Akter Towhid](https://github.com/Towhid1)              |       |       |
-|`01-3.md`  |[Taniya Seth](https://www.github.com/CodTan)|            |              |[Nurul Akter Towhid](https://github.com/Towhid1)              |       |       |
+|`01.md`    ||            |              |[Nurul Akter Towhid](https://github.com/Towhid1)              |       |       |
+|`01-1.md`  ||            |              |[Nurul Akter Towhid](https://github.com/Towhid1)              |       |       |
+|`01-2.md`  ||            |              |[Nurul Akter Towhid](https://github.com/Towhid1)              |       |       |
+|`01-3.md`  ||            |              |[Nurul Akter Towhid](https://github.com/Towhid1)              |       |       |
 | `lecture01.sbv`   |             |            |              |            |       |       |
 | `practicum01.sbv` |             |            |              |            |       |       |
 |`02.md`    |[Khalid Saifullah](https://www.github.com/khalidsaifullaah)|            |              |            |       |       |
