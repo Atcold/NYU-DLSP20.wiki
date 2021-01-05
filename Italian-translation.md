@@ -18,7 +18,7 @@
 |`01-1.md`  | [Nantas]            | Apr 1      | Apr 1        | [Marco]    |      | Review approved |
 |`01-2.md`  | [Stefano]           | March 27   | March 29     | [Marco]    |      | Review approved |
 |`01-3.md`  | [Edoardo]           | March      | March 29     | [Marco]    |      | Review approved |
-|`lecture01.sbv`  |||||||
+|`lecture01.sbv`  |[Marco]        | Jan 5 2021 |              |            |      |                 |
 |`practicum01.sbv`|||||||
 |`02.md`    | [Edoardo]           | March      | March 29     | [Marco]    |      | Review approved |
 |`02-1.md`  | [Edoardo]           | March      | Jun 27       | [Marco]    |      | Review approved |
