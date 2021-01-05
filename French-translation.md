@@ -86,14 +86,14 @@ A translation is considered finished once the "Revision Status" indicates "OK".
 | `15-1.md`   | [lbourdois] | WIP (done need to be add online)|             |               |
 | `15-2.md`   | [lbourdois] | WIP (done need to be add online)|             |               |
 | `lecture01.sbv`   | [lbourdois]     | WIP (done but need to be check when <br> corrections of English file will be available) |             |              |
-| `practicum01.sbv` | [lbourdois]     | WIP (done need to be add online)           |              |                |
+| `practicum01.sbv` | [lbourdois]     | WIP (done need to be add online)     |              |                |
 | `lecture02.sbv`   | [lbourdois]     | WIP (done but need to be check when <br> corrections of English file will be available)|              |              |
-| `practicum02.sbv` | [lbourdois]     | WIP        |              |                |
+| `practicum02.sbv` | [lbourdois]     | WIP (done need to be add online)     |              |                |
 | `lecture03.sbv`   | [lbourdois]     | WIP (done need to be add online)     |              |                |
-| `practicum03.sbv` | [lbourdois]     | WIP        |              |                |
-| `practicum04.sbv` | [lbourdois]     | WIP        |              |                |
+| `practicum03.sbv` | [lbourdois]     | WIP (done need to be add online)     |              |                |
+| `practicum04.sbv` | [lbourdois]     | WIP (done need to be add online)     |              |                |
 | `lecture05.sbv`   | [lbourdois]     | WIP (done but need to be check when <br> corrections of English file will be available) |              |             |
-| `practicum05.sbv` |                 |            |              |                |
+| `practicum05.sbv` |                 | WIP           |              |                |
 | `lecture06.sbv`   | [lbourdois]     | WIP (done need to be add online)        |              |                |
 | `practicum06.sbv` |                 |            |              |                |
 | `lecture07.sbv`   | [lbourdois]     | WIP (done need to be add online)         |              |                |
