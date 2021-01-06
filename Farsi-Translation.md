@@ -45,10 +45,10 @@
 | `06-1.md`   | [Alireza Moradi] | 21 Sept. 2020 |              |  [Koorosh Moslemi]              | #604 |       |
 | `06-2.md`   | [Alireza Moradi] | 27 Sept. 2020 |              |  [Koorosh Moslemi]              | #648 |       |
 | `06-3.md`   | [Alireza Moradi] | 6 Oct. 2020 |              |  [Koorosh Moslemi]              |      |       |
-| `07.md`     |  [Anis Zahedifard](https://github.com/Rezvious)    |   23 Sept. 2020        |              |                |      |       |
-| `07-1.md`   |  [Anis Zahedifard](https://github.com/Rezvious)    |   23 Sept. 2020        |              |                |      |       |
-| `07-2.md`   |  [Anis Zahedifard](https://github.com/Rezvious)    |   23 Sept. 2020        |              |                |      |       |
-| `07-3.md`   |  [Anis Zahedifard](https://github.com/Rezvious)    |   23 Sept. 2020        |              |                |      |       |
+| `07.md`     |  [Anis Zahedifard](https://github.com/Rezvious)    |   23 Sept. 2020        |              |     #746           |      |       |
+| `07-1.md`   |  [Anis Zahedifard](https://github.com/Rezvious)    |   23 Sept. 2020        |              |     #746       |      |       |
+| `07-2.md`   |  [Anis Zahedifard](https://github.com/Rezvious)    |   23 Sept. 2020        |              |      #746       |      |       |
+| `07-3.md`   |  [Anis Zahedifard](https://github.com/Rezvious)    |   23 Sept. 2020        |              |          #746      |      |       |
 | `08.md`     | [Maryam Khakpour] | 20 Sep         | 26 Oct       |  [Isaac Kargar]   |      |       |
 | `08-1.md`   | [Maryam Khakpour] | 20 Sep         | 27 Oct       |  [Isaac Kargar]   |      |       |
 | `08-2.md`   | [Maryam Khakpour] | 20 Sep         | 11 Nov       |  [Isaac Kargar]   |      |       |
