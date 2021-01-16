@@ -26,7 +26,7 @@ A translation is considered finished once the "Revision Status" indicates "OK".
 
 | File name   | Translator  | Translation statut  | Reviewer      | Review statut |
 | :---------- | :-------------------- | :--------- | :----------- | :------------- |
-| `README.md` | [lbourdois] | OK           | [AliEl-01]  |       ?       |
+| `README.md` | [lbourdois] | OK           |             |               |
 | `index.md`  | [lbourdois] | WIP          |             |               |
 | `01.md`     | [lbourdois] | OK           | [smougel]   |    WIP        |
 | `01-1.md`   | [lbourdois] | OK           | [smougel]   |    WIP        |
@@ -85,19 +85,19 @@ A translation is considered finished once the "Revision Status" indicates "OK".
 | `15.md`     | [lbourdois] | WIP (done need to be add online)|             |               |
 | `15-1.md`   | [lbourdois] | WIP (done need to be add online)|             |               |
 | `15-2.md`   | [lbourdois] | WIP (done need to be add online)|             |               |
-| `lecture01.sbv`   | [lbourdois]     | WIP (done but need to be check when <br> corrections of English file will be available) |             |              |
+| `lecture01.sbv`   | [lbourdois]     | WIP (done but need to be check when <br> corrections of English file will be available) |             |         |
 | `practicum01.sbv` | [lbourdois]     | WIP (done need to be add online)     |              |                |
-| `lecture02.sbv`   | [lbourdois]     | WIP (done but need to be check when <br> corrections of English file will be available)|              |              |
+| `lecture02.sbv`   | [lbourdois]     | WIP (done but need to be check when <br> corrections of English file will be available)|              |         |
 | `practicum02.sbv` | [lbourdois]     | WIP (done need to be add online)     |              |                |
 | `lecture03.sbv`   | [lbourdois]     | WIP (done need to be add online)     |              |                |
 | `practicum03.sbv` | [lbourdois]     | WIP (done need to be add online)     |              |                |
 | `practicum04.sbv` | [lbourdois]     | WIP (done need to be add online)     |              |                |
-| `lecture05.sbv`   | [lbourdois]     | WIP (done but need to be check when <br> corrections of English file will be available) |              |             |
-| `practicum05.sbv` |                 | WIP           |              |                |
-| `lecture06.sbv`   | [lbourdois]     | WIP (done need to be add online)        |              |                |
-| `practicum06.sbv` |                 |            |              |                |
-| `lecture07.sbv`   | [lbourdois]     | WIP (done need to be add online)         |              |                |
-| `practicum07.sbv` |                 |            |              |                |
+| `lecture05.sbv`   | [lbourdois]     | WIP (done but need to be check when <br> corrections of English file will be available) |            |         |
+| `practicum05.sbv` |                 | WIP (done need to be add online)     |              |                |
+| `lecture06.sbv`   | [lbourdois]     | WIP (done need to be add online)     |              |                |
+| `practicum06.sbv` |                 | WIP (done need to be add online)     |              |                |
+| `lecture07.sbv`   | [lbourdois]     | WIP (done need to be add online)     |              |                |
+| `practicum07.sbv` |                 | WIP        |              |                |
 | `lecture08.sbv`   | [lbourdois]     | WIP (done but need Yann's opinion <br> for the translation of few words)     |              |                |
 | `practicum08.sbv` |                 |            |              |                |
 | `lecture09.sbv`   | [lbourdois]     | WIP (done need to be add online)    |              |                |
@@ -119,7 +119,6 @@ Translator links: use "[username]: link" format to keep the readability of the t
 -->
 
 [lbourdois]: https://github.com/lbourdois
-[AliEl-01]: https://github.com/AliEl-01
 [smougel]: https://github.com/smougel
 
 
