@@ -142,8 +142,8 @@ Cross entropy Loss | خسارة مقدار الاضطراب البيني
 Dropout | الإسقاط
 Dampening Factor | عامل اخماد
 Entropy | مقدار الاضطراب
-Feature | خاصية
-Features | خواص
+Feature |
+Feature/s | خاصية / خواص
 Features representations | تمثيلات الخصائص
 Feed forward | تغذية أمامية
 Fukushima (a person name) | فوكوشيما
@@ -177,7 +177,7 @@ Object detection | الكشف عن العناصر
 Outputs | مخرجات
 Parameter/s | معامل / معاملات
 Perceptron | Perceptron
-Pixel | بيكسل
+Pixel/s | بيكسل / بيكسلات
 Pooling | تجميع
 Polynomial | متعددة الحدود
 Recurrent neural network | الشبكات العصبية التكرارية
