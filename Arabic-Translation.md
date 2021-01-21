@@ -166,6 +166,7 @@ Minima | الحدود الدنيا
 Model | نموذج
 Multiplicative interactions | تفاعلات مضاعفة
 Neural network | الشبكات العصبية
+Noise | تشويش / مشوش
 Normalization | مساواة / تسوية
 Normalized probability density | كثافة احتمالية مسوّاه
 Nonlinear | غير خطية
