@@ -19,7 +19,7 @@
 |`01-2.md` | [Ahmed Shahin]     | Aug 20  |  Aug 20   |   [Haya Alsharif]   | #463 |  Reviewed (#590)  |
 |`01-3.md` | [Reem AlYami]         | Aug 20  |  Oct 07   |  [Haya Alsharif]  | #655 | Reviewed (#750)  |
 |`lecture01.sbv`  | [Haya Alsharif] | |||||
-|`practicum01.sbv`| [Haya Alsharif] ||||||
+|`practicum01.sbv`|  ||||||
 |`02.md` | [Muhammed Abogazia]         | Aug 20  |  Aug 22  |  [AliEl-01]  | #467 | Reviewed (#587)  |
 |`02-1.md` |         |   |              |            |      |       |
 |`lecture02.sbv`  | [Aissam Out] | Sep 20 | Sep 30 || #634 ||
@@ -62,7 +62,7 @@
 |`10-2.md`|[roaaAbuluka]      |Sep 18|||||
 |`10-3.md`|[roaaAbuluka]      |Sep 18|||||
 |`11.md`  |[AliEl-01]|Sep 18|Sep 23||#587||
-|`11-1.md`|[Haya Alsharif] | Oct 09 |||||
+|`11-1.md`| |  |||||
 |`11-2.md`|[Mohamed Al Salti]|Oct 08|||||
 |`11-3.md`|[Mohammed Mahfoud]  | Oct 08 ||||
 |`12.md`  |[AliEl-01]|Sep 18|Sep 23||#587||
