@@ -176,6 +176,7 @@ Gradient descent algorithm | خوارزمية الانحدار التدريجي
 Inference | استدلال
 initialization | التهيئة
 Inputs | مدخلات
+Kernel | مرشخ
 Layer | طبقة
 Learning rate | معدل التعلم 
 Linear interpolation | الإستيفاء الخطي
