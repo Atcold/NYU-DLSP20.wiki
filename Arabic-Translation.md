@@ -70,6 +70,7 @@
 |`14-3.md`|[Mahmoud Elnaggar]||||||
 |`15.md` |         |   |              |            |      |       |
 |`15-1.md` |         |   |              |            |      |       |
+|`15-2.md` |         |   |              |            |      |       |
 |`lecture01.sbv`  | [Haya Alsharif] | |||||
 |`practicum01.sbv`|  ||||||
 |`lecture02.sbv`  | [Aissam Out] | Sep 20 | Sep 30 || #634 ||
