@@ -62,16 +62,16 @@
 |`12-3.md`|[NabilMak]|Sep 20|||||
 |`13.md`  |[AliEl-01]|Sep 18|Sep 23||#587||
 |`13-1.md`|[Abderrahmane]|Sep 19| Sep 20|[AliEl-01]|#600|Reviewed (#600)|
-|`13-2.md`|[Anass Elhoud]||||||
+|`13-2.md`|[Anass Elhoud]|Sep 19|||||
 |`13-3.md`|[Abderrahmane]|Sep 28|Oct 03|[AliEl-01]|#650|Reviewed (#650)|
 |`14.md`  |[AliEl-01]|Sep 18|Sep 23||#587||
-|`14-1.md`|[Mahmoud Elnaggar]||||||
+|`14-1.md`|[Mahmoud Elnaggar]|Sep 19|||||
 |`14-2.md`|[Anass Elhoud]|Sep 19| Sep 26|[Haya Alsharif]|#591|Reviewed (#750)|
-|`14-3.md`|[Mahmoud Elnaggar]||||||
+|`14-3.md`|[Mahmoud Elnaggar]|Sep 19|||||
 |`15.md` |         |   |              |            |      |       |
 |`15-1.md` |         |   |              |            |      |       |
 |`15-2.md` |         |   |              |            |      |       |
-|`lecture01.sbv`  | [Haya Alsharif] | |||||
+|`lecture01.sbv`  | [Haya Alsharif] | Sep 20|||||
 |`practicum01.sbv`|  ||||||
 |`lecture02.sbv`  | [Aissam Out] | Sep 20 | Sep 30 || #634 ||
 |`practicum02.sbv`|||||||
