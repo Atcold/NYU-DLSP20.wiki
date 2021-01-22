@@ -75,7 +75,7 @@
 |`13-3.md`|[Abderrahmane]|Sep 28|Oct 03|[AliEl-01]|#650|Reviewed (#650)|
 |`14.md`  |[AliEl-01]|Sep 18|Sep 23||#587||
 |`14-1.md`|[Mahmoud Elnaggar]||||||
-|`14-2.md`|[Anass Elhoud]|Sep 19||[AliEl-01], [Haya Alsharif]|#591|Reviewed (#750)|
+|`14-2.md`|[Anass Elhoud]|Sep 19| Sep 26|[Haya Alsharif]|#591|Reviewed (#750)|
 |`14-3.md`|[Mahmoud Elnaggar]||||||
 
 
