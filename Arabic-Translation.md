@@ -27,7 +27,7 @@
 |`03-2.md` |[Mohamed Adel Musallam]| Aug 20  |  Sep 06  | [Haya Alsharif] |    #476   | Reviewed (#750) |
 |`03-3.md` |[Mohamed Adel Musallam]| Aug 27  |  Sep 19  | [AliEl-01]  |    #586   |  Reviewed (#586)  |
 |`04.md` |[Ahmed Alhassan]| Aug 20  |  Aug 22  |     [Anass Elhoud]        | #470 |     Reviewed (#663)  |
-|`04-1.md` |[Ahmed Alhassan]| Aug 20  | Aug 22  |            | #470 |       |
+|`04-1.md` |[Ahmed Alhassan]| Aug 20  | Aug 22  |  [Haya Alsharif]   | #470 | Reviewed (#750)  |
 |`05.md` |    [Ala Alsanabani]     | Aug 22  |   Aug 22  |     [Anass Elhoud]           | #471 |    Reviewed (#663)   |
 |`05-1.md` |[Wejdan AlOtaibi]     | Aug 21  |   Sep 19   |   [AliEl-01]    |  #588 |  Reviewed (#588)     |
 |`05-2.md` |    [Mohammed Almakki]     | Sep 20  | Sep 29             |            | #640 |       |
