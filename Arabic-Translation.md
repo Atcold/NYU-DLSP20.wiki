@@ -18,33 +18,24 @@
 |`01-1.md` | [Haya Alsharif]       | Sep 18 | Sep 19 |        [AliEl-01]    |   #589   | Reviewed (#590) |
 |`01-2.md` | [Ahmed Shahin]     | Aug 20  |  Aug 20   |   [Haya Alsharif]   | #463 |  Reviewed (#590)  |
 |`01-3.md` | [Reem AlYami]         | Aug 20  |  Oct 07   |  [Haya Alsharif]  | #655 | Reviewed (#750)  |
-|`lecture01.sbv`  | [Haya Alsharif] | |||||
-|`practicum01.sbv`|  ||||||
 |`02.md` | [Muhammed Abogazia]         | Aug 20  |  Aug 22  |  [AliEl-01]  | #467 | Reviewed (#587)  |
 |`02-1.md` |         |   |              |            |      |       |
-|`lecture02.sbv`  | [Aissam Out] | Sep 20 | Sep 30 || #634 ||
-|`practicum02.sbv`|||||||
+|`02-2.md` |         |   |              |            |      |       |
+|`02-3.md` |         |   |              |            |      |       |
 |`03.md` | [Aissam Out]            | Aug 22  |  Sep 03 |[Redouane Lguensat]  | #469 |Reviewed (#592)|
 |`03-1.md` |  |  |              |            |      |       |
 |`03-2.md` |[Mohamed Adel Musallam]| Aug 20  |  Sep 06  | [Haya Alsharif] |    #476   | Reviewed (#750) |
 |`03-3.md` |[Mohamed Adel Musallam]| Aug 27  |  Sep 19  | [AliEl-01]  |    #586   |  Reviewed (#586)  |
-|`lecture03.sbv`  |||||||
-|`practicum03.sbv`|||||||
 |`04.md` |[Ahmed Alhassan]| Aug 20  |  Aug 22  |     [Anass Elhoud]        | #470 |     Reviewed (#663)  |
 |`04-1.md` |[Ahmed Alhassan]| Aug 20  | Aug 22  |            | #470 |       |
-|`practicum04.sbv`|||||||
 |`05.md` |    [Ala Alsanabani]     | Aug 22  |   Aug 22  |     [Anass Elhoud]           | #471 |    Reviewed (#663)   |
 |`05-1.md` |[Wejdan AlOtaibi]     | Aug 21  |   Sep 19   |   [AliEl-01]    |  #588 |  Reviewed (#588)     |
 |`05-2.md` |    [Mohammed Almakki]     | Sep 20  | Sep 29             |            | #640 |       |
 |`05-3.md` |    [Mohammed Almakki]     | Sep 20  | Sep 30             |            | #643 |       |
-|`lecture05.sbv`  |||||||
-|`practicum05.sbv`|||||||
 |`06.md` |  [AliEl-01]       | Sep 01  | Sep 09  |            | #530; #587 |       |
 |`06-1.md`|  [AliEl-01]      | Sep 01  | Sep 09  |            | #530; #587 |       |
 |`06-2.md`|  [AliEl-01]      | Sep 09  | Sep 17 |            | #587 |       |
 |`06-3.md`|  [AliEl-01]      | Sep 13 | Sep 17 |            |  #587 |       |
-|`lecture06.sbv`  |||||||
-|`practicum06.sbv`|||||||
 |`07.md` |[AliEl-01] | Sep 19  |  Sep 23   |            |  #587 |       |
 |`07-1.md`|[Raghad Alnouri]| Sep 18|||||
 |`07-2.md`|[Mahmoud Elnaggar]|Sep 18| Sep 18 | [AliEl-01] |#574 | Reviewed (#574) |
@@ -77,7 +68,37 @@
 |`14-1.md`|[Mahmoud Elnaggar]||||||
 |`14-2.md`|[Anass Elhoud]|Sep 19| Sep 26|[Haya Alsharif]|#591|Reviewed (#750)|
 |`14-3.md`|[Mahmoud Elnaggar]||||||
-
+|`15.md` |         |   |              |            |      |       |
+|`15-1.md` |         |   |              |            |      |       |
+|`lecture01.sbv`  | [Haya Alsharif] | |||||
+|`practicum01.sbv`|  ||||||
+|`lecture02.sbv`  | [Aissam Out] | Sep 20 | Sep 30 || #634 ||
+|`practicum02.sbv`|||||||
+|`lecture03.sbv`  |||||||
+|`practicum03.sbv`|||||||
+|`practicum04.sbv`|||||||
+|`lecture05.sbv`  |||||||
+|`practicum05.sbv`|||||||
+|`lecture06.sbv`  |||||||
+|`practicum06.sbv`|||||||
+|`lecture07.sbv`  |||||||
+|`practicum07.sbv`|||||||
+|`lecture08.sbv`  |||||||
+|`practicum08.sbv`|||||||
+|`lecture09.sbv`  |||||||
+|`practicum09.sbv`|||||||
+|`lecture10.sbv`  |||||||
+|`practicum10.sbv`|||||||
+|`lecture11.sbv`  |||||||
+|`practicum11.sbv`|||||||
+|`lecture12.sbv`  |||||||
+|`practicum12.sbv`|||||||
+|`lecture13.sbv`  |||||||
+|`practicum13.sbv`|||||||
+|`lecture14.sbv`  |||||||
+|`practicum14.sbv`|||||||
+|`practicum15A.sbv` |         |   |              |            |      |       |
+|`practicum15B.sbv` |         |   |              |            |      |       |
 
 <!--
 Translator links: use "[username]: link" format to keep the readability of the table above.
