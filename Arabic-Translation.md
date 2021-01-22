@@ -150,7 +150,7 @@ Fukushima (a person name) | فوكوشيما
 Gate | بوابة
 Generalization | التعميم
 Gradients | الانحدارات
-Gradient descent algorithm | خوارزمية الإنحدار التدريجي
+Gradient descent algorithm | خوارزمية الانحدار التدريجي
 Inference | استدلال
 initialization | التهيئة
 Inputs | مدخلات
