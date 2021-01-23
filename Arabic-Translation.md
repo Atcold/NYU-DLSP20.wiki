@@ -19,7 +19,7 @@
 |`01-2.md` | [Ahmed Shahin]     | Aug 20  |  Aug 20   |   [Haya Alsharif]   | #463 |  Reviewed (#590)  |
 |`01-3.md` | [Reem AlYami]         | Aug 20  |  Oct 07   |  [Haya Alsharif]  | #655 | Reviewed (#750)  |
 |`02.md` | [Muhammed Abogazia]         | Aug 20  |  Aug 22  |  [AliEl-01]  | #467 | Reviewed (#587)  |
-|`02-1.md` |         |   |              |            |      |       |
+|`02-1.md` |[Haya Alsharif]|Jan 22|              |            |      |       |
 |`02-2.md` |         |   |              |            |      |       |
 |`02-3.md` |         |   |              |            |      |       |
 |`03.md` | [Aissam Out]            | Aug 22  |  Sep 03 |[Redouane Lguensat]  | #469 |Reviewed (#592)|
