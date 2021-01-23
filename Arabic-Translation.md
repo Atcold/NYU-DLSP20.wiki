@@ -30,8 +30,8 @@
 |`04-1.md` |[Ahmed Alhassan]| Aug 20  | Aug 22  |  [Haya Alsharif]   | #470 | Reviewed (#750)  |
 |`05.md` |    [Ala Alsanabani]     | Aug 22  |   Aug 22  |     [Anass Elhoud]           | #471 |    Reviewed (#663)   |
 |`05-1.md` |[Wejdan AlOtaibi]     | Aug 21  |   Sep 19   |   [AliEl-01]    |  #588 |  Reviewed (#588)     |
-|`05-2.md` |    [Mohammed Almakki]     | Sep 20  | Sep 29             |            | #640 |       |
-|`05-3.md` |    [Mohammed Almakki]     | Sep 20  | Sep 30             |            | #643 |       |
+|`05-2.md` |    [Mohammed Almakki]     | Sep 20  | Sep 29  |[Haya Alsharif]| #640 |       |
+|`05-3.md` |    [Mohammed Almakki]     | Sep 20  | Sep 30  |            | #643 |       |
 |`06.md` |  [AliEl-01]       | Sep 01  | Sep 09  |            | #530; #587 |       |
 |`06-1.md`|  [AliEl-01]      | Sep 01  | Sep 09  |            | #530; #587 |       |
 |`06-2.md`|  [AliEl-01]      | Sep 09  | Sep 17 |            | #587 |       |
