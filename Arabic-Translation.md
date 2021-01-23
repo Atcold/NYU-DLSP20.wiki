@@ -171,7 +171,7 @@ Feed forward | تغذية أمامية
 Fukushima (a person name) | فوكوشيما
 Gate | بوابة
 Generalization | التعميم
-Gradients | الانحدارات
+Gradients | التدرجات
 Gradient descent algorithm | خوارزمية الانحدار التدريجي
 Inference | استدلال
 initialization | التهيئة
