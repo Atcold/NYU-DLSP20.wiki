@@ -26,14 +26,14 @@
 | `02-3.md`   | [AndresCastro]        | March 24   | April 03     |                |      |       |
 | `lecture02.sbv`   | [xcastilla]     | Sep 16     |              |                |      |       |
 | `practicum02.sbv` | [xcastilla]     | Sep 16     |              |                |      |       |
-| `03.md`     | [je-santos]           | March 24   | Apr 3        | [ccaballeroh]  | #585 |Review approved|
-| `03-1.md`   | [je-santos]           | March 24   | Mar 24       | [ccaballeroh]  | #585 |Review approved|
-| `03-2.md`   | [LecJackS]            | April 02   | April 03     | [ccaballeroh]  | #585 |Review approved|
-| `03-3.md`   | [LecJackS]            | April 02   | April 03     | [ccaballeroh]  | #585 |Review approved|
+| `03.md`     | [je-santos]           | March 24   | Apr 3        | [ccaballeroh]  |[#585]|Review approved|
+| `03-1.md`   | [je-santos]           | March 24   | Mar 24       | [ccaballeroh]  |[#585]|Review approved|
+| `03-2.md`   | [LecJackS]            | April 02   | April 03     | [ccaballeroh]  |[#585]|Review approved|
+| `03-3.md`   | [LecJackS]            | April 02   | April 03     | [ccaballeroh]  |[#585]|Review approved|
 | `lecture03.sbv`   | [zxul767]       | Sep 19     |              |                |      |       |
 | `practicum03.sbv` |                 |            |              |                |      |       |
-| `04.md`     | [Manuel Piñar-Molina] | March 25   | Mar 26       | [ccaballeroh]  | #585 |Review approved|
-| `04-1.md`   | [Manuel Piñar-Molina] | March 25   | Mar 26       | [ccaballeroh]  | #585 |Review approved|
+| `04.md`     | [Manuel Piñar-Molina] | March 25   | Mar 26       | [ccaballeroh]  |[#585]|Review approved|
+| `04-1.md`   | [Manuel Piñar-Molina] | March 25   | Mar 26       | [ccaballeroh]  |[#585]|Review approved|
 | `practicum04.sbv` |                 |            |              |                |      |       |
 | `05.md`     | [LecJackS]            | March 25   | Mar 25       |                |      |       |
 | `05-1.md`   | [LecJackS]            | March 25   | Mar 25       |                |      |       |
@@ -56,19 +56,19 @@
 | `09.md`     | [mvortizr]            | Aug 17     | Sep 16       |                |[#577]|       |
 | `09-1.md`   | [mvortizr]            | Aug 17     | Sep 16       |                |[#577]|       |
 | `09-2.md`   | [mvortizr]            | Aug 17     | Sep 16       |                |[#577]|       |
-| `09-3.md`   | [ricalanis]           | Sep 3      | Sep 21       |                |      |       |
-| `10.md`     | [ccaballeroh]         | Sep 3      | Sep 3        |                |      |       |
+| `09-3.md`   | [ricalanis]           | Sep 3      | Sep 21       |                |[#603]|       |
+| `10.md`     | [ccaballeroh]         | Sep 3      | Sep 3        |                |[#489]|       |
 | `10-1.md`   | [jcremona]            | Sep 3      | Sep 6        |                |      |       |
 | `10-2.md`   | [tiagogiraldo]        | Sep 5      | Sep 20       | [xcastilla]    |[#597]|       |
-| `10-3.md`   | [ccaballeroh]         | Sep 6      | Sep 6        |                |      |       |
-| `11.md`     | [juliotorrest]        | Sep 6      | Sep 6        |                |      |       |
-| `11-1.md`   | [alceballosa]         | Sep 9      | Sep 13       |                |      |       |
-| `11-2.md`   | [alceballosa]         | Sep 9      | Sep 15       |                |      |       |
-| `11-3.md`   | [juliotorrest]        | Sep 11     | Sep 20       |                |      |       |
-| `12.md`     | [je-santos]           | Sep 9      |              |                |      |       |
-| `12-1.md`   | [je-santos]           | Sep 9      |              |                |      |       |
-| `12-2.md`   | [GastonMazzei]        | Sep 11     |              | [zxul767]      |      |       |
-| `12-3.md`   | [zxul767]             | Sep 14     | Sep 19       | [xcastilla]    | 555  | accepted|
+| `10-3.md`   | [ccaballeroh]         | Sep 6      | Sep 6        |                |[#515]|       |
+| `11.md`     | [juliotorrest]        | Sep 6      | Sep 6        |                |[#601]|       |
+| `11-1.md`   | [alceballosa]         | Sep 9      | Sep 13       |                |[#545]|       |
+| `11-2.md`   | [alceballosa]         | Sep 9      | Sep 15       |                |[#552]|       |
+| `11-3.md`   | [juliotorrest]        | Sep 11     | Sep 20       |                |[#601]|       |
+| `12.md`     | [je-santos]           | Sep 9      |              |                |[#651]|       |
+| `12-1.md`   | [je-santos]           | Sep 9      |              |                |[#651]|       |
+| `12-2.md`   | [GastonMazzei]        | Sep 11     |              | [zxul767]      |[#570]|       |
+| `12-3.md`   | [zxul767]             | Sep 14     | Sep 19       | [xcastilla]    |[#555]| accepted|
 | `13.md`     | [JonathanVSV]         | Sep 13     | Sep 13       |                |      |       |
 | `13-1.md`   | [JonathanVSV]         | Sep 13     | Sep 13       |                |      |       |
 | `13-2.md`   | [eugeniaft]           | Sep 15     | Sep 20       |                |[#596]|       |
@@ -112,6 +112,17 @@ Translator links: use "[username]: link" format to keep the readability of the t
 [#595]: https://github.com/Atcold/pytorch-Deep-Learning/pull/595
 [#597]: https://github.com/Atcold/pytorch-Deep-Learning/pull/597
 [#596]: https://github.com/Atcold/pytorch-Deep-Learning/pull/596
+[#557]: https://github.com/Atcold/pytorch-Deep-Learning/pull/557
+[#585]: https://github.com/Atcold/pytorch-Deep-Learning/pull/585
+[#603]: https://github.com/Atcold/pytorch-Deep-Learning/pull/603
+[#489]: https://github.com/Atcold/pytorch-Deep-Learning/pull/489
+[#515]: https://github.com/Atcold/pytorch-Deep-Learning/pull/515
+[#601]: https://github.com/Atcold/pytorch-Deep-Learning/pull/601
+[#545]: https://github.com/Atcold/pytorch-Deep-Learning/pull/545
+[#552]: https://github.com/Atcold/pytorch-Deep-Learning/pull/552
+[#651]: https://github.com/Atcold/pytorch-Deep-Learning/pull/651
+[#570]: https://github.com/Atcold/pytorch-Deep-Learning/pull/570
+[#555]: https://github.com/Atcold/pytorch-Deep-Learning/pull/555
 
 # Terminology conventions
 
