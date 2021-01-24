@@ -58,7 +58,7 @@
 | `09-2.md`   | [mvortizr]            | Aug 17     | Sep 16       |                |[#557]|       |
 | `09-3.md`   | [ricalanis]           | Sep 3      | Sep 21       |                |[#603]|       |
 | `10.md`     | [ccaballeroh]         | Sep 3      | Sep 3        |                |[#489]|       |
-| `10-1.md`   | [jcremona]            | Sep 3      | Sep 6        |                |      |       |
+| `10-1.md`   | [jcremona]            | Sep 3      | Sep 6        |                |[#512]|       |
 | `10-2.md`   | [tiagogiraldo]        | Sep 5      | Sep 20       | [xcastilla]    |[#597]|       |
 | `10-3.md`   | [ccaballeroh]         | Sep 6      | Sep 6        |                |[#515]|       |
 | `11.md`     | [juliotorrest]        | Sep 6      | Sep 6        |                |[#601]|       |
@@ -126,6 +126,7 @@ Translator links: use "[username]: link" format to keep the readability of the t
 [#551]: https://github.com/Atcold/pytorch-Deep-Learning/pull/551
 [#688]: https://github.com/Atcold/pytorch-Deep-Learning/pull/688
 [#550]: https://github.com/Atcold/pytorch-Deep-Learning/pull/550
+[#512]: https://github.com/Atcold/pytorch-Deep-Learning/pull/512
 
 # Terminology conventions
 
