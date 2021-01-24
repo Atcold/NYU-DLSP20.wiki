@@ -19,7 +19,7 @@
 |`01-2.md` | [Ahmed Shahin]     | Aug 20  |  Aug 20   |   [Haya Alsharif]   | #463 |  Reviewed (#590)  |
 |`01-3.md` | [Reem AlYami]         | Aug 20  |  Oct 07   |  [Haya Alsharif]  | #655 | Reviewed (#750)  |
 |`02.md` | [Muhammed Abogazia]         | Aug 20  |  Aug 22  |  [AliEl-01]  | #467 | Reviewed (#587)  |
-|`02-1.md` |[Haya Alsharif]|Jan 22|              |            |      |       |
+|`02-1.md` |[Haya Alsharif]|Jan 22| Jan 24   |            |  #750    |       |
 |`02-2.md` |         |   |              |            |      |       |
 |`02-3.md` |         |   |              |            |      |       |
 |`03.md` | [Aissam Out]            | Aug 22  |  Sep 03 |[Redouane Lguensat]  | #469 |Reviewed (#592)|
@@ -30,7 +30,7 @@
 |`04-1.md` |[Ahmed Alhassan]| Aug 20  | Aug 22  |  [Haya Alsharif]   | #470 | Reviewed (#750)  |
 |`05.md` |    [Ala Alsanabani]     | Aug 22  |   Aug 22  |     [Anass Elhoud]           | #471 |    Reviewed (#663)   |
 |`05-1.md` |[Wejdan AlOtaibi]     | Aug 21  |   Sep 19   |   [AliEl-01]    |  #588 |  Reviewed (#588)     |
-|`05-2.md` |    [Mohammed Almakki]     | Sep 20  | Sep 29  |[Haya Alsharif]| #640 |       |
+|`05-2.md` |    [Mohammed Almakki]     | Sep 20  | Sep 29  |[Haya Alsharif]| #640 | Reviewed (#750)  |
 |`05-3.md` |    [Mohammed Almakki]     | Sep 20  | Sep 30  |            | #643 |       |
 |`06.md` |  [AliEl-01]       | Sep 01  | Sep 09  |            | #530; #587 |       |
 |`06-1.md`|  [AliEl-01]      | Sep 01  | Sep 09  |            | #530; #587 |       |
