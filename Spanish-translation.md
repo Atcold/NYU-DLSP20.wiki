@@ -65,18 +65,18 @@
 | `11-1.md`   | [alceballosa]         | Sep 9      | Sep 13       |                |[#545]|       |
 | `11-2.md`   | [alceballosa]         | Sep 9      | Sep 15       |                |[#552]|       |
 | `11-3.md`   | [juliotorrest]        | Sep 11     | Sep 20       |                |[#601]|       |
-| `12.md`     | [je-santos]           | Sep 9      |              |                |[#651]|       |
-| `12-1.md`   | [je-santos]           | Sep 9      |              |                |[#651]|       |
-| `12-2.md`   | [GastonMazzei]        | Sep 11     |              | [zxul767]      |[#570]|       |
+| `12.md`     | [je-santos]           | Sep 9      | Sep 14       |                |[#651]|       |
+| `12-1.md`   | [je-santos]           | Sep 9      | Oct 05       |                |[#651]|       |
+| `12-2.md`   | [GastonMazzei]        | Sep 11     | Sep 18       | [zxul767]      |[#570]|       |
 | `12-3.md`   | [zxul767]             | Sep 14     | Sep 19       | [xcastilla]    |[#555]| accepted|
-| `13.md`     | [JonathanVSV]         | Sep 13     | Sep 13       |                |      |       |
-| `13-1.md`   | [JonathanVSV]         | Sep 13     | Sep 13       |                |      |       |
-| `13-2.md`   | [eugeniaft]           | Sep 15     | Sep 20       |                |[#596]|       |
-| `13-3.md`   | [xcastilla]           | Sep 16     | Sep 20       |                |[#595] |       |
-| `14.md`     |  [lcipolina]          | Sep 11     |   Sep 15     |                |      |       |
-| `14-1.md`   |  [lcipolina]          | Sep 11     |   Sep 15     | [zxul767]      |      |       |
-| `14-2.md`   |  [lcipolina]          | Sep 11     |   Sep 15     |                |      |       |
-| `14-3.md`   |  [lcipolina]          | Sep 11     |   Sep 15     |                |      |       |
+| `13.md`     | [JonathanVSV]         | Sep 13     | Sep 13       |                |[#551]|       |
+| `13-1.md`   | [JonathanVSV]         | Sep 13     | Sep 13       |                |[#688]|       |
+| `13-2.md`   | [eugeniaft]           | Sep 15     | Sep 20       | [GastonMazzei] |[#596]|       |
+| `13-3.md`   | [xcastilla]           | Sep 16     | Sep 20       | [GastonMazzei] |[#595]|       |
+| `14.md`     |  [lcipolina]          | Sep 11     |   Sep 15     | [zxul767]      |[#550]|       |
+| `14-1.md`   |  [lcipolina]          | Sep 11     |   Sep 15     | [zxul767]      |[#550]|       |
+| `14-2.md`   |  [lcipolina]          | Sep 11     |   Sep 15     | [zxul767]      |[#550]|       |
+| `14-3.md`   |  [lcipolina]          | Sep 11     |   Sep 15     | [zxul767]      |[#550]|       |
 
 <!--
 Translator links: use "[username]: link" format to keep the readability of the table above.
@@ -123,6 +123,9 @@ Translator links: use "[username]: link" format to keep the readability of the t
 [#651]: https://github.com/Atcold/pytorch-Deep-Learning/pull/651
 [#570]: https://github.com/Atcold/pytorch-Deep-Learning/pull/570
 [#555]: https://github.com/Atcold/pytorch-Deep-Learning/pull/555
+[#551]: https://github.com/Atcold/pytorch-Deep-Learning/pull/551
+[#688]: https://github.com/Atcold/pytorch-Deep-Learning/pull/688
+[#550]: https://github.com/Atcold/pytorch-Deep-Learning/pull/550
 
 # Terminology conventions
 
