@@ -54,7 +54,7 @@
 |`10-3.md`|[roaaAbuluka]      |Sep 18|||||
 |`11.md`  |[AliEl-01]|Sep 18|Sep 23||#587||
 |`11-1.md`| |  |||||
-|`11-2.md`|[Mohamed Al Salti]|Oct 08|||||
+|`11-2.md`|||||||
 |`11-3.md`|[Mohammed Mahfoud]  | Oct 08 ||||
 |`12.md`  |[AliEl-01]|Sep 18|Sep 23||#587||
 |`12-1.md`|[NabilMak]|Sep 20|||||
