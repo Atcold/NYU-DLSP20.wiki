@@ -41,9 +41,9 @@
 |`07-2.md`|[Mahmoud Elnaggar]|Sep 18| Sep 18 | [AliEl-01] |#574 | Reviewed (#574) |
 |`07-3.md`|[Mahmoud Elnaggar]|Sep 18| Sep 18 | |#574 | |
 |`08.md`  |[Abderrahmane]|Oct 04| Oct 08 ||#650	||
-|`08-1.md`|[Mohamed AboTaleb]|Sep 18|||||
-|`08-2.md`|[Mohamed AboTaleb]|Sep 18|||||
-|`08-3.md`|[Mohamed AboTaleb]|Sep 18|||||
+|`08-1.md`|||||||
+|`08-2.md`|||||||
+|`08-3.md`|||||||
 |`09.md`  |[roaaAbuluka]      |Sep 18|||||
 |`09-1.md`|[roaaAbuluka]      |Sep 18|||||
 |`09-2.md`|[roaaAbuluka]      |Sep 18|||||
@@ -65,9 +65,9 @@
 |`13-2.md`|[Anass Elhoud]|Sep 19|||||
 |`13-3.md`|[Abderrahmane]|Sep 28|Oct 03|[AliEl-01]|#650|Reviewed (#650)|
 |`14.md`  |[AliEl-01]|Sep 18|Sep 23||#587||
-|`14-1.md`|[Mahmoud Elnaggar]|Sep 19|||||
+|`14-1.md`|||||||
 |`14-2.md`|[Anass Elhoud]|Sep 19| Sep 26|[Haya Alsharif]|#591|Reviewed (#750)|
-|`14-3.md`|[Mahmoud Elnaggar]|Sep 19|||||
+|`14-3.md`|||||||
 |`15.md` |         |   |              |            |      |       |
 |`15-1.md` |         |   |              |            |      |       |
 |`15-2.md` |         |   |              |            |      |       |
