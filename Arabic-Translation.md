@@ -177,6 +177,7 @@ Graph | رسم بياني
 Inference | استدلال
 initialization | التهيئة
 Inputs | مدخلات
+Jacobian | جاكوبية
 Kernel | مرشخ
 Layer | طبقة
 Learning rate | معدل التعلم 
