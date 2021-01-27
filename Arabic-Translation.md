@@ -173,6 +173,7 @@ Gate | بوابة
 Generalization | التعميم
 Gradients | التدرجات
 Gradient descent algorithm | خوارزمية الانحدار التدريجي
+Graph | رسم بياني
 Inference | استدلال
 initialization | التهيئة
 Inputs | مدخلات
