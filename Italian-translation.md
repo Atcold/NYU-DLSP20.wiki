@@ -68,7 +68,7 @@
 |`11-3.md`  | [Francesca]         | Sept. 4    | Sept. 13     |   [Stefano]|      |*In Review*|
 |`12.md`    | [Francesca]         |            |              |            |      |       |
 |`12-1.md`  | [Francesca]         |            |              |            |      |       |
-|`12-2.md`  | [Marco]             | 01/10/21   |              |[Francesca] |      |       |
+|`12-2.md`  | [Marco]             | 01/10/21   | 01/28/21     |[Francesca] |#755  |       |
 |`12-3.md`  |                     |            |              |[Francesca] |      |       |
 |`13.md`    | [Alessio]           |  Sept 3rd  |              |            |      |       |
 |`13-1.md`  | [Alessio]           |            |              |            |      |       |
