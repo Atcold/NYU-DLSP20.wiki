@@ -97,11 +97,11 @@ A translation is considered finished once the "Revision Status" indicates "OK".
 | `lecture06.sbv`   | [lbourdois]     | WIP (done need to be add online)     |              |                |
 | `practicum06.sbv` |                 | WIP (done need to be add online)     |              |                |
 | `lecture07.sbv`   | [lbourdois]     | WIP (done need to be add online)     |              |                |
-| `practicum07.sbv` |                 | WIP        |              |                |
+| `practicum07.sbv` |                 | WIP (done need to be add online)     |              |                |
 | `lecture08.sbv`   | [lbourdois]     | WIP (done but need Yann's opinion <br> for the translation of few words)     |              |                |
-| `practicum08.sbv` |                 |            |              |                |
-| `lecture09.sbv`   | [lbourdois]     | WIP (done need to be add online)    |              |                |
-| `practicum09.sbv` |                 |            |              |                |
+| `practicum08.sbv` |                 | WIP (done need to be add online)     |              |                |
+| `lecture09.sbv`   | [lbourdois]     | WIP (done need to be add online)     |              |                |
+| `practicum09.sbv` |                 | WIP           |              |                |
 | `lecture10.sbv`   | [lbourdois]     | WIP (done but need Yann's opinion <br> for the translation of few words)     |              |                |
 | `practicum10.sbv` |                 |            |              |                |
 | `lecture11.sbv`   | [lbourdois]     |  WIP       |              |                |
@@ -112,7 +112,8 @@ A translation is considered finished once the "Revision Status" indicates "OK".
 | `practicum13.sbv` |                 |            |              |                |
 | `lecture14.sbv`   |                 |            |              |                |
 | `practicum14.sbv` |                 |            |              |                |
-| `practicum15.sbv` |                 |            |              |                |
+| `practicum15A.sbv`|                 |            |              |                |
+| `practicum15B.sbv`|                 |            |              |                |
 
 <!--
 Translator links: use "[username]: link" format to keep the readability of the table above.
