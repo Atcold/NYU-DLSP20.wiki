@@ -69,7 +69,7 @@
 |`12.md`    | [Francesca]         |            |              |            |      |       |
 |`12-1.md`  | [Francesca]         |            |              |            |      |       |
 |`12-2.md`  | [Marco]             | 01/10/21   | 01/28/21     |[Francesca] |#755  |       |
-|`12-3.md`  |                     |            |              |[Francesca] |      |       |
+|`12-3.md`  | [Marco]             | 01/29/21   | 02/05/21     |[Francesca] |      |       |
 |`13.md`    | [Alessio]           |  Sept 3rd  |              |            |      |       |
 |`13-1.md`  | [Alessio]           |            |              |            |      |       |
 |`13-2.md`  | [Alessio]           |            |              |            |      |       |
