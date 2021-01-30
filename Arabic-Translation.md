@@ -175,8 +175,9 @@ Gradients | التدرجات
 Gradient descent algorithm | خوارزمية الانحدار التدريجي
 Graph | رسم بياني
 Inference | استدلال
-initialization | التهيئة
+Initialization | التهيئة
 Inputs | مدخلات
+Input Space | مساحة المدخلات
 Jacobian | جاكوبية
 Kernel | مرشخ
 Layer | طبقة
