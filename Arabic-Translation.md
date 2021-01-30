@@ -164,7 +164,7 @@ Cross entropy Loss | خسارة مقدار الاضطراب البيني
 Dropout | الإسقاط
 Dampening Factor | عامل اخماد
 Entropy | مقدار الاضطراب
-Feature/s | خاصية / خواص
+Feature/s | خاصية / خصائص
 Features representations | تمثيلات الخصائص
 Feed forward | تغذية أمامية
 Fukushima (a person name) | فوكوشيما
