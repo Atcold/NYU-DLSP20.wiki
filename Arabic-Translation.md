@@ -164,7 +164,6 @@ Cross entropy Loss | خسارة مقدار الاضطراب البيني
 Dropout | الإسقاط
 Dampening Factor | عامل اخماد
 Entropy | مقدار الاضطراب
-Feature |
 Feature/s | خاصية / خواص
 Features representations | تمثيلات الخصائص
 Feed forward | تغذية أمامية
