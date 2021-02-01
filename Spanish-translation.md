@@ -24,8 +24,8 @@
 | `02-1.md`   | [JuanMartinez]        | March 24   | Sep 10       | [JonathanVSV]  |      |       |
 | `02-2.md`   | [AndresCastro]        | March 24   | March 27     |                |      |       |
 | `02-3.md`   | [AndresCastro]        | March 24   | April 03     |                |      |       |
-| `lecture02.sbv`   |     | Sep 16     |              |                |      |       |
-| `practicum02.sbv` |     | Sep 16     |              |                |      |       |
+| `lecture02.sbv`   |                 |            |              |                |      |       |
+| `practicum02.sbv` |                 |            |              |                |      |       |
 | `03.md`     | [je-santos]           | March 24   | Apr 3        | [ccaballeroh]  |[#585]|Review approved|
 | `03-1.md`   | [je-santos]           | March 24   | Mar 24       | [ccaballeroh]  |[#585]|Review approved|
 | `03-2.md`   | [LecJackS]            | April 02   | April 03     | [ccaballeroh]  |[#585]|Review approved|
