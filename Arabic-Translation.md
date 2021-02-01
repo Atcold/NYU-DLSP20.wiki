@@ -23,7 +23,7 @@
 |`02-2.md` |[Haya Alsharif]| Jan 25, 2021 | Jan 27, 2021 |            | #750  |       |
 |`02-3.md` |[Haya Alsharif]| Jan 27, 2021  | Feb 01, 2021  |            | #750  |       |
 |`03.md` | [Aissam Out]            | Aug 22  |  Sep 03 |[Redouane Lguensat]  | #469 |Reviewed (#592)|
-|`03-1.md` |  |  |              |            |      |       |
+|`03-1.md` |[Haya Alsharif]| Feb 02, 2021 |              |            |      |       |
 |`03-2.md` |[Mohamed Adel Musallam]| Aug 20  |  Sep 06  | [Haya Alsharif] |    #476   | Reviewed (#750) |
 |`03-3.md` |[Mohamed Adel Musallam]| Aug 27  |  Sep 19  | [AliEl-01]  |    #586   |  Reviewed (#586)  |
 |`04.md` |[Ahmed Alhassan]| Aug 20  |  Aug 22  |     [Anass Elhoud]        | #470 |     Reviewed (#663)  |
