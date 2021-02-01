@@ -19,9 +19,9 @@
 |`01-2.md` | [Ahmed Shahin]     | Aug 20  |  Aug 20   |   [Haya Alsharif]   | #463 |  Reviewed (#590)  |
 |`01-3.md` | [Reem AlYami]         | Aug 20  |  Oct 07   |  [Haya Alsharif]  | #655 | Reviewed (#750)  |
 |`02.md` | [Muhammed Abogazia]         | Aug 20  |  Aug 22  |  [AliEl-01]  | #467 | Reviewed (#587)  |
-|`02-1.md` |[Haya Alsharif]|Jan 22| Jan 24   |            |  #750    |       |
-|`02-2.md` |[Haya Alsharif]| Jan 25 | Jan 27 |            | #750  |       |
-|`02-3.md` |[Haya Alsharif]| Jan 27  |              |            |      |       |
+|`02-1.md` |[Haya Alsharif]|Jan 22, 2021| Jan 24, 2021   |            |  #750    |       |
+|`02-2.md` |[Haya Alsharif]| Jan 25, 2021 | Jan 27, 2021 |            | #750  |       |
+|`02-3.md` |[Haya Alsharif]| Jan 27, 2021  |              |            |      |       |
 |`03.md` | [Aissam Out]            | Aug 22  |  Sep 03 |[Redouane Lguensat]  | #469 |Reviewed (#592)|
 |`03-1.md` |  |  |              |            |      |       |
 |`03-2.md` |[Mohamed Adel Musallam]| Aug 20  |  Sep 06  | [Haya Alsharif] |    #476   | Reviewed (#750) |
@@ -195,11 +195,12 @@ Noise | تشويش / مشوش
 Normalization | مساواة / تسوية
 Normalized probability density | كثافة احتمالية مسوّاه
 Nonlinear | غير خطية
-Optimization | التحسين الأقصى
-Overfitting | فرط التخصيص / الإفراط في التلاؤم
 Objective function | دالة الهدف
 Objects | عناصر
 Object detection | الكشف عن العناصر
+One-hot encoding | ترميز فعال ذو بت واحد
+Optimization | التحسين الأقصى
+Overfitting | فرط التخصيص / الإفراط في التلاؤم
 Outputs | مخرجات
 Parameter/s | معامل / معاملات
 Perceptron | Perceptron
