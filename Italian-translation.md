@@ -8,9 +8,13 @@
 - Try to keep the translation of terms consistent with the #Terms table below. If you're unsure about a translation, ask on Slack, have no fear :)
 - After having completed the review, create another Pull Request. Write the PR number in the *Notes* column of the workload distribution, like so "*Reviewed (#000)*". When the PR is approved, write **Review approved** in the same column.
 
+# Coordinators
+
+[Marco]
+
 # Workload distribution
 
-**The official workload distribution table has been replaced with a Google Sheet accessible only to the coordinators. Please notify the coordinators when you want to pick up some new work. This table is for reference only.**
+**The official workload distribution table has been replaced with a Google Sheet accessible only to the coordinators (see above). Please notify the coordinators via Slack when you want to pick up some new work. This table is for reference only.**
 
 Please type the dates in the MM/DD/YY format as well.
 
