@@ -10,7 +10,11 @@
 
 # Workload distribution
 
-| File name | Translate           | Start Date | Publish Date | Reviewers  | PR   | Notes |
+**The official workload distribution table has been replaced with a Google Sheet accessible only to the coordinators. Please notify the coordinators when you want to pick up some new work. This table is for reference only.**
+
+Please type the dates in the MM/DD/YY format as well.
+
+| File name | Translate           | Start Date | Due Date | Reviewers  | PR   | Notes |
 |:----------|:-----------         |:-----------|:-----------  |:-------    |:---- |:----- |
 |`README.md`| [Nantas]            | March      | March        | [Francesca]|      | Review approved |
 |`index.md` | [Nantas]            | March      | March        |            |      |       |
