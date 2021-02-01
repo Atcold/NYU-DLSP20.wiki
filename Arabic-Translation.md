@@ -174,7 +174,7 @@ Generalization | التعميم
 Gradients | التدرجات
 Gradient descent algorithm | خوارزمية الانحدار التدريجي
 Graph | رسم بياني
-Inference | استدلال
+Inference | استدلال/تنبؤ
 Initialization | التهيئة
 Inputs | مدخلات
 Input Space | مساحة المدخلات
