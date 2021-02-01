@@ -155,6 +155,7 @@ Backpropagation | الانتشار الخلفي | الانتشار الرَّج�
 Bayes' theorem | قاعدة بايز
 Bayesian inference | استدلال بايزي
 Classifier | مصنف
+Confidence interval | مجال الثقة
 Convolution neural nets | الشبكات العصبية الالتفافية
 Contrastive methods | أساليب التباين
 Convex functions | الدوال المحدبة
@@ -183,6 +184,7 @@ Layer | طبقة
 Learning rate | معدل التعلم 
 Linear interpolation | الإستيفاء الخطي
 Linear transformations | التحويلات الخطية
+Loglikelihood | أرجحية لوغاريثمية
 Loss | مقدار الخسارة
 Margin | هامش
 Mask | غطاء
