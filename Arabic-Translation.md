@@ -179,7 +179,7 @@ Initialization | التهيئة
 Inputs | مدخلات
 Input Space | مساحة المدخلات
 Jacobian | جاكوبية
-Kernel | مرشخ
+Kernel | مرشح (but most are using نواة)
 Layer | طبقة
 Learning rate | معدل التعلم 
 Linear interpolation | الإستيفاء الخطي
