@@ -32,8 +32,8 @@
 |`05-1.md` |[Wejdan AlOtaibi]     | Aug 21  |   Sep 19   |   [AliEl-01]    |  #588 |  Reviewed (#588)     |
 |`05-2.md` |    [Mohammed Almakki]     | Sep 20  | Sep 29  |[Haya Alsharif]| #640 |Reviewed (#750)|
 |`05-3.md` |    [Mohammed Almakki]     | Sep 20  | Sep 30  |[Haya Alsharif]| #643 |Reviewed (#750)|
-|`06.md` |  [AliEl-01]       | Sep 01  | Sep 09  |            | #530; #587 |       |
-|`06-1.md`|  [AliEl-01]      | Sep 01  | Sep 09  |            | #530; #587 |       |
+|`06.md` |  [AliEl-01]       | Sep 01  | Sep 09  |[Haya Alsharif]| #544 |Reviewed (#750)|
+|`06-1.md`|  [AliEl-01]      | Sep 01  | Sep 09  |            | #544 |       |
 |`06-2.md`|  [AliEl-01]      | Sep 09  | Sep 17 |            | #587 |       |
 |`06-3.md`|  [AliEl-01]      | Sep 13 | Sep 17 |            |  #587 |       |
 |`07.md` |[AliEl-01] | Sep 19  |  Sep 23   |            |  #587 |       |
