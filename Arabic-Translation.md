@@ -185,6 +185,7 @@ Learning rate | معدل التعلم
 Linear interpolation | الإستيفاء الخطي
 Linear transformations | التحويلات الخطية
 Loglikelihood | أرجحية لوغاريثمية
+Long Short-Term Memory | الذاكرة قصيرة المدى المطولة
 Loss | مقدار الخسارة
 Margin | هامش
 Mask | غطاء
