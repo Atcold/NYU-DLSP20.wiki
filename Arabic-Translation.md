@@ -178,6 +178,7 @@ Inference | استدلال/تنبؤ
 Initialization | التهيئة
 Inputs | مدخلات
 Input Space | مساحة المدخلات
+Jacobian matrix | مصفوفة جاكوبية
 Kernel | مرشح (but most are using نواة)
 Layer | طبقة
 Learning rate | معدل التعلم 
