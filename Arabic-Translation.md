@@ -71,7 +71,7 @@
 |`15.md` |         |   |              |            |      |       |
 |`15-1.md` |         |   |              |            |      |       |
 |`15-2.md` |         |   |              |            |      |       |
-|`lecture01.sbv`  | [Haya Alsharif] | Sep 20|||||
+|`lecture01.sbv`  | ||||||
 |`practicum01.sbv`|  ||||||
 |`lecture02.sbv`  | [Aissam Out] | Sep 20 | Sep 30 || #634 ||
 |`practicum02.sbv`|||||||
