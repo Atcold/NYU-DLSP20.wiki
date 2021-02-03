@@ -234,6 +234,7 @@ Visual cortex |   القشرة البصرية / اللحاء البصري
 Vectors | متجهات
 Underfitting | التقصير في التلاؤم
 Unsupervised learning | التعلم بدون إشراف
+Upsample | تكبير
 
 Term| Explanation | First defined
 --- | --- | ---
