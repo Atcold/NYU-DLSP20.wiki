@@ -198,6 +198,7 @@ Noise | تشويش / مشوش
 Normalization | مساواة / تسوية
 Normalized probability density | كثافة احتمالية مسوّاه
 Nonlinear | غير خطية
+Non-maximum suppression | إخماد القيم الدنيا
 Objective function | دالة الهدف
 Objects | عناصر
 Object detection | الكشف عن العناصر
