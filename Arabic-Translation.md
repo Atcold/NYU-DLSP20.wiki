@@ -12,27 +12,27 @@
 
 | File name | Translate            | Start Date | Publish Date| Reviewers  | PR   | Notes |
 |:----------|:-----------          |:-----------|:-----------  |:-------    |:---- |:----- |
-|`README.md`|  [Anass Elhoud]      | Aug 20  | Aug 28             |  [Haya Alsharif]     |   #499     | Reviewed (#615) |
-|`index.md` |    [Anass Elhoud]                | Aug  20   |  Aug 28     | [Haya Alsharif]   |   #499     | Reviewed (#750)  |
-|`01.md` | [Anass Elhoud]          | Aug 20  |          Aug  30       |      [Haya Alsharif]      | #499     |  Reviewed (#590)  |
-|`01-1.md` | [Haya Alsharif]       | Sep 18 | Sep 19 |        [AliEl-01]    |   #589   | Reviewed (#590) |
-|`01-2.md` | [Ahmed Shahin]     | Aug 20  |  Aug 20   |   [Haya Alsharif]   | #463 |  Reviewed (#590)  |
-|`01-3.md` | [Reem AlYami]         | Aug 20  |  Oct 07   |  [Haya Alsharif]  | #655 | Reviewed (#750)  |
-|`02.md` | [Muhammed Abogazia]         | Aug 20  |  Aug 22  |  [Haya Alsharif]  | #467 | Reviewed (#750)  |
-|`02-1.md` |[Haya Alsharif] | Feb 03, 2021 | Feb 03, 2021  |            |#759|       |
-|`02-2.md` |[Haya Alsharif]| Jan 25, 2021 | Jan 27, 2021 |            | #750  |       |
-|`02-3.md` |[Haya Alsharif]| Jan 27, 2021  | Feb 01, 2021  |            | #750  |       |
+|`README.md`|[Anass Elhoud]| Aug 20  | Aug 28             |  [Haya Alsharif]     |   #499     | Reviewed (#615) |
+|`index.md` |[Anass Elhoud]| Aug  20   |  Aug 28     | [Haya Alsharif]   |   #499     | Reviewed (#759)  |
+|`01.md`    |[Anass Elhoud]| Aug 20  |          Aug  30       |      [Haya Alsharif]      | #499     |  Reviewed (#590)  |
+|`01-1.md` | [Haya Alsharif]| Sep 18 | Sep 19 |        [AliEl-01]    |   #589   | Reviewed (#590) |
+|`01-2.md` | [Ahmed Shahin]| Aug 20  |  Aug 20   |   [Haya Alsharif]   | #463 |  Reviewed (#590)  |
+|`01-3.md` | [Reem AlYami]| Aug 20  |  Oct 07   |  [Haya Alsharif]  | #655 | Reviewed (#759)  |
+|`02.md` | [Muhammed Abogazia]| Aug 20  |  Aug 22  |  [Haya Alsharif]  | #467 | Reviewed (#759)  |
+|`02-1.md` |[Haya Alsharif]|Jan 22, 2021| Jan 24, 2021   |            |  #759    |       |
+|`02-2.md` |[Haya Alsharif]| Jan 25, 2021 | Jan 27, 2021 |            | #759  |       |
+|`02-3.md` |[Haya Alsharif]| Jan 27, 2021  | Feb 01, 2021  |            | #759  |       |
 |`03.md` | [Aissam Out]            | Aug 22  |  Sep 03 |[Redouane Lguensat]  | #469 |Reviewed (#592)|
 |`03-1.md` |[Haya Alsharif]| Feb 02, 2021 |              |            |      |       |
-|`03-2.md` |[Mohamed Adel Musallam]| Aug 20  |  Sep 06  | [Haya Alsharif] |    #476   | Reviewed (#750) |
+|`03-2.md` |[Mohamed Adel Musallam]| Aug 20  |  Sep 06  | [Haya Alsharif] |    #476   | Reviewed (#759) |
 |`03-3.md` |[Mohamed Adel Musallam]| Aug 27  |  Sep 19  | [AliEl-01]  |    #586   |  Reviewed (#586)  |
 |`04.md` |[Ahmed Alhassan]| Aug 20  |  Aug 22  |     [Anass Elhoud]        | #470 |     Reviewed (#663)  |
-|`04-1.md` |[Ahmed Alhassan]| Aug 20  | Aug 22  |  [Haya Alsharif]   | #470 | Reviewed (#750)  |
+|`04-1.md` |[Ahmed Alhassan]| Aug 20  | Aug 22  |  [Haya Alsharif]   | #470 | Reviewed (#759)  |
 |`05.md` |    [Ala Alsanabani]     | Aug 22  |   Aug 22  |     [Anass Elhoud]           | #471 |    Reviewed (#663)   |
 |`05-1.md` |[Wejdan AlOtaibi]     | Aug 21  |   Sep 19   |   [AliEl-01]    |  #588 |  Reviewed (#588)     |
-|`05-2.md` |    [Mohammed Almakki]     | Sep 20  | Sep 29  |[Haya Alsharif]| #640 |Reviewed (#750)|
-|`05-3.md` |    [Mohammed Almakki]     | Sep 20  | Sep 30  |[Haya Alsharif]| #643 |Reviewed (#750)|
-|`06.md` |  [AliEl-01]       | Sep 01  | Sep 09  |[Haya Alsharif]| #544 |Reviewed (#750)|
+|`05-2.md` |    [Mohammed Almakki]     | Sep 20  | Sep 29  |[Haya Alsharif]| #640 |Reviewed (#759)|
+|`05-3.md` |    [Mohammed Almakki]     | Sep 20  | Sep 30  |[Haya Alsharif]| #643 |Reviewed (#759)|
+|`06.md` |  [AliEl-01]       | Sep 01  | Sep 09  |[Haya Alsharif]| #544 |Reviewed (#759)|
 |`06-1.md`|  [AliEl-01]      | Sep 01  | Sep 09  |            | #544 |       |
 |`06-2.md`|  [AliEl-01]      | Sep 09  | Sep 17 |            | #587 |       |
 |`06-3.md`|  [AliEl-01]      | Sep 13 | Sep 17 |            |  #587 |       |
@@ -66,7 +66,7 @@
 |`13-3.md`|[Abderrahmane]|Sep 28|Oct 03|[AliEl-01]|#650|Reviewed (#650)|
 |`14.md`  |[AliEl-01]|Sep 18|Sep 23||#587||
 |`14-1.md`|||||||
-|`14-2.md`|[Anass Elhoud]|Sep 19| Sep 26|[Haya Alsharif]|#591|Reviewed (#750)|
+|`14-2.md`|[Anass Elhoud]|Sep 19| Sep 26|[Haya Alsharif]|#591|Reviewed (#759)|
 |`14-3.md`|||||||
 |`15.md` |         |   |              |            |      |       |
 |`15-1.md` |         |   |              |            |      |       |
@@ -245,4 +245,4 @@ SVM | Support Vector Machines |
 SGA | Stochastic Gradient Ascent |
 SGD | Stochastic Gradient Descent | `01-1.md`
 
-<!--|`02-1.md` |[Haya Alsharif]|Jan 22, 2021| Jan 24, 2021   |            |  #750    |       |-->
+
