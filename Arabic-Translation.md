@@ -174,6 +174,7 @@ Generalization | التعميم
 Gradients | التدرجات
 Gradient descent algorithm | خوارزمية الانحدار التدريجي
 Graph | رسم بياني
+Hypernetwork | الشبكة الفائقة
 Inference | استدلال/تنبؤ
 Initialization | التهيئة
 Inputs | مدخلات
