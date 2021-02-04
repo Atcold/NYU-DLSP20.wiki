@@ -231,6 +231,7 @@ Support Vector Machines |آلة المتجهات الداعمة
 Target propagation | الانتشار المستهدف
 Tensor | موتر
 Threshold | الحد الأدنى
+Transpose | منقول
 Weighted sum | مجموع موزون
 Weight matrix | مصفوفة الأوزان
 Visual cortex |   القشرة البصرية / اللحاء البصري
