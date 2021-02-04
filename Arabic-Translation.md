@@ -218,6 +218,7 @@ Self supervised learning | التعلم بالإشراف الذاتي
 Semantic segmentation | التقسيم الدلالي
 Shift | إزاحة 
 Shift equivariance | إزاحة متساوية التغير
+Space; Parameter Space | فضاء؛ فضاء المعاملات
 Sparsity | التناثر
 Stride | خطوة انتقالية
 Structure | هيكل
