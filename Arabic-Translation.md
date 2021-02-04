@@ -169,6 +169,7 @@ Feature/s | خاصية / خصائص
 Features representations | تمثيلات الخصائص
 Feed forward | تغذية أمامية
 Fukushima (a person name) | فوكوشيما
+Functional modules | وحدات الوظيفية
 Gate | بوابة
 Generalization | التعميم
 Gradients | التدرجات
