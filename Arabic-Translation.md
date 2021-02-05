@@ -166,6 +166,7 @@ Dropout | الإسقاط
 Dampening Factor | عامل اخماد
 Entropy | مقدار الاضطراب
 Feature/s | خاصية / خصائص
+Features mapping | ربط الخصائص
 Features representations | تمثيلات الخصائص
 Feed forward | تغذية أمامية
 Fukushima (a person name) | فوكوشيما
