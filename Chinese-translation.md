@@ -70,8 +70,12 @@
 |`13-3.md`  | [Jonathan Sum]  |  2020-09-16 | 2020-09-17 |  |||
 |`14.md`  |[Jonathan Sum]| 2020-09-03 | 2020-09-04  |||
 |`14-1.md`  | [titusjgr] | 2020-09-18 |
-|`14-2.md`  
-|`14-3.md`  | [Mingyang]  |  2020-09-03  |||
+|`14-2.md`  | [Yang Zhou] | 2021-01-31 | 2021-01-31 |||
+|`14-3.md`  | [Yang Zhou] | 2021-02-03  | 2021-02-03 |||
+|`15.md`    | [Yang Zhou] | 2021-02-04 | 2021-02-04 |||
+|`15-1.md`  | [Yang Zhou] | 2021-02-04 | 2021-02-04 |||
+|`15-2.md`  | [Yang Zhou] | 2021-02-04 | 2021-02-05 |||
+
 
 <!--
 Translator links: use "[username]: link" format to keep the readability of the table above.
@@ -94,7 +98,7 @@ Translator links: use "[username]: link" format to keep the readability of the t
 [Zeping Zhan]: https://github.com/zepingz
 [Jonathan Sum]: https://github.com/JonathanSum
 [Che Wang]: https://github.com/watchernyu
-
+[Yang Zhou]: https://github.com/makeecat
 # Terminology conventions
 
 ## Terms
