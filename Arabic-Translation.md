@@ -195,6 +195,7 @@ Mask | غطاء
 Mini-batching | التحزيم الصغير 
 Minima | الحدود الدنيا
 Model | نموذج
+Motif detection | اكتشاف الفكرة الرئيسية
 Multiplicative interactions | تفاعلات مضاعفة
 Neural network | الشبكات العصبية
 Noise | تشويش / مشوش
