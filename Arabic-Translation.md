@@ -234,6 +234,7 @@ Target propagation | الانتشار المستهدف
 Tensor | موتر
 Threshold | الحد الأدنى
 Transpose | منقول
+Weight sharing | مشاركة الأوزان
 Weighted sum | مجموع موزون
 Weight matrix | مصفوفة الأوزان
 Visual cortex |   القشرة البصرية / اللحاء البصري
