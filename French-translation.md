@@ -93,18 +93,18 @@ A translation is considered finished once the "Revision Status" indicates "OK".
 | `practicum03.sbv` | [lbourdois]     | WIP (done need to be add online)     |              |                |
 | `practicum04.sbv` | [lbourdois]     | WIP (done need to be add online)     |              |                |
 | `lecture05.sbv`   | [lbourdois]     | WIP (done but need to be check when <br> corrections of English file will be available) |            |         |
-| `practicum05.sbv` |                 | WIP (done need to be add online)     |              |                |
+| `practicum05.sbv` | [lbourdois]     | WIP (done need to be add online)     |              |                |
 | `lecture06.sbv`   | [lbourdois]     | WIP (done need to be add online)     |              |                |
-| `practicum06.sbv` |                 | WIP (done need to be add online)     |              |                |
+| `practicum06.sbv` | [lbourdois]     | WIP (done need to be add online)     |              |                |
 | `lecture07.sbv`   | [lbourdois]     | WIP (done need to be add online)     |              |                |
-| `practicum07.sbv` |                 | WIP (done need to be add online)     |              |                |
+| `practicum07.sbv` | [lbourdois]     | WIP (done need to be add online)     |              |                |
 | `lecture08.sbv`   | [lbourdois]     | WIP (done but need Yann's opinion <br> for the translation of few words)     |              |                |
-| `practicum08.sbv` |                 | WIP (done need to be add online)     |              |                |
+| `practicum08.sbv` | [lbourdois]     | WIP (done need to be add online)     |              |                |
 | `lecture09.sbv`   | [lbourdois]     | WIP (done need to be add online)     |              |                |
-| `practicum09.sbv` |                 | WIP           |              |                |
+| `practicum09.sbv` | [lbourdois]     | WIP (done need to be add online)     |              |                |
 | `lecture10.sbv`   | [lbourdois]     | WIP (done but need Yann's opinion <br> for the translation of few words)     |              |                |
-| `practicum10.sbv` |                 |            |              |                |
-| `lecture11.sbv`   | [lbourdois]     |  WIP       |              |                |
+| `practicum10.sbv` | [lbourdois]     | WIP (done need to be add online)     |              |                |
+| `lecture11.sbv`   | [lbourdois]     | WIP        |              |                |
 | `practicum11.sbv` |                 |            |              |                |
 | `lecture12.sbv`   | [lbourdois]     |  WIP (done but need Yann's opinion <br> for the translation of few words)    |              |                |
 | `practicum12.sbv` |                 |            |              |                |
