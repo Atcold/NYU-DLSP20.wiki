@@ -35,7 +35,7 @@
 |`06.md`    |[AliEl-01]         | Sep 01       | Sep 09       |[Haya Alsharif]    | #544 | Reviewed (#759) |
 |`06-1.md`  |[AliEl-01]         | Sep 01       | Sep 09       |[Haya Alsharif]    | #544 | Reviewed (#759) |
 |`06-2.md`  |[AliEl-01]         | Sep 09       | Sep 17       |[Haya Alsharif]    | #587 | Reviewed (#759) |
-|`06-3.md`  |[AliEl-01]         | Sep 13       | Sep 17       |                   | #587 |                 |
+|`06-3.md`  |[AliEl-01]         | Sep 13       | Sep 17       |[Haya Alsharif]    | #587 |                 |
 |`07.md`    |[AliEl-01]         | Sep 19       | Sep 23       |                   | #587 |                 |
 |`07-1.md`  |[Haya Alsharif]    | Feb 07, 2021 |              |                   |      |                 |
 |`07-2.md`  |[Mahmoud Elnaggar] | Sep 18       | Sep 18       |[AliEl-01]         | #574 | Reviewed (#574) |
