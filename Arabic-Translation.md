@@ -173,7 +173,7 @@ Fukushima (a person name) | فوكوشيما
 Functional modules | وحدات الوظيفية
 Gate | بوابة
 Generalization | التعميم
-Gradients | التدرجات
+Gradients | الانحدارات / التدرجات
 Gradient descent algorithm | خوارزمية الانحدار التدريجي
 Graph | رسم بياني
 Hypernetwork | الشبكة الفائقة
