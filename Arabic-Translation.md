@@ -192,6 +192,7 @@ Long Short-Term Memory | الذاكرة قصيرة المدى المطولة
 Loss | مقدار الخسارة
 Margin | هامش
 Mask | غطاء
+Maximum Likelihood | الاحتمال الأقصى
 Mini-batching | التحزيم الصغير 
 Minima | الحدود الدنيا
 Model | نموذج
