@@ -104,8 +104,8 @@ A translation is considered finished once the "Revision Status" indicates "OK".
 | `practicum09.sbv` | [lbourdois]     | WIP (done need to be add online)     |              |                |
 | `lecture10.sbv`   | [lbourdois]     | WIP (done but need Yann's opinion <br> for the translation of few words)     |              |                |
 | `practicum10.sbv` | [lbourdois]     | WIP (done need to be add online)     |              |                |
-| `lecture11.sbv`   | [lbourdois]     | WIP        |              |                |
-| `practicum11.sbv` |                 |            |              |                |
+| `lecture11.sbv`   | [lbourdois]     | WIP (done but need Yann's opinion <br> for the translation of few words)     |              |                |
+| `practicum11.sbv` | [lbourdois]     |  WIP       |              |                |
 | `lecture12.sbv`   | [lbourdois]     |  WIP (done but need Yann's opinion <br> for the translation of few words)    |              |                |
 | `practicum12.sbv` |                 |            |              |                |
 | `lecture13.sbv`   |                 |            |              |                |
