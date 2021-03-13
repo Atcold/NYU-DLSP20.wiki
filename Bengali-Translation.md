@@ -41,10 +41,10 @@
 |`05-3.md`  |[Tawheed](https://github.com/tawheedrony)             |            |              |            |       |       |
 | `lecture05.sbv`   |             |            |              |            |       |       |
 | `practicum05.sbv` |             |            |              |            |       |       |
-|`06.md`    |[Mahbuba Tasmin](https://github.com/Tasmin153)             |            |              |            |[#764](https://github.com/Atcold/pytorch-Deep-Learning/pull/764)       |       |
-|`06-1.md`  |[Mahbuba Tasmin](https://github.com/Tasmin153)             |            |              |            |[#764](https://github.com/Atcold/pytorch-Deep-Learning/pull/764)       |       |
-|`06-2.md`  |[Mahbuba Tasmin](https://github.com/Tasmin153)             |            |              |            |[#764](https://github.com/Atcold/pytorch-Deep-Learning/pull/764)       |       |
-|`06-3.md`  |[Mahbuba Tasmin ](https://github.com/Tasmin153)             |            |              |            |[#764](https://github.com/Atcold/pytorch-Deep-Learning/pull/764)       |       |
+|`06.md`    |[Mahbuba Tasmin](https://github.com/Tasmin153)             |December 30 2020            |March 11 2021              |            |[#764](https://github.com/Atcold/pytorch-Deep-Learning/pull/764)       |       |
+|`06-1.md`  |[Mahbuba Tasmin](https://github.com/Tasmin153)             |December 30 2020            |March 11 2021              |            |[#764](https://github.com/Atcold/pytorch-Deep-Learning/pull/764)       |       |
+|`06-2.md`  |[Mahbuba Tasmin](https://github.com/Tasmin153)             |December 30 2020            |March 11 2021              |            |[#764](https://github.com/Atcold/pytorch-Deep-Learning/pull/764)       |       |
+|`06-3.md`  |[Mahbuba Tasmin ](https://github.com/Tasmin153)             |December 30 2020            |March 11 2021              |            |[#764](https://github.com/Atcold/pytorch-Deep-Learning/pull/764)       |       |
 |`07.md`    |[Ferdous](https://github.com/Hriday039)             |            |              |            |       |       |
 |`07-1.md`  |[Ferdous](https://github.com/Hriday039)              |            |              |            |       |       |
 |`07-2.md`  |[Ferdous](https://github.com/Hriday039)             |            |              |            |       |       |
