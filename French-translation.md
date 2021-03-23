@@ -105,13 +105,13 @@ A translation is considered finished once the "Revision Status" indicates "OK".
 | `lecture10.sbv`   | [lbourdois]     | WIP (done but need Yann's opinion <br> for the translation of few words)     |              |                |
 | `practicum10.sbv` | [lbourdois]     | WIP (done need to be add online)     |              |                |
 | `lecture11.sbv`   | [lbourdois]     | WIP (done but need Yann's opinion <br> for the translation of few words)     |              |                |
-| `practicum11.sbv` | [lbourdois]     | WIP       |              |                |
-| `lecture12.sbv`   | [lbourdois]     | WIP (done but need Yann's opinion <br> for the translation of few words)    |              |                |
+| `practicum11.sbv` | [lbourdois]     | WIP (done need to be add online)       |              |                |
+| `lecture12.sbv`   | [lbourdois]     | WIP (done but need Yann's opinion <br> for the translation of few words)     |              |                |
 | `practicum12.sbv` | [lbourdois]     | WIP (done need to be add online)     |              |                |
-| `lecture13.sbv`   |                 |            |              |                |
-| `practicum13.sbv` |                 |            |              |                |
-| `lecture14.sbv`   |                 |            |              |                |
-| `practicum14.sbv` |                 |            |              |                |
+| `lecture13.sbv`   | [lbourdois]     | WIP (done but need Xavier's opinion <br> for the translation of few words)   |              |                |
+| `practicum13.sbv` | [lbourdois]     | WIP            |              |                |
+| `lecture14.sbv`   | [lbourdois]     | WIP            |              |                |
+| `practicum14.sbv` | [lbourdois]     | WIP            |              |                |
 | `practicum15A.sbv`| [lbourdois]     | WIP (done need to be add online)     |              |                |
 | `practicum15B.sbv`| [lbourdois]     | WIP (done need to be add online)     |              |                |
 
