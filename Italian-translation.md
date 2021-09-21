@@ -78,14 +78,17 @@ Please type the dates in the MM/DD/YY format as well.
 |`12-1.md`  | [Francesca]         |            |              |            |      |       |
 |`12-2.md`  | [Marco]             | 01/10/21   | 01/28/21     |[Francesca] |#755  |       |
 |`12-3.md`  | [Marco]             | 01/29/21   | 02/05/21     |[Francesca] |      |       |
-|`13.md`    | [Alessio]           |  Sept 3rd  |              |            |      |       |
-|`13-1.md`  | [Alessio]           |            |              |            |      |       |
-|`13-2.md`  | [Alessio]           |            |              |            |      |       |
-|`13-3.md`  | [Alessio]           |            |              |            |      |       |
-|`14.md`    | [Marco]             | October 12 |              |            |      |       |
-|`14-1.md`  | [Marco]             |            |              |            |      |       |
+|`13.md`    |                     |            |              |            |      |       |
+|`13-1.md`  |                     |            |              |            |      |       |
+|`13-2.md`  |                     |            |              |            |      |       |
+|`13-3.md`  |                     |            |              |            |      |       |
+|`14.md`    |                     |            |              |            |      |       |
+|`14-1.md`  |                     |            |              |            |      |       |
 |`14-2.md`  |                     |            |              |            |      |       |
 |`14-3.md`  |                     |            |              |            |      |       |
+|`15.md`    |                     |            |              |            |      |       |
+|`15-1.md`  |                     |            |              |            |      |       |
+|`15-2.md`  |                     |            |              |            |      |       |
 
 <!--
 Translator links: use "[username]: link" format to keep the readability of the table above.
