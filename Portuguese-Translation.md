@@ -4,7 +4,7 @@
 
 ### Guidelines for reviewers:
 
-- Try to pick up *all* of the files from the same week. Most of the time, EN files from the same week are homogeneous in writers, topics, and style. We wish to keep the structure consistent also in the portuguese files. Especially if the portuguese translations are authored by different people, try to keep the translation of terms, particularly the technical and mathematical ones, consistent throughout the files.
+- Try to pick up *all* of the files from the same week. Most of the time, EN files from the same week are homogeneous in writers, topics, and style. We wish to keep the structure consistent also in the PT files. Especially if the PT translations are authored by different people, try to keep the translation of terms, particularly the technical and mathematical ones, consistent throughout the files.
 - Try to keep the translation of terms consistent with the #Terms table below. If you're unsure about a translation, ask on Slack, have no fear :)
 - After having completed the review, create another Pull Request. Write the PR number in the *Notes* column of the workload distribution, like so "*Reviewed (#000)*". When the PR is approved, write **Review approved** in the same column.
 
@@ -14,69 +14,69 @@
 |:----------|:----------- | :--------- | :----------- |:-------    | :-----| :-----|
 |`README.md`|             |            |              |            |       |       |
 |`index.md` |             |            |              |            |       |       |
-|`01.md`    |             |            |              |            |       |       |
-|`01-1.md`  |             |            |              |            |       |       |
-|`01-2.md`  |             |            |              |            |       |       |
-|`01-3.md`  |             |            |              |            |       |       |
-| `lecture01.sbv`   |             |            |              |            |       |       |
-| `practicum01.sbv` |             |            |              |            |       |       |
-|`02.md`    |             |            |              |            |       |       |
-|`02-1.md`  |             |            |              |            |       |       |
-|`02-2.md`  |             |            |              |            |       |       |
-|`02-3.md`  |             |            |              |            |       |       |
-| `lecture02.sbv`   |             |            |              |            |       |       |
-| `practicum02.sbv` |             |            |              |            |       |       |
-|`03.md`    |             |            |              |            |       |       |
-|`03-1.md`  |             |            |              |            |       |       |
-|`03-2.md`  |             |            |              |            |       |       |
-|`03-3.md`  |             |            |              |            |       |       |
-| `lecture03.sbv`   |             |            |              |            |       |       |
-| `practicum03.sbv` |             |            |              |            |       |       |
-|`04.md`    |             |            |              |            |       |       |
-|`04-1.md`  |             |            |              |            |       |       |
-| `practicum04.sbv` |             |            |              |            |       |       |
-|`05.md`    |             |            |              |            |       |       |
-|`05-1.md`  |             |            |              |            |       |       |
-|`05-2.md`  |             |            |              |            |       |       |
-|`05-3.md`  |             |            |              |            |       |       |
-| `lecture05.sbv`   |             |            |              |            |       |       |
-| `practicum05.sbv` |             |            |              |            |       |       |
-|`06.md`    |             |            |              |            |       |       |
-|`06-1.md`  |             |            |              |            |       |       |
-|`06-2.md`  |             |            |              |            |       |       |
-|`06-3.md`  |             |            |              |            |       |       |
-|`07.md`    |             |            |              |            |       |       |
-|`07-1.md`  |             |            |              |            |       |       |
-|`07-2.md`  |             |            |              |            |       |       |
-|`07-3.md`  |             |            |              |            |       |       |
-|`08.md`    |             |            |              |            |       |       |
-|`08-1.md`  |             |            |              |            |       |       |
-|`08-2.md`  |             |            |              |            |       |       |
-|`08-3.md`  |             |            |              |            |       |       |
-|`09.md`    |             |            |              |            |       |       |
-|`09-1.md`  |             |            |              |            |       |       |
-|`09-2.md`  |             |            |              |            |       |       |
-|`09-3.md`  |             |            |              |            |       |       |
-|`10.md`    |             |            |              |            |       |       |
-|`10-1.md`  |             |            |              |            |       |       |
-|`10-2.md`  |             |            |              |            |       |       |
-|`10-3.md`  |             |            |              |            |       |       |
-|`11.md`    |             |            |              |            |       |       |
-|`11-1.md`  |             |            |              |            |       |       |
-|`11-2.md`  |             |            |              |            |       |       |
-|`11-3.md`  |             |            |              |            |       |       |
-|`12.md`    |             |            |              |            |       |       |
-|`12-1.md`  |             |            |              |            |       |       |
-|`12-2.md`  |             |            |              |            |       |       |
-|`12-3.md`  |             |            |              |            |       |       |
-|`13.md`    |             |            |              |            |       |       |
-|`13-1.md`  |             |            |              |            |       |       |
-|`13-2.md`  |             |            |              |            |       |       |
-|`13-3.md`  |             |            |              |            |       |       |
-|`14.md`    |             |            |              |            |       |       |
-|`14-1.md`  |             |            |              |            |       |       |
-|`14-2.md`  |             |            |              |            |       |       |
-|`14-3.md`  |             |            |              |            |       |       |
+|`01.md`    | [luis-sribeiro ] |            |              |            |       |       |
+|`01-1.md`  | [luis-sribeiro ] |            |              |            |       |       |
+|`01-2.md`  | [luis-sribeiro ] |            |              |            |       |       |
+|`01-3.md`  | [luis-sribeiro ] |            |              |            |       |       |
+| `lecture01.sbv`   | [luis-sribeiro ] |            |              |            |       |       |
+| `practicum01.sbv` | [luis-sribeiro ] |            |              |            |       |       |
+|`02.md`    | [lnncrs] |            |              |            |       |       |
+|`02-1.md`  | [lnncrs] |            |              |            |       |       |
+|`02-2.md`  | [lnncrs] |            |              |            |       |       |
+|`02-3.md`  | [lnncrs] |            |              |            |       |       |
+| `lecture02.sbv`   | [lnncrs] |            |              |            |       |       |
+| `practicum02.sbv` | [lnncrs] |            |              |            |       |       |
+|`03.md`    | [cmicelifarias] |            |              |            |       |       |
+|`03-1.md`  | [cmicelifarias] |            |              |            |       |       |
+|`03-2.md`  | [cmicelifarias] |            |              |            |       |       |
+|`03-3.md`  | [cmicelifarias] |            |              |            |       |       |
+| `lecture03.sbv`   | [cmicelifarias] |            |              |            |       |       |
+| `practicum03.sbv` | [cmicelifarias] |            |              |            |       |       |
+|`04.md`    | [leonsolon] |            |              |            |       |       |
+|`04-1.md`  | [leonsolon] |            |              |            |       |       |
+| `practicum04.sbv` | [leonsolon] |            |              |            |       |       |
+|`05.md`    | [felipeschiavon] |            |              |            |       |       |
+|`05-1.md`  | [felipeschiavon] |            |              |            |       |       |
+|`05-2.md`  | [felipeschiavon] |            |              |            |       |       |
+|`05-3.md`  | [felipeschiavon] |            |              |            |       |       |
+| `lecture05.sbv`   | [felipeschiavon] |            |              |            |       |       |
+| `practicum05.sbv` | [felipeschiavon] |            |              |            |       |       |
+|`06.md`    | [bernardolago] |            |              |            |       |       |
+|`06-1.md`  | [bernardolago] |            |              |            |       |       |
+|`06-2.md`  | [bernardolago] |            |              |            |       |       |
+|`06-3.md`  | [bernardolago] |            |              |            |       |       |
+|`07.md`    | [luis-sribeiro ] |            |              |            |       |       |
+|`07-1.md`  | [luis-sribeiro ] |            |              |            |       |       |
+|`07-2.md`  | [luis-sribeiro ] |            |              |            |       |       |
+|`07-3.md`  | [luis-sribeiro ] |            |              |            |       |       |
+|`08.md`    | [lnncrs] |            |              |            |       |       |
+|`08-1.md`  | [lnncrs] |            |              |            |       |       |
+|`08-2.md`  | [lnncrs] |            |              |            |       |       |
+|`08-3.md`  | [lnncrs] |            |              |            |       |       |
+|`09.md`    | [cmicelifarias] |            |              |            |       |       |
+|`09-1.md`  | [cmicelifarias] |            |              |            |       |       |
+|`09-2.md`  | [cmicelifarias] |            |              |            |       |       |
+|`09-3.md`  | [cmicelifarias] |            |              |            |       |       |
+|`10.md`    | [leonsolon] |            |              |            |       |       |
+|`10-1.md`  | [leonsolon] |            |              |            |       |       |
+|`10-2.md`  | [leonsolon] |            |              |            |       |       |
+|`10-3.md`  | [leonsolon] |            |              |            |       |       |
+|`11.md`    | [felipeschiavon] |            |              |            |       |       |
+|`11-1.md`  | [felipeschiavon] |            |              |            |       |       |
+|`11-2.md`  | [felipeschiavon] |            |              |            |       |       |
+|`11-3.md`  | [felipeschiavon] |            |              |            |       |       |
+|`12.md`    | [bernardolago] |            |              |            |       |       |
+|`12-1.md`  | [bernardolago] |            |              |            |       |       |
+|`12-2.md`  | [bernardolago] |            |              |            |       |       |
+|`12-3.md`  | [bernardolago] |            |              |            |       |       |
+|`13.md`    | [luis-sribeiro ] |            |              |            |       |       |
+|`13-1.md`  | [luis-sribeiro ] |            |              |            |       |       |
+|`13-2.md`  | [luis-sribeiro ] |            |              |            |       |       |
+|`13-3.md`  | [luis-sribeiro ] |            |              |            |       |       |
+|`14.md`    | [lnncrs] |            |              |            |       |       |
+|`14-1.md`  | [lnncrs] |            |              |            |       |       |
+|`14-2.md`  | [lnncrs] |            |              |            |       |       |
+|`14-3.md`  | [lnncrs] |            |              |            |       |       |
 
 <!--
 Translator links: use "[username]: link" format to keep the readability of the table above.
