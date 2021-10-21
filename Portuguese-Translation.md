@@ -14,12 +14,12 @@
 |:----------|:----------- | :--------- | :----------- |:-------    | :-----| :-----|
 |`README.md`|             |            |              |            |       |       |
 |`index.md` |             |            |              |            |       |       |
-|`01.md`    | [Luis Ribeiro ] |            |              |            |       |       |
-|`01-1.md`  | [Luis Ribeiro ] |            |              |            |       |       |
-|`01-2.md`  | [Luis Ribeiro ] |            |              |            |       |       |
-|`01-3.md`  | [Luis Ribeiro ] |            |              |            |       |       |
-| `lecture01.sbv`   | [Luis Ribeiro ] |            |              |            |       |       |
-| `practicum01.sbv` | [Luis Ribeiro ] |            |              |            |       |       |
+|`01.md`    | [Luis Ribeiro] |            |              |            |       |       |
+|`01-1.md`  | [Luis Ribeiro] |            |              |            |       |       |
+|`01-2.md`  | [Luis Ribeiro] |            |              |            |       |       |
+|`01-3.md`  | [Luis Ribeiro] |            |              |            |       |       |
+| `lecture01.sbv`   | [Luis Ribeiro] |            |              |            |       |       |
+| `practicum01.sbv` | [Luis Ribeiro] |            |              |            |       |       |
 |`02.md`    | [Lenin Cristi] |            |              |            |       |       |
 |`02-1.md`  | [Lenin Cristi] |            |              |            |       |       |
 |`02-2.md`  | [Lenin Cristi] |            |              |            |       |       |
@@ -45,38 +45,38 @@
 |`06-1.md`  | [Bernardo Lago] |            |              |            |       |       |
 |`06-2.md`  | [Bernardo Lago] |            |              |            |       |       |
 |`06-3.md`  | [Bernardo Lago] |            |              |            |       |       |
-|`07.md`    | [Luis Ribeiro ] |            |              |            |       |       |
-|`07-1.md`  | [Luis Ribeiro ] |            |              |            |       |       |
-|`07-2.md`  | [Luis Ribeiro ] |            |              |            |       |       |
-|`07-3.md`  | [Luis Ribeiro ] |            |              |            |       |       |
-|`08.md`    | [Lenin Cristi] |            |              |            |       |       |
-|`08-1.md`  | [Lenin Cristi] |            |              |            |       |       |
-|`08-2.md`  | [Lenin Cristi] |            |              |            |       |       |
-|`08-3.md`  | [Lenin Cristi] |            |              |            |       |       |
-|`09.md`    | [Claudio de Farias] |            |              |            |       |       |
-|`09-1.md`  | [Claudio de Farias] |            |              |            |       |       |
-|`09-2.md`  | [Claudio de Farias] |            |              |            |       |       |
-|`09-3.md`  | [Claudio de Farias] |            |              |            |       |       |
-|`10.md`    | [Leon Solon] |            |              |            |       |       |
-|`10-1.md`  | [Leon Solon] |            |              |            |       |       |
-|`10-2.md`  | [Leon Solon] |            |              |            |       |       |
-|`10-3.md`  | [Leon Solon] |            |              |            |       |       |
-|`11.md`    | [Felipe Schiavon] |            |              |            |       |       |
-|`11-1.md`  | [Felipe Schiavon] |            |              |            |       |       |
-|`11-2.md`  | [Felipe Schiavon] |            |              |            |       |       |
-|`11-3.md`  | [Felipe Schiavon] |            |              |            |       |       |
-|`12.md`    | [Bernardo Lago] |            |              |            |       |       |
-|`12-1.md`  | [Bernardo Lago] |            |              |            |       |       |
-|`12-2.md`  | [Bernardo Lago] |            |              |            |       |       |
-|`12-3.md`  | [Bernardo Lago] |            |              |            |       |       |
-|`13.md`    | [Luis Ribeiro ] |            |              |            |       |       |
-|`13-1.md`  | [Luis Ribeiro ] |            |              |            |       |       |
-|`13-2.md`  | [Luis Ribeiro ] |            |              |            |       |       |
-|`13-3.md`  | [Luis Ribeiro ] |            |              |            |       |       |
-|`14.md`    | [Lenin Cristi] |            |              |            |       |       |
-|`14-1.md`  | [Lenin Cristi] |            |              |            |       |       |
-|`14-2.md`  | [Lenin Cristi] |            |              |            |       |       |
-|`14-3.md`  | [Lenin Cristi] |            |              |            |       |       |
+|`07.md`    | [Luiz Glatzl] |            |              |            |       |       |
+|`07-1.md`  | [Luiz Glatzl] |            |              |            |       |       |
+|`07-2.md`  | [Luiz Glatzl] |            |              |            |       |       |
+|`07-3.md`  | [Luiz Glatzl] |            |              |            |       |       |
+|`08.md`    | [Luis Ribeiro] |            |              |            |       |       |
+|`08-1.md`  | [Luis Ribeiro] |            |              |            |       |       |
+|`08-2.md`  | [Luis Ribeiro] |            |              |            |       |       |
+|`08-3.md`  | [Luis Ribeiro] |            |              |            |       |       |
+|`09.md`    | [Lenin Cristi] |            |              |            |       |       |
+|`09-1.md`  | [Lenin Cristi] |            |              |            |       |       |
+|`09-2.md`  | [Lenin Cristi] |            |              |            |       |       |
+|`09-3.md`  | [Lenin Cristi] |            |              |            |       |       |
+|`10.md`    | [Claudio de Farias] |            |              |            |       |       |
+|`10-1.md`  | [Claudio de Farias] |            |              |            |       |       |
+|`10-2.md`  | [Claudio de Farias] |            |              |            |       |       |
+|`10-3.md`  | [Claudio de Farias] |            |              |            |       |       |
+|`11.md`    | [Leon Solon] |            |              |            |       |       |
+|`11-1.md`  | [Leon Solon] |            |              |            |       |       |
+|`11-2.md`  | [Leon Solon] |            |              |            |       |       |
+|`11-3.md`  | [Leon Solon] |            |              |            |       |       |
+|`12.md`    | [Felipe Schiavon] |            |              |            |       |       |
+|`12-1.md`  | [Felipe Schiavon] |            |              |            |       |       |
+|`12-2.md`  | [Felipe Schiavon] |            |              |            |       |       |
+|`12-3.md`  | [Felipe Schiavon] |            |              |            |       |       |
+|`13.md`    | [Bernardo Lago] |            |              |            |       |       |
+|`13-1.md`  | [Bernardo Lago] |            |              |            |       |       |
+|`13-2.md`  | [Bernardo Lago] |            |              |            |       |       |
+|`13-3.md`  | [Bernardo Lago] |            |              |            |       |       |
+|`14.md`    | [Luiz Glatzl] |            |              |            |       |       |
+|`14-1.md`  | [Luiz Glatzl] |            |              |            |       |       |
+|`14-2.md`  | [Luiz Glatzl] |            |              |            |       |       |
+|`14-3.md`  | [Luiz Glatzl] |            |              |            |       |       |
 
 <!--
 Translator links: use "[username]: link" format to keep the readability of the table above.
@@ -88,6 +88,7 @@ Translator links: use "[username]: link" format to keep the readability of the t
 [Leon Solon]:  https://github.com/leonsolon
 [Lenin Cristi]:  https://github.com/lnncrs
 [Luis Ribeiro]:  https://github.com/luis-sribeiro
+[Luiz Glatzl]:  https://github.com/luizglatzl
 
 # Terminology conventions
 
