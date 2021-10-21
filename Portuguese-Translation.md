@@ -14,73 +14,80 @@
 |:----------|:----------- | :--------- | :----------- |:-------    | :-----| :-----|
 |`README.md`|             |            |              |            |       |       |
 |`index.md` |             |            |              |            |       |       |
-|`01.md`    | [luis-sribeiro ] |            |              |            |       |       |
-|`01-1.md`  | [luis-sribeiro ] |            |              |            |       |       |
-|`01-2.md`  | [luis-sribeiro ] |            |              |            |       |       |
-|`01-3.md`  | [luis-sribeiro ] |            |              |            |       |       |
-| `lecture01.sbv`   | [luis-sribeiro ] |            |              |            |       |       |
-| `practicum01.sbv` | [luis-sribeiro ] |            |              |            |       |       |
-|`02.md`    | [lnncrs] |            |              |            |       |       |
-|`02-1.md`  | [lnncrs] |            |              |            |       |       |
-|`02-2.md`  | [lnncrs] |            |              |            |       |       |
-|`02-3.md`  | [lnncrs] |            |              |            |       |       |
-| `lecture02.sbv`   | [lnncrs] |            |              |            |       |       |
-| `practicum02.sbv` | [lnncrs] |            |              |            |       |       |
-|`03.md`    | [cmicelifarias] |            |              |            |       |       |
-|`03-1.md`  | [cmicelifarias] |            |              |            |       |       |
-|`03-2.md`  | [cmicelifarias] |            |              |            |       |       |
-|`03-3.md`  | [cmicelifarias] |            |              |            |       |       |
-| `lecture03.sbv`   | [cmicelifarias] |            |              |            |       |       |
-| `practicum03.sbv` | [cmicelifarias] |            |              |            |       |       |
-|`04.md`    | [leonsolon] |            |              |            |       |       |
-|`04-1.md`  | [leonsolon] |            |              |            |       |       |
-| `practicum04.sbv` | [leonsolon] |            |              |            |       |       |
-|`05.md`    | [felipeschiavon] |            |              |            |       |       |
-|`05-1.md`  | [felipeschiavon] |            |              |            |       |       |
-|`05-2.md`  | [felipeschiavon] |            |              |            |       |       |
-|`05-3.md`  | [felipeschiavon] |            |              |            |       |       |
-| `lecture05.sbv`   | [felipeschiavon] |            |              |            |       |       |
-| `practicum05.sbv` | [felipeschiavon] |            |              |            |       |       |
-|`06.md`    | [bernardolago] |            |              |            |       |       |
-|`06-1.md`  | [bernardolago] |            |              |            |       |       |
-|`06-2.md`  | [bernardolago] |            |              |            |       |       |
-|`06-3.md`  | [bernardolago] |            |              |            |       |       |
-|`07.md`    | [luis-sribeiro ] |            |              |            |       |       |
-|`07-1.md`  | [luis-sribeiro ] |            |              |            |       |       |
-|`07-2.md`  | [luis-sribeiro ] |            |              |            |       |       |
-|`07-3.md`  | [luis-sribeiro ] |            |              |            |       |       |
-|`08.md`    | [lnncrs] |            |              |            |       |       |
-|`08-1.md`  | [lnncrs] |            |              |            |       |       |
-|`08-2.md`  | [lnncrs] |            |              |            |       |       |
-|`08-3.md`  | [lnncrs] |            |              |            |       |       |
-|`09.md`    | [cmicelifarias] |            |              |            |       |       |
-|`09-1.md`  | [cmicelifarias] |            |              |            |       |       |
-|`09-2.md`  | [cmicelifarias] |            |              |            |       |       |
-|`09-3.md`  | [cmicelifarias] |            |              |            |       |       |
-|`10.md`    | [leonsolon] |            |              |            |       |       |
-|`10-1.md`  | [leonsolon] |            |              |            |       |       |
-|`10-2.md`  | [leonsolon] |            |              |            |       |       |
-|`10-3.md`  | [leonsolon] |            |              |            |       |       |
-|`11.md`    | [felipeschiavon] |            |              |            |       |       |
-|`11-1.md`  | [felipeschiavon] |            |              |            |       |       |
-|`11-2.md`  | [felipeschiavon] |            |              |            |       |       |
-|`11-3.md`  | [felipeschiavon] |            |              |            |       |       |
-|`12.md`    | [bernardolago] |            |              |            |       |       |
-|`12-1.md`  | [bernardolago] |            |              |            |       |       |
-|`12-2.md`  | [bernardolago] |            |              |            |       |       |
-|`12-3.md`  | [bernardolago] |            |              |            |       |       |
-|`13.md`    | [luis-sribeiro ] |            |              |            |       |       |
-|`13-1.md`  | [luis-sribeiro ] |            |              |            |       |       |
-|`13-2.md`  | [luis-sribeiro ] |            |              |            |       |       |
-|`13-3.md`  | [luis-sribeiro ] |            |              |            |       |       |
-|`14.md`    | [lnncrs] |            |              |            |       |       |
-|`14-1.md`  | [lnncrs] |            |              |            |       |       |
-|`14-2.md`  | [lnncrs] |            |              |            |       |       |
-|`14-3.md`  | [lnncrs] |            |              |            |       |       |
+|`01.md`    | [Luis Ribeiro ] |            |              |            |       |       |
+|`01-1.md`  | [Luis Ribeiro ] |            |              |            |       |       |
+|`01-2.md`  | [Luis Ribeiro ] |            |              |            |       |       |
+|`01-3.md`  | [Luis Ribeiro ] |            |              |            |       |       |
+| `lecture01.sbv`   | [Luis Ribeiro ] |            |              |            |       |       |
+| `practicum01.sbv` | [Luis Ribeiro ] |            |              |            |       |       |
+|`02.md`    | [Lenin Cristi] |            |              |            |       |       |
+|`02-1.md`  | [Lenin Cristi] |            |              |            |       |       |
+|`02-2.md`  | [Lenin Cristi] |            |              |            |       |       |
+|`02-3.md`  | [Lenin Cristi] |            |              |            |       |       |
+| `lecture02.sbv`   | [Lenin Cristi] |            |              |            |       |       |
+| `practicum02.sbv` | [Lenin Cristi] |            |              |            |       |       |
+|`03.md`    | [Claudio de Farias] |            |              |            |       |       |
+|`03-1.md`  | [Claudio de Farias] |            |              |            |       |       |
+|`03-2.md`  | [Claudio de Farias] |            |              |            |       |       |
+|`03-3.md`  | [Claudio de Farias] |            |              |            |       |       |
+| `lecture03.sbv`   | [Claudio de Farias] |            |              |            |       |       |
+| `practicum03.sbv` | [Claudio de Farias] |            |              |            |       |       |
+|`04.md`    | [Leon Solon] |            |              |            |       |       |
+|`04-1.md`  | [Leon Solon] |            |              |            |       |       |
+| `practicum04.sbv` | [Leon Solon] |            |              |            |       |       |
+|`05.md`    | [Felipe Schiavon] |            |              |            |       |       |
+|`05-1.md`  | [Felipe Schiavon] |            |              |            |       |       |
+|`05-2.md`  | [Felipe Schiavon] |            |              |            |       |       |
+|`05-3.md`  | [Felipe Schiavon] |            |              |            |       |       |
+| `lecture05.sbv`   | [Felipe Schiavon] |            |              |            |       |       |
+| `practicum05.sbv` | [Felipe Schiavon] |            |              |            |       |       |
+|`06.md`    | [Bernardo Lago] |            |              |            |       |       |
+|`06-1.md`  | [Bernardo Lago] |            |              |            |       |       |
+|`06-2.md`  | [Bernardo Lago] |            |              |            |       |       |
+|`06-3.md`  | [Bernardo Lago] |            |              |            |       |       |
+|`07.md`    | [Luis Ribeiro ] |            |              |            |       |       |
+|`07-1.md`  | [Luis Ribeiro ] |            |              |            |       |       |
+|`07-2.md`  | [Luis Ribeiro ] |            |              |            |       |       |
+|`07-3.md`  | [Luis Ribeiro ] |            |              |            |       |       |
+|`08.md`    | [Lenin Cristi] |            |              |            |       |       |
+|`08-1.md`  | [Lenin Cristi] |            |              |            |       |       |
+|`08-2.md`  | [Lenin Cristi] |            |              |            |       |       |
+|`08-3.md`  | [Lenin Cristi] |            |              |            |       |       |
+|`09.md`    | [Claudio de Farias] |            |              |            |       |       |
+|`09-1.md`  | [Claudio de Farias] |            |              |            |       |       |
+|`09-2.md`  | [Claudio de Farias] |            |              |            |       |       |
+|`09-3.md`  | [Claudio de Farias] |            |              |            |       |       |
+|`10.md`    | [Leon Solon] |            |              |            |       |       |
+|`10-1.md`  | [Leon Solon] |            |              |            |       |       |
+|`10-2.md`  | [Leon Solon] |            |              |            |       |       |
+|`10-3.md`  | [Leon Solon] |            |              |            |       |       |
+|`11.md`    | [Felipe Schiavon] |            |              |            |       |       |
+|`11-1.md`  | [Felipe Schiavon] |            |              |            |       |       |
+|`11-2.md`  | [Felipe Schiavon] |            |              |            |       |       |
+|`11-3.md`  | [Felipe Schiavon] |            |              |            |       |       |
+|`12.md`    | [Bernardo Lago] |            |              |            |       |       |
+|`12-1.md`  | [Bernardo Lago] |            |              |            |       |       |
+|`12-2.md`  | [Bernardo Lago] |            |              |            |       |       |
+|`12-3.md`  | [Bernardo Lago] |            |              |            |       |       |
+|`13.md`    | [Luis Ribeiro ] |            |              |            |       |       |
+|`13-1.md`  | [Luis Ribeiro ] |            |              |            |       |       |
+|`13-2.md`  | [Luis Ribeiro ] |            |              |            |       |       |
+|`13-3.md`  | [Luis Ribeiro ] |            |              |            |       |       |
+|`14.md`    | [Lenin Cristi] |            |              |            |       |       |
+|`14-1.md`  | [Lenin Cristi] |            |              |            |       |       |
+|`14-2.md`  | [Lenin Cristi] |            |              |            |       |       |
+|`14-3.md`  | [Lenin Cristi] |            |              |            |       |       |
 
 <!--
 Translator links: use "[username]: link" format to keep the readability of the table above.
 -->
+
+[Bernardo Lago]: https://github.com/bernardolago
+[Claudio de Farias]:  https://github.com/cmicelifarias
+[Felipe Schiavon]:  https://github.com/felipeschiavon
+[Leon Solon]:  https://github.com/leonsolon
+[Lenin Cristi]:  https://github.com/lnncrs
+[Luis Ribeiro]:  https://github.com/luis-sribeiro
 
 # Terminology conventions
 
