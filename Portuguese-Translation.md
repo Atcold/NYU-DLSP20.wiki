@@ -100,9 +100,9 @@ Translator links: use "[username]: link" format to keep the readability of the t
 ### Non-technical
 Term| Translation
 --- | ---
-Class | 
-Lecture |
-Practicum |
+Class | Turma
+Lecture | Aula
+Practicum | Prática
 
 ### Technical
 Term| Translation
@@ -161,7 +161,6 @@ parameter | parâmetro
 pattern recognition | reconhecimento de padrões
 perceptron | 
 pooling | 
-practicum | 
 recurrent neural networks | redes neurais recorrentes
 reflection | reflexão
 regularization | regularização
