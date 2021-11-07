@@ -78,10 +78,10 @@ Please type the dates in the MM/DD/YY format as well.
 |`12-1.md`  | [Francesca]         |            |              |            |      |       |
 |`12-2.md`  | [Marco]             | 01/10/21   | 01/28/21     |[Francesca] |#755  |       |
 |`12-3.md`  | [Marco]             | 01/29/21   | 02/05/21     |[Francesca] |      |       |
-|`13.md`    |                     |            |              |            |      |       |
-|`13-1.md`  |                     |            |              |            |      |       |
-|`13-2.md`  |                     |            |              |            |      |       |
-|`13-3.md`  |                     |            |              |            |      |       |
+|`13.md`    | [Antonio]           | 07/11/21   | 1/12/21      |            |      |       |
+|`13-1.md`  | [Antonio]           | 07/11/21   | 1/12/21      |            |      |       |
+|`13-2.md`  | [Antonio]           | 07/11/21   | 1/12/21      |            |      |       |
+|`13-3.md`  | [Antonio]           | 07/11/21   | 1/12/21      |            |      |       |
 |`14.md`    |                     |            |              |            |      |       |
 |`14-1.md`  |                     |            |              |            |      |       |
 |`14-2.md`  |                     |            |              |            |      |       |
@@ -103,7 +103,8 @@ Translator links: use "[username]: link" format to keep the readability of the t
 [Marco]:https://github.com/marcozullich
 [Francesca]: https://github.com/fguiso
 [Michela]: https://github.com/mickypaganini
-[Alessio]: https://github.com/synchro--
+[Alessio]: https://github.com/synchro
+[Antonio]: https://github.com/AntonioLonga
 
 # Terminology conventions
 
