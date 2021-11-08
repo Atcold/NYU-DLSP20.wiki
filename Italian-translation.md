@@ -105,6 +105,7 @@ Translator links: use "[username]: link" format to keep the readability of the t
 [Michela]: https://github.com/mickypaganini
 [Alessio]: https://github.com/synchro
 [Antonio]: https://github.com/AntonioLonga
+[Cosmo]: https://github.com/capodic
 
 # Terminology conventions
 
