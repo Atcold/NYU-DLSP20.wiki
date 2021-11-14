@@ -26,94 +26,94 @@ A translation is considered finished once the "Revision Status" indicates "OK".
 
 | File name   | Translator  | Translation statut  | Reviewer      | Review statut |
 | :---------- | :-------------------- | :--------- | :----------- | :------------- |
-| `README.md` | [lbourdois] | OK           | [lbourdois]   | WIP           |
-| `index.md`  | [lbourdois] | WIP          | [lbourdois]   | WIP           |
-| `01.md`     | [lbourdois] | OK           | [lbourdois]   | WIP           |
-| `01-1.md`   | [lbourdois] | OK           | [lbourdois]   | WIP           |
-| `01-2.md`   | [lbourdois] | OK           | [lbourdois]   | WIP           |
-| `01-3.md`   | [lbourdois] | OK           | [lbourdois]   | WIP           |
-| `02.md`     | [lbourdois] | OK           | [lbourdois]   | WIP           |
-| `02-1.md`   | [lbourdois] | OK           | [lbourdois]   | WIP           |
-| `02-2.md`   | [lbourdois] | OK           | [lbourdois]   | WIP           |
-| `02-3.md`   | [lbourdois] | OK           | [lbourdois]   | WIP           |
-| `03.md`     | [lbourdois] | OK           | [lbourdois]   | WIP           |
-| `03-1.md`   | [lbourdois] | OK           | [lbourdois]   | WIP           |
-| `03-2.md`   | [lbourdois] | OK           | [lbourdois]   | WIP           |
-| `03-3.md`   | [lbourdois] | OK           | [lbourdois]   | WIP           |
-| `04.md`     | [lbourdois] | OK           | [lbourdois]   | WIP           |
-| `04-1.md`   | [lbourdois] | OK           | [lbourdois]   | WIP           |
-| `05.md`     | [lbourdois] | OK           | [lbourdois]   | WIP           |
-| `05-1.md`   | [lbourdois] | OK           | [lbourdois]   | WIP           |
-| `05-2.md`   | [lbourdois] | OK           | [lbourdois]   | WIP           |
-| `05-3.md`   | [lbourdois] | OK           | [lbourdois]   | WIP           |
-| `06.md`     | [lbourdois] | OK           | [lbourdois]   | WIP           |
-| `06-1.md`   | [lbourdois] | OK           | [lbourdois]   | WIP           |
-| `06-2.md`   | [lbourdois] | OK           | [lbourdois]   | WIP           |
-| `06-3.md`   | [lbourdois] | OK           | [lbourdois]   | WIP           |
-| `07.md`     | [lbourdois] | OK           | [lbourdois]   | WIP           |
-| `07-1.md`   | [lbourdois] | OK           | [lbourdois]   | WIP           |
-| `07-2.md`   | [lbourdois] | OK           | [lbourdois]   | WIP           |
-| `07-3.md`   | [lbourdois] | OK           | [lbourdois]   | WIP           |
-| `08.md`     | [lbourdois] | OK           | [lbourdois]   | WIP           |
-| `08-1.md`   | [lbourdois] | OK           | [lbourdois]   | WIP           |
-| `08-2.md`   | [lbourdois] | OK           | [lbourdois]   | WIP           |
-| `08-3.md`   | [lbourdois] | OK           | [lbourdois]   | WIP           |
-| `09.md`     | [lbourdois] | OK           | [lbourdois]   | WIP           |
-| `09-1.md`   | [lbourdois] | OK           | [lbourdois]   | WIP           |
-| `09-2.md`   | [lbourdois] | OK           | [lbourdois]   | WIP           |
-| `09-3.md`   | [lbourdois] | OK           | [lbourdois]   | WIP           |
-| `10.md`     | [lbourdois] | OK           | [lbourdois]   | WIP           |
-| `10-1.md`   | [lbourdois] | OK           | [lbourdois]   | WIP           |
-| `10-2.md`   | [lbourdois] | OK           | [lbourdois]   | WIP           |
-| `10-3.md`   | [lbourdois] | OK           | [lbourdois]   | WIP           |
-| `11.md`     | [lbourdois] | OK           | [lbourdois]   | WIP           |
-| `11-1.md`   | [lbourdois] | OK           | [lbourdois]   | WIP           |
-| `11-2.md`   | [lbourdois] | OK           | [lbourdois]   | WIP           |
-| `11-3.md`   | [lbourdois] | OK           | [lbourdois]   | WIP           |
-| `12.md`     | [lbourdois] | OK           | [lbourdois]   | WIP           |
-| `12-1.md`   | [lbourdois] | OK           | [lbourdois]   | WIP           |
-| `12-2.md`   | [lbourdois] | OK           | [lbourdois]   | WIP           |
-| `12-3.md`   | [lbourdois] | OK           | [lbourdois]   | WIP           |
-| `13.md`     | [lbourdois] | OK           | [lbourdois]   | WIP           |
-| `13-1.md`   | [lbourdois] | OK           | [lbourdois]   | WIP           |
-| `13-2.md`   | [lbourdois] | OK           | [lbourdois]   | WIP           |
-| `13-3.md`   | [lbourdois] | OK           | [lbourdois]   | WIP           |
-| `14.md`     | [lbourdois] | OK           | [lbourdois]   | WIP           |
-| `14-1.md`   | [lbourdois] | OK           | [lbourdois]   | WIP           |
-| `14-2.md`   | [lbourdois] | OK           | [lbourdois]   | WIP           |
-| `14-3.md`   | [lbourdois] | OK           | [lbourdois]   | WIP           |
-| `15.md`     | [lbourdois] | WIP (done need to be add online)| [lbourdois]   | WIP           |
-| `15-1.md`   | [lbourdois] | WIP (done need to be add online)| [lbourdois]   | WIP           |
-| `15-2.md`   | [lbourdois] | WIP (done need to be add online)| [lbourdois]   | WIP           |
-| `lecture01.sbv`   | [lbourdois]     | WIP (done but need to be check when <br> corrections of English file will be available) |             |         |
-| `practicum01.sbv` | [lbourdois]     | WIP (done need to be add online)     |              |                |
-| `lecture02.sbv`   | [lbourdois]     | WIP (done but need to be check when <br> corrections of English file will be available)|              |         |
-| `practicum02.sbv` | [lbourdois]     | WIP (done need to be add online)     |              |                |
-| `lecture03.sbv`   | [lbourdois]     | WIP (done need to be add online)     |              |                |
-| `practicum03.sbv` | [lbourdois]     | WIP (done need to be add online)     |              |                |
-| `practicum04.sbv` | [lbourdois]     | WIP (done need to be add online)     |              |                |
-| `lecture05.sbv`   | [lbourdois]     | WIP (done but need to be check when <br> corrections of English file will be available) |            |         |
-| `practicum05.sbv` | [lbourdois]     | WIP (done need to be add online)     |              |                |
-| `lecture06.sbv`   | [lbourdois]     | WIP (done need to be add online)     |              |                |
-| `practicum06.sbv` | [lbourdois]     | WIP (done need to be add online)     |              |                |
-| `lecture07.sbv`   | [lbourdois]     | WIP (done need to be add online)     |              |                |
-| `practicum07.sbv` | [lbourdois]     | WIP (done need to be add online)     |              |                |
-| `lecture08.sbv`   | [lbourdois]     | WIP (done but need Yann's opinion <br> for the translation of few words)     |              |                |
-| `practicum08.sbv` | [lbourdois]     | WIP (done need to be add online)     |              |                |
-| `lecture09.sbv`   | [lbourdois]     | WIP (done need to be add online)     |              |                |
-| `practicum09.sbv` | [lbourdois]     | WIP (done need to be add online)     |              |                |
-| `lecture10.sbv`   | [lbourdois]     | WIP (done but need Yann's opinion <br> for the translation of few words)     |              |                |
-| `practicum10.sbv` | [lbourdois]     | WIP (done need to be add online)     |              |                |
-| `lecture11.sbv`   | [lbourdois]     | WIP (done but need Yann's opinion <br> for the translation of few words)     |              |                |
-| `practicum11.sbv` | [lbourdois]     | WIP (done need to be add online)       |              |                |
-| `lecture12.sbv`   | [lbourdois]     | WIP (done but need Yann's opinion <br> for the translation of few words)     |              |                |
-| `practicum12.sbv` | [lbourdois]     | WIP (done need to be add online)     |              |                |
-| `lecture13.sbv`   | [lbourdois]     | WIP (done but need Xavier's opinion <br> for the translation of few words)   |              |                |
-| `practicum13.sbv` | [lbourdois]     | WIP (done need to be add online)     |              |                |
-| `lecture14.sbv`   | [lbourdois]     | WIP (done need to be add online)     |              |                |
-| `practicum14.sbv` | [lbourdois]     | WIP (done need to be add online)     |              |                |
-| `practicum15A.sbv`| [lbourdois]     | WIP (done need to be add online)     |              |                |
-| `practicum15B.sbv`| [lbourdois]     | WIP (done need to be add online)     |              |                |
+| `README.md` | [lbourdois] | OK           | [lbourdois]   | OK           |
+| `index.md`  | [lbourdois] | OK           | [lbourdois]   | OK           |
+| `01.md`     | [lbourdois] | OK           | [lbourdois]   | OK           |
+| `01-1.md`   | [lbourdois] | OK           | [lbourdois]   | OK           |
+| `01-2.md`   | [lbourdois] | OK           | [lbourdois]   | OK           |
+| `01-3.md`   | [lbourdois] | OK           | [lbourdois]   | OK           |
+| `02.md`     | [lbourdois] | OK           | [lbourdois]   | OK           |
+| `02-1.md`   | [lbourdois] | OK           | [lbourdois]   | OK           |
+| `02-2.md`   | [lbourdois] | OK           | [lbourdois]   | OK           |
+| `02-3.md`   | [lbourdois] | OK           | [lbourdois]   | OK           |
+| `03.md`     | [lbourdois] | OK           | [lbourdois]   | OK           |
+| `03-1.md`   | [lbourdois] | OK           | [lbourdois]   | OK           |
+| `03-2.md`   | [lbourdois] | OK           | [lbourdois]   | OK           |
+| `03-3.md`   | [lbourdois] | OK           | [lbourdois]   | OK           |
+| `04.md`     | [lbourdois] | OK           | [lbourdois]   | OK           |
+| `04-1.md`   | [lbourdois] | OK           | [lbourdois]   | OK           |
+| `05.md`     | [lbourdois] | OK           | [lbourdois]   | OK           |
+| `05-1.md`   | [lbourdois] | OK           | [lbourdois]   | OK           |
+| `05-2.md`   | [lbourdois] | OK           | [lbourdois]   | OK           |
+| `05-3.md`   | [lbourdois] | OK           | [lbourdois]   | OK           |
+| `06.md`     | [lbourdois] | OK           | [lbourdois]   | OK           |
+| `06-1.md`   | [lbourdois] | OK           | [lbourdois]   | OK           |
+| `06-2.md`   | [lbourdois] | OK           | [lbourdois]   | OK           |
+| `06-3.md`   | [lbourdois] | OK           | [lbourdois]   | OK           |
+| `07.md`     | [lbourdois] | OK           | [lbourdois]   | OK           |
+| `07-1.md`   | [lbourdois] | OK           | [lbourdois]   | OK           |
+| `07-2.md`   | [lbourdois] | OK           | [lbourdois]   | OK           |
+| `07-3.md`   | [lbourdois] | OK           | [lbourdois]   | OK           |
+| `08.md`     | [lbourdois] | OK           | [lbourdois]   | OK           |
+| `08-1.md`   | [lbourdois] | OK           | [lbourdois]   | OK           |
+| `08-2.md`   | [lbourdois] | OK           | [lbourdois]   | OK           |
+| `08-3.md`   | [lbourdois] | OK           | [lbourdois]   | OK           |
+| `09.md`     | [lbourdois] | OK           | [lbourdois]   | OK           |
+| `09-1.md`   | [lbourdois] | OK           | [lbourdois]   | OK           |
+| `09-2.md`   | [lbourdois] | OK           | [lbourdois]   | OK           |
+| `09-3.md`   | [lbourdois] | OK           | [lbourdois]   | OK           |
+| `10.md`     | [lbourdois] | OK           | [lbourdois]   | OK           |
+| `10-1.md`   | [lbourdois] | OK           | [lbourdois]   | OK           |
+| `10-2.md`   | [lbourdois] | OK           | [lbourdois]   | OK           |
+| `10-3.md`   | [lbourdois] | OK           | [lbourdois]   | OK           |
+| `11.md`     | [lbourdois] | OK           | [lbourdois]   | OK           |
+| `11-1.md`   | [lbourdois] | OK           | [lbourdois]   | OK           |
+| `11-2.md`   | [lbourdois] | OK           | [lbourdois]   | OK           |
+| `11-3.md`   | [lbourdois] | OK           | [lbourdois]   | OK           |
+| `12.md`     | [lbourdois] | OK           | [lbourdois]   | OK           |
+| `12-1.md`   | [lbourdois] | OK           | [lbourdois]   | OK           |
+| `12-2.md`   | [lbourdois] | OK           | [lbourdois]   | OK           |
+| `12-3.md`   | [lbourdois] | OK           | [lbourdois]   | OK           |
+| `13.md`     | [lbourdois] | OK           | [lbourdois]   | OK           |
+| `13-1.md`   | [lbourdois] | OK           | [lbourdois]   | OK           |
+| `13-2.md`   | [lbourdois] | OK           | [lbourdois]   | OK           |
+| `13-3.md`   | [lbourdois] | OK           | [lbourdois]   | OK           |
+| `14.md`     | [lbourdois] | OK           | [lbourdois]   | OK           |
+| `14-1.md`   | [lbourdois] | OK           | [lbourdois]   | OK           |
+| `14-2.md`   | [lbourdois] | OK           | [lbourdois]   | OK           |
+| `14-3.md`   | [lbourdois] | OK           | [lbourdois]   | OK           |
+| `15.md`     | [lbourdois] | OK           | [lbourdois]   | OK           |
+| `15-1.md`   | [lbourdois] | OK           | [lbourdois]   | OK           |
+| `15-2.md`   | [lbourdois] | OK           | [lbourdois]   | OK           |
+| `lecture01.sbv`   | [lbourdois]     | OK            |              |                |
+| `practicum01.sbv` | [lbourdois]     | OK            |              |                |
+| `lecture02.sbv`   | [lbourdois]     | OK            |              |                |
+| `practicum02.sbv` | [lbourdois]     | OK            |              |                |
+| `lecture03.sbv`   | [lbourdois]     | OK            |              |                |
+| `practicum03.sbv` | [lbourdois]     | OK            |              |                |
+| `practicum04.sbv` | [lbourdois]     | OK            |              |                |
+| `lecture05.sbv`   | [lbourdois]     | OK            |              |                |
+| `practicum05.sbv` | [lbourdois]     | OK            |              |                |
+| `lecture06.sbv`   | [lbourdois]     | OK            |              |                |
+| `practicum06.sbv` | [lbourdois]     | OK            |              |                |
+| `lecture07.sbv`   | [lbourdois]     | OK            |              |                |
+| `practicum07.sbv` | [lbourdois]     | OK            |              |                |
+| `lecture08.sbv`   | [lbourdois]     | OK            |              |                |
+| `practicum08.sbv` | [lbourdois]     | OK            |              |                |
+| `lecture09.sbv`   | [lbourdois]     | OK            |              |                |
+| `practicum09.sbv` | [lbourdois]     | OK            |              |                |
+| `lecture10.sbv`   | [lbourdois]     | OK            |              |                |
+| `practicum10.sbv` | [lbourdois]     | OK            |              |                |
+| `lecture11.sbv`   | [lbourdois]     | OK            |              |                |
+| `practicum11.sbv` | [lbourdois]     | OK            |              |                |
+| `lecture12.sbv`   | [lbourdois]     | OK            |              |                |
+| `practicum12.sbv` | [lbourdois]     | OK            |              |                |
+| `lecture13.sbv`   | [lbourdois]     | OK            |              |                |
+| `practicum13.sbv` | [lbourdois]     | OK            |              |                |
+| `lecture14.sbv`   | [lbourdois]     | OK            |              |                |
+| `practicum14.sbv` | [lbourdois]     | OK            |              |                |
+| `practicum15A.sbv`| [lbourdois]     | OK            |              |                |
+| `practicum15B.sbv`| [lbourdois]     | OK            |              |                |
 
 <!--
 Translator links: use "[username]: link" format to keep the readability of the table above.
@@ -154,7 +154,7 @@ Here is the list of choices that have been retained to carry out the translation
 ## For writing
 
 <!--
-Les textes trouvables sur le site web sont des notes de cours des étudiants ayant suivi les cours de Yann Le Cun (et des trois conférenciers invités).
+Les textes trouvables sur le site web sont des notes de cours des étudiants ayant suivi les cours de Yann Le Cun (et des quatre conférenciers invités).
 Pour chaque cours, il a été demandé à plusieurs étudiants de mettre au propre leurs notes pour qu'elles soient ajoutées sur le site.
 Ainsi les notes en anglais sont issues d'environ 130 personnes différentes, ne s'étant pas concertées pour unifier leur texte.
 Des personnes écrivent au passé, quand d'autres écrivent au présent. Les abréviations utilisées ne sont pas forcément toujours les mêmes, les personnes ne sont pas toujours désignées de la même façon, etc.
@@ -167,7 +167,7 @@ Ainsi les choix qui ont été fait pour le français sont les suivants :
 -->
 
 
-The texts found on the website are course notes from students who attended Yann Le Cun's classes (and from the three guest speakers).
+The texts found on the website are course notes from students who attended Yann Le Cun's classes (and from the four guest speakers).
 For each course, several students were asked to put their own notes to be added to the site.
 Thus the notes in English came from about 130 different people, who did not work together to unify their text.
 Some people write in the past tense, while others write in the present tense. The abbreviations used are not necessarily always the same, people are not always designated in the same way, etc.
