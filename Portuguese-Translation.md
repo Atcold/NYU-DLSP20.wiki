@@ -26,12 +26,12 @@
 |`02-3.md`  | [Lenin Cristi] |            |              |            |       |       |
 | `lecture02.sbv`   | [Lenin Cristi] |            |              |            |       |       |
 | `practicum02.sbv` | [Lenin Cristi] |            |              |            |       |       |
-|`03.md`    | [Claudio de Farias] |            |              |            |       |       |
-|`03-1.md`  | [Claudio de Farias] |            |              |            |       |       |
-|`03-2.md`  | [Claudio de Farias] |            |              |            |       |       |
-|`03-3.md`  | [Claudio de Farias] |            |              |            |       |       |
-| `lecture03.sbv`   | [Claudio de Farias] |            |              |            |       |       |
-| `practicum03.sbv` | [Claudio de Farias] |            |              |            |       |       |
+|`03.md`    | [Leon Solon] |            |              |            |       |       |
+|`03-1.md`  | [Leon Solon] |            |              |            |       |       |
+|`03-2.md`  | [Leon Solon] |            |              |            |       |       |
+|`03-3.md`  | [Leon Solon] |            |              |            |       |       |
+| `lecture03.sbv`   | [Leon Solon] |            |              |            |       |       |
+| `practicum03.sbv` | [Leon Solon] |            |              |            |       |       |
 |`04.md`    | [Leon Solon] |            |              |            |       |       |
 |`04-1.md`  | [Leon Solon] |            |              |            |       |       |
 | `practicum04.sbv` | [Leon Solon] |            |              |            |       |       |
