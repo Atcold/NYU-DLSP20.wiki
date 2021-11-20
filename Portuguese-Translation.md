@@ -26,25 +26,25 @@
 |`02-3.md`  | [Lenin Cristi] |            |              |            |       |       |
 | `lecture02.sbv`   | [Lenin Cristi] |            |              |            |       |       |
 | `practicum02.sbv` | [Lenin Cristi] |            |              |            |       |       |
-|`03.md`    | [Leon Solon] |            |              |            | [#802](https://github.com/Atcold/pytorch-Deep-Learning/pull/802) |       |
-|`03-1.md`  | [Leon Solon] |            |              |            | [#802](https://github.com/Atcold/pytorch-Deep-Learning/pull/802) |       |
-|`03-2.md`  | [Leon Solon] |            |              |            | [#802](https://github.com/Atcold/pytorch-Deep-Learning/pull/802) |       |
-|`03-3.md`  | [Leon Solon] |            |              |            | [#802](https://github.com/Atcold/pytorch-Deep-Learning/pull/802) |       |
+|`03.md`    | [Leon Solon] |            |              |            | [#805](https://github.com/Atcold/pytorch-Deep-Learning/pull/805) |       |
+|`03-1.md`  | [Leon Solon] |            |              |            | [#805](https://github.com/Atcold/pytorch-Deep-Learning/pull/805) |       |
+|`03-2.md`  | [Leon Solon] |            |              |            | [#805](https://github.com/Atcold/pytorch-Deep-Learning/pull/805) |       |
+|`03-3.md`  | [Leon Solon] |            |              |            | [#805](https://github.com/Atcold/pytorch-Deep-Learning/pull/805) |       |
 | `lecture03.sbv`   | [Leon Solon] |            |              |            |       |       |
 | `practicum03.sbv` | [Leon Solon] |            |              |            |       |       |
-|`04.md`    | [Leon Solon] |            |              |            | [#802](https://github.com/Atcold/pytorch-Deep-Learning/pull/802) |       |
-|`04-1.md`  | [Leon Solon] |            |              |            | [#802](https://github.com/Atcold/pytorch-Deep-Learning/pull/802) |       |
+|`04.md`    | [Leon Solon] |            |              |            | [#805](https://github.com/Atcold/pytorch-Deep-Learning/pull/805) |       |
+|`04-1.md`  | [Leon Solon] |            |              |            | [#805](https://github.com/Atcold/pytorch-Deep-Learning/pull/805) |       |
 | `practicum04.sbv` | [Leon Solon] |            |              |            |       |       |
-|`05.md`    | [Felipe Schiavon] |            |              |            | [#802](https://github.com/Atcold/pytorch-Deep-Learning/pull/802) |       |
-|`05-1.md`  | [Felipe Schiavon] |            |              |            | [#802](https://github.com/Atcold/pytorch-Deep-Learning/pull/802) |       |
-|`05-2.md`  | [Felipe Schiavon] |            |              |            | [#802](https://github.com/Atcold/pytorch-Deep-Learning/pull/802) |       |
-|`05-3.md`  | [Felipe Schiavon] |            |              |            | [#802](https://github.com/Atcold/pytorch-Deep-Learning/pull/802) |       |
+|`05.md`    | [Felipe Schiavon] |            |              |            | [#805](https://github.com/Atcold/pytorch-Deep-Learning/pull/805) |       |
+|`05-1.md`  | [Felipe Schiavon] |            |              |            | [#805](https://github.com/Atcold/pytorch-Deep-Learning/pull/805) |       |
+|`05-2.md`  | [Felipe Schiavon] |            |              |            | [#805](https://github.com/Atcold/pytorch-Deep-Learning/pull/805) |       |
+|`05-3.md`  | [Felipe Schiavon] |            |              |            | [#805](https://github.com/Atcold/pytorch-Deep-Learning/pull/805) |       |
 | `lecture05.sbv`   | [Felipe Schiavon] |            |              |            |       |       |
 | `practicum05.sbv` | [Felipe Schiavon] |            |              |            |       |       |
-|`06.md`    | [Bernardo Lago] |            |              |            | [#802](https://github.com/Atcold/pytorch-Deep-Learning/pull/802) |       |
-|`06-1.md`  | [Bernardo Lago] |            |              |            | [#802](https://github.com/Atcold/pytorch-Deep-Learning/pull/802) |       |
-|`06-2.md`  | [Bernardo Lago] |            |              |            | [#802](https://github.com/Atcold/pytorch-Deep-Learning/pull/802) |       |
-|`06-3.md`  | [Bernardo Lago] |            |              |            | [#802](https://github.com/Atcold/pytorch-Deep-Learning/pull/802) |       |
+|`06.md`    | [Bernardo Lago] |            |              |            | [#805](https://github.com/Atcold/pytorch-Deep-Learning/pull/805) |       |
+|`06-1.md`  | [Bernardo Lago] |            |              |            | [#805](https://github.com/Atcold/pytorch-Deep-Learning/pull/805) |       |
+|`06-2.md`  | [Bernardo Lago] |            |              |            | [#805](https://github.com/Atcold/pytorch-Deep-Learning/pull/805) |       |
+|`06-3.md`  | [Bernardo Lago] |            |              |            | [#805](https://github.com/Atcold/pytorch-Deep-Learning/pull/805) |       |
 |`07.md`    | [Luiz Glatzl] |            |              |            |       |       |
 |`07-1.md`  | [Luiz Glatzl] |            |              |            |       |       |
 |`07-2.md`  | [Luiz Glatzl] |            |              |            |       |       |
