@@ -158,27 +158,27 @@ ensemble | ensemble
 explicit | esplicito 
 energy based model (EBM) | modelli ad energia 
 feed-forward neural network | [rete neurale feed-forward](https://it.wikipedia.org/wiki/Rete_neurale_feed-forward)
-fully connected layer |
+fully connected layer | strato densamente connesso
 gradient descent | discesa del gradiente / gradient descent
 hierarchical representation | rappresentazione gerarchica
 [neural] hyper learning | iper-apprendimento
-image classification |
-image segmentation |
-implicit | 
+image classification | classificazione d'immagini
+image segmentation | segmentazione d'immagini
+implicit | implicito
 inference | inferenza
 Jacobian matrix | matrice jacobiana
 Jupyter Notebook | Jupyter notebook
 kernel (of a matrix) | nucleo
 kernel (of a convolution) | filtro 
-lane tracking |
+lane tracking | tracciamento corsia
 logistic regression | regressione logistica
 loss function | funzione di perdita
 machine learning | apprendimento automatico
 manifold | varietà (_manifold_)
-Nash equilibrium |
+Nash equilibrium | equilibrio di Nash
 natural language understanding | comprensione del linguaggio naturale
 natural language processing | elaborazione del linguaggio naturale
-nearest neighbor | 
+nearest neighbour | 
 non-maximum suppression | soppressione dei non-massimi
 object detection | 
 one-hot | 
