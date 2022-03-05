@@ -45,10 +45,10 @@
 |`06-1.md`  | [Bernardo Lago] |            |              |            | [#805](https://github.com/Atcold/pytorch-Deep-Learning/pull/805) |       |
 |`06-2.md`  | [Bernardo Lago] |            |              |            | [#805](https://github.com/Atcold/pytorch-Deep-Learning/pull/805) |       |
 |`06-3.md`  | [Bernardo Lago] |            |              |            | [#805](https://github.com/Atcold/pytorch-Deep-Learning/pull/805) |       |
-|`07.md`    | [Luiz Glatzl] |            |              |            |       |       |
-|`07-1.md`  | [Luiz Glatzl] |            |              |            |       |       |
-|`07-2.md`  | [Luiz Glatzl] |            |              |            |       |       |
-|`07-3.md`  | [Luiz Glatzl] |            |              |            |       |       |
+|`07.md`    | [Catarina Carvalho] |            |              |            |       |       |
+|`07-1.md`  | [Catarina Carvalho] |            |              |            |       |       |
+|`07-2.md`  | [Catarina Carvalho] |            |              |            |       |       |
+|`07-3.md`  | [Catarina Carvalho] |            |              |            |       |       |
 |`08.md`    | [Luis Ribeiro] |            |              |            |       |       |
 |`08-1.md`  | [Luis Ribeiro] |            |              |            |       |       |
 |`08-2.md`  | [Luis Ribeiro] |            |              |            |       |       |
@@ -89,6 +89,7 @@ Translator links: use "[username]: link" format to keep the readability of the t
 [Lenin Cristi]:  https://github.com/lnncrs
 [Luis Ribeiro]:  https://github.com/luis-sribeiro
 [Luiz Glatzl]:  https://github.com/luizglatzl
+[Catarina Carvalho]:  https://github.com/catica
 
 # Terminology conventions
 
