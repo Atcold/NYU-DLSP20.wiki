@@ -53,10 +53,10 @@
 |`08-1.md`  | [Luis Ribeiro] |            |              |            |       |       |
 |`08-2.md`  | [Luis Ribeiro] |            |              |            |       |       |
 |`08-3.md`  | [Luis Ribeiro] |            |              |            |       |       |
-|`09.md`    | [Lenin Cristi] |            |              |            |       |       |
-|`09-1.md`  | [Lenin Cristi] |            |              |            |       |       |
-|`09-2.md`  | [Lenin Cristi] |            |              |            |       |       |
-|`09-3.md`  | [Lenin Cristi] |            |              |            |       |       |
+|`09.md`    | [Catarina Carvalho] |            |              |            |       |       |
+|`09-1.md`  | [Catarina Carvalho] |            |              |            |       |       |
+|`09-2.md`  | [Catarina Carvalho] |            |              |            |       |       |
+|`09-3.md`  | [Catarina Carvalho] |            |              |            |       |       |
 |`10.md`    | [Claudio de Farias] |            |              |            |       |       |
 |`10-1.md`  | [Claudio de Farias] |            |              |            |       |       |
 |`10-2.md`  | [Claudio de Farias] |            |              |            |       |       |
