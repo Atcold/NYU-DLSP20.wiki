@@ -49,10 +49,10 @@
 |`07-1.md`  | [Catarina Carvalho] |            |              |            |       |       |
 |`07-2.md`  | [Catarina Carvalho] |            |              |            |       |       |
 |`07-3.md`  | [Catarina Carvalho] |            |              |            |       |       |
-|`08.md`    | [Luis Ribeiro] |            |              |            |       |       |
-|`08-1.md`  | [Luis Ribeiro] |            |              |            |       |       |
-|`08-2.md`  | [Luis Ribeiro] |            |              |            |       |       |
-|`08-3.md`  | [Luis Ribeiro] |            |              |            |       |       |
+|`08.md`    | [Diogo Santiago] |            |              |            |       |       |
+|`08-1.md`  | [Diogo Santiago] |            |              |            |       |       |
+|`08-2.md`  | [Diogo Santiago] |            |              |            |       |       |
+|`08-3.md`  | [Diogo Santiago] |            |              |            |       |       |
 |`09.md`    | [Catarina Carvalho] |            |              |            |       |       |
 |`09-1.md`  | [Catarina Carvalho] |            |              |            |       |       |
 |`09-2.md`  | [Catarina Carvalho] |            |              |            |       |       |
@@ -90,6 +90,7 @@ Translator links: use "[username]: link" format to keep the readability of the t
 [Luis Ribeiro]:  https://github.com/luis-sribeiro
 [Luiz Glatzl]:  https://github.com/luizglatzl
 [Catarina Carvalho]:  https://github.com/catica
+[Diogo Santiago]:  https://github.com/dsantiago
 
 # Terminology conventions
 
