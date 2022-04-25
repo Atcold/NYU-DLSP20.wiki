@@ -57,10 +57,10 @@
 |`09-1.md`  | [Catarina Carvalho] |            |              |            |       |       |
 |`09-2.md`  | [Catarina Carvalho] |            |              |            |       |       |
 |`09-3.md`  | [Catarina Carvalho] |            |              |            |       |       |
-|`10.md`    | [Claudio de Farias] |            |              |            |       |       |
-|`10-1.md`  | [Claudio de Farias] |            |              |            |       |       |
-|`10-2.md`  | [Claudio de Farias] |            |              |            |       |       |
-|`10-3.md`  | [Claudio de Farias] |            |              |            |       |       |
+|`10.md`    | [Diogo Santiago] |            |              |            |       |       |
+|`10-1.md`  | [Diogo Santiago] |            |              |            |       |       |
+|`10-2.md`  | [Diogo Santiago] |            |              |            |       |       |
+|`10-3.md`  | [Diogo Santiago] |            |              |            |       |       |
 |`11.md`    | [Leon Solon] |            |              |            |       |       |
 |`11-1.md`  | [Leon Solon] |            |              |            |       |       |
 |`11-2.md`  | [Leon Solon] |            |              |            |       |       |
