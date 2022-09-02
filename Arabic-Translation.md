@@ -15,7 +15,7 @@
 |`README.md`|[Anass Elhoud]     | Aug 20       | Aug 28       |[Haya Alsharif]    | #499 | Reviewed (#615) |
 |`index.md` |[Anass Elhoud]     | Aug 20       | Aug 28       |[Haya Alsharif]    | #499 | Reviewed (#759) |
 |`01.md`    |[Anass Elhoud]     | Aug 20       | Aug 30       |[Haya Alsharif]    | #499 | Reviewed (#590) |
-|`01-1.md`  |[Haya Alsharif]    | Sep 18       | Sep 19       |[AliEl-01]         | #589 | Reviewed (#590) |
+|`01-1.md`  |[Haya Alsharif]    | Sep 18       | Sep 19       |[alielfilali01]    | #589 | Reviewed (#590) |
 |`01-2.md`  |[Ahmed Shahin]     | Aug 20       | Aug 20       |[Haya Alsharif]    | #463 | Reviewed (#590) |
 |`01-3.md`  |[Reem AlYami]      | Aug 20       | Oct 07       |[Haya Alsharif]    | #655 | Reviewed (#759) |
 |`02.md`    |[Muhammed Abogazia]| Aug 20       | Aug 22       |[Haya Alsharif]    | #467 | Reviewed (#759) |
@@ -25,7 +25,7 @@
 |`03.md`    |[Aissam Out]       | Aug 22       | Sep 03       |[Redouane Lguensat]| #469 | Reviewed (#592) |
 |`03-1.md`  |[Haya Alsharif]    | Feb 02, 2021 | Feb 06, 2021 |                   | #759 |                 |
 |`03-2.md`  |[Mohamed Adel Musallam]| Aug 20   | Sep 06       |[Haya Alsharif]    | #476 | Reviewed (#759) |
-|`03-3.md`  |[Mohamed Adel Musallam]| Aug 27   | Sep 19       |[alielfilali01]         | #586 | Reviewed (#586) |
+|`03-3.md`  |[Mohamed Adel Musallam]| Aug 27   | Sep 19       |[alielfilali01]    | #586 | Reviewed (#586) |
 |`04.md`    |[Ahmed Alhassan]   | Aug 20       | Aug 22       |[Anass Elhoud]     | #470 | Reviewed (#663) |
 |`04-1.md`  |[Ahmed Alhassan]   | Aug 20       | Aug 22       |[Haya Alsharif]    | #470 | Reviewed (#759) |
 |`05.md`    |[Ala Alsanabani]   | Aug 22       | Aug 22       |[Anass Elhoud]     | #471 | Reviewed (#663) |
