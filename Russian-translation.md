@@ -20,12 +20,12 @@
 |`01-3.md`  |   Evgeniy Pak   |   25 Sep 2020   |   10 Oct 2020   |            | #666      |       |
 | `lecture01.sbv`   |   Evgeniy Pak   |            |              |            |       |       |
 | `practicum01.sbv` |   Evgeniy Pak   |            |              |            |       |       |
-|`02.md`    |             |            |              |            |       |       |
-|`02-1.md`  |             |            |              |            |       |       |
-|`02-2.md`  |             |            |              |            |       |       |
-|`02-3.md`  |             |            |              |            |       |       |
-| `lecture02.sbv`   |             |            |              |            |       |       |
-| `practicum02.sbv` |             |            |              |            |       |       |
+|`02.md`    |  Daria Andreeva  |            |              |            |       |       |
+|`02-1.md`  |  Daria Andreeva  |            |              |            |       |       |
+|`02-2.md`  |  Daria Andreeva  |            |              |            |       |       |
+|`02-3.md`  |  Daria Andreeva  |            |              |            |       |       |
+| `lecture02.sbv`   |  Daria Andreeva  |   24 Sep 2022   |              |            |       |       |
+| `practicum02.sbv` |  Daria Andreeva  |            |              |            |       |       |
 |`03.md`    |             |            |              |            |       |       |
 |`03-1.md`  |             |            |              |            |       |       |
 |`03-2.md`  |             |            |              |            |       |       |
