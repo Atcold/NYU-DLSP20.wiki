@@ -29,7 +29,7 @@ If you have questions, feel free to ask in the #general channel in Slack.
 | [Lecture 6]    | [Saba Amiri]           | Sep 20     | Sep 20       | [Azadeh Hashemi]     |
 | [Practicum 6]  | [Reza M.Yazdi]         |            |              |                      |
 | [Lecture 7]    | [Anis Farshian]        |  Sep 25    |    Sep 26    | [Mahtab Sarvmaili]   |
-| [Practicum 7]  |                        |            |              |                      |
+| [Practicum 7]  | [Nikita Anand]         |            |              |                      |
 | [Lecture 8]    |[Maryam Khakpour]       |  Sep 25    |    Sep 28    | [Mahtab Sarvmaili]   |
 | [Practicum 8]  |[Maryam Khakpour]       |  Sep 25    |       Oct 01 |                      |
 | [Lecture 9]    | [Saba Amiri]           | Sep 22     | Sep 22       | [Kiana Alikhademi]   |
@@ -63,6 +63,7 @@ Editor links: please use "[username]: link" format to keep the readability of th
 [Anis Farshian]:https://github.com/Afa90
 [xcastilla]:https://github.com/xcastilla
 [Fatemeh Faal]:https://github.com/Fatemeh89
+[Nikita Anand]:https://github.com/NikitaAnand
 <!-- Video links -->
 [Lecture 1]: https://www.youtube.com/watch?v=0bMe_vCZo30
 [Practicum 1]: https://www.youtube.com/watch?v=5_qrxVq1kvc
